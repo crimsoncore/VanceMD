@@ -4,32 +4,66 @@
 
 > ***NOTE:*** This site is a work in progress. It is being updated and expanded as new information becomes available, none of the content here would have been possible without the support of all the Vance fans and friends who have contributed to this project. If you have any information, images, or anecdotes about Jack Vance that you would like to share, please contact us. We would love to hear from you and include your contributions in this tribute to one of the greatest science fiction and fantasy authors of all time. Check out the links page for other Vance-related sites and resources.
 
-Jack Vance was an American mystery, fantasy and science fiction author. Vance's oeuvre spans more 50 novels and 100 short stories. Most of his work has been published under the name Jack Vance. He published 11 mysteries as ***John Holbrook Vance*** and 3 as ***Ellery Queen***. Other pen names (each used only once) included ***Alan Wade***, ***Peter Held***, ***John van See***, and ***J A Kavnnes***.
+Jack Vance (28 August 1916 – 26 May 2013) was an American mystery, fantasy and science fiction author. Vance's oeuvre spans more than 50 novels and 100 short stories. Most of his work has been published under the name Jack Vance. He published 11 mysteries as ***John Holbrook Vance*** and 3 as ***Ellery Queen***. Other pen names (each used only once) included ***Alan Wade***, ***Peter Held***, ***John van See***, and ***Jay Kavanse*** (sometimes given as "J A Kavnnes").
 
-Among his awards are: Hugo Awards, in 1963 for The Dragon Masters, in 1967 for The Last Castle, and in 2010 for his memoir This is Me, Jack Vance!; a Nebula Award in 1966, also for The Last Castle; the Jupiter Award in 1975; the World Fantasy Award in 1984 for life achievement and in 1990 for Lyonesse: Madouc; an Edgar (the mystery equivalent of the Nebula) for the best first mystery novel in 1961 for The Man in the Cage; in 1992, he was Guest of Honor at the WorldCon in Orlando, Florida; and in 1997 he was named a SFWA Grand Master. A 2009 profile in the New York Times Magazine described Vance as ***"one of American literature’s most distinctive and undervalued voices."***
+Among his awards are: Hugo Awards, in 1963 for The Dragon Masters, in 1967 for The Last Castle, and in 2010 for his memoir This is Me, Jack Vance!; a Nebula Award in 1966, also for The Last Castle; the Jupiter Award in 1975 (for "The Seventeen Virgins"); the World Fantasy Award in 1984 for life achievement and in 1990 for Lyonesse: Madouc; an Edgar (the mystery equivalent of the Nebula) for the best first mystery novel in 1961 for The Man in the Cage; in 1992, he was Guest of Honor at the WorldCon in Orlando, Florida; in 1997 he was named a SFWA Grand Master; and in 2001 he was inducted into the Science Fiction Hall of Fame. A 2009 profile in the New York Times Magazine described Vance as ***"one of American literature’s most distinctive and undervalued voices."***
 
-Vance's last novel, the autobiography "This is Me, Jack Vance!", was released in the summer of 2009. In this book Vance gives us an intimate and fascinating glimpse into his rich and eventful life. Vance calls it "more of a landscape than a self-portrait -- or at least a ramble across the landscape that has been my life."
+Vance's last novel was *Lurulu* (2004), which he called his "swansong" — "after Lurulu I retired from writing fiction" (*This Is Me, Jack Vance!*, ch. 12). His autobiography, "This is Me, Jack Vance!", followed in 2009; it was not written but **dictated onto tape** and transcribed by his friend Jeremy Cavaterra. In this book Vance gives us an intimate and fascinating glimpse into his rich and eventful life. Vance calls it "more of a landscape than a self-portrait -- or at least a ramble across the landscape that has been my life."
 
-Jack Vance spent his 'post-writing' years making jazz music, he even released an entire jazz-album in xxxx, and kept abreast of what went on in the world (science, politics, general news) with a
-keen and honest interest in a steady stream of visitors and admirers.
+Jack Vance spent his 'post-writing' years making music — ukulele, harmonica, kazoo and banjo — and, together with his friend Kevin Boudreau, he recorded a jazz album, ***The Go For Broke Jazz Band***, released in 2013. He kept abreast of what went on in the world (science, politics, general news) with a keen and honest interest, and received a steady stream of visitors and admirers.
+
+# Life at a glance
+
+*Dates as given by the sources named; "Autobio" is* This Is Me, Jack Vance! *(chapter number follows). Where sources disagree this is noted in the relevant section below.*
+
+- **1916** — born 28 August in Pacific Heights, San Francisco; the middle of five children (Autobio 1).
+- **1921–22** — his grandfather buys the Little Dutch Slough property; the family moves to Green Lodge Ranch near Oakley in the Sacramento–San Joaquin delta; Iron House School (Autobio 1).
+- **1932–35** — finishes high school (1932), a term at Porterville junior college, then the Depression: farmhand, mine labourer, a year as bellhop and elevator operator at the Olympic Club, surveyor's rodman, cannery worker (Autobio 1–2).
+- **1937–41** — University of California, Berkeley, where he works on *The Daily Californian* (and writes jazz reviews for it); he leaves in spring 1941, "bored with university life". The memoir mentions no degree (Autobio 2–3; Locus, Aug 2012).
+- **1941** — electrician, electroplater and degaussing hand at Pearl Harbor; back in San Francisco "about the first of December" (Autobio 3).
+- **1942** — rigger at the Kaiser shipyards in Richmond; buys his first cornet (Autobio 3).
+- **1943–45** — Merchant Marine; writes the *Dying Earth* tales at sea (and, he says, *The Flesh Mask* and *Bird Island*) (Autobio 4). First published story: "The World-Thinker", *Thrilling Wonder Stories*, Summer 1945.
+- **After the war** — journeyman carpenter; meets and marries Norma Ingold (1946); the Berkeley "Ceramic Center" pottery shop (Autobio 5).
+- **1950** — *The Dying Earth*, his first book (Hillman).
+- **c.1951–52** — first trip abroad, paid for by the Twentieth Century Fox money from "Hard Luck Diggings": England by bicycle, the Tyrol, Vienna, Positano, Jersey, Paris; *Vandals of the Void* written along the way (Autobio 5; Colton News, 2 Aug 1952).
+- **1952–53** — *Captain Video* television scripts, first in New York, then from a farmhouse near Kenwood where Frank Herbert interviewed him for the *Press Democrat* (Autobio 6).
+- **1950s** — Lake Chapala, Mexico, with Frank and Beverly Herbert (he starts *Clarges* there); then the old shack in the Oakland hills that he and Norma would spend decades rebuilding (Autobio 6).
+- **1961** — son John born (Autobio 6).
+- **1965** — to Tahiti, where he writes "The Last Castle" to replace a story Frederik Pohl could not use (Autobio 6; Locus, Aug 2012).
+- **1969 and 1974** — the long family trips through Britain, Ireland and Europe, and round the world (see Travel).
+- **c.1980–early 1980s** — glaucoma; the start of the story told in *Eyesight and writing setup* below.
+- **1996–2004** — *Night Lamp*, *Ports of Call* and *Lurulu*, all written by a blind man with a talking computer.
+- **2008** — Norma dies on 25 March. **2009** — the memoir. **26 May 2013** — Vance dies at home in Oakland, aged 96.
 
 # Norma Vance
 
 ![image](./images/JackNormaVance_CNB_1997.jpg)
 
-Jack met Norma Vance in the early 1950s, and they were married shortly thereafter. Norma played a significant role in Jack's life, providing support and stability throughout his prolific writing career. Norma would type up Jack's manuscripts, which he wrote in longhand. She was a constant presence and collaborator, ensuring that Jack's creative output could continue smoothly despite the challenges of his meticulous writing process.
+Jack met Norma Genevieve Ingold (1927–2008), a Berkeley student, after the war, while he was working as a carpenter: in the memoir he spots "a very pretty girl sitting on the porch of a house petting a cat" over a back fence; "in due course we were married" (Autobio 5). Encyclopedia.com gives the wedding as 24 August 1946. (Norma herself, writing in 2003, remembered his first appearance — on her doorstep with a bag of donuts, asking for coffee — as "56 years" earlier, which would be about 1947; the sources are not fully reconciled.) Norma was "strongly supportive of my writing from the start", and "worked as hard as I have, if not more"; Vance dedicated the memoir to her.
 
-They had one Son, John Vance - who now manages the literary estate of Jack Vance and oversees the publication of his works through ***Spatterlight Press***.
+Norma typed Jack's manuscripts, which he wrote in longhand. She held office jobs during the early years, and was a constant presence and collaborator, ensuring that Jack's creative output could continue smoothly despite the challenges of his meticulous writing process. When Vance went blind, the work became hers in a new way: his printouts came to her as "a terrible mess; words half written, margins ragged, confusion everywhere", and "it is Norma's job to make order" (Paul Rhoads, visit of c.1996–97, *Extant* #15).
 
-(***source: 2016 *** John Vance: The Joy in the Complexity of Life – JACK VANCE, ALL-ROUND MAN AND SCIENCE-FICTION POET)"
+They had one son, John Vance (born 1961) — who now manages the literary estate of Jack Vance and oversees the publication of his works through ***Spatterlight Press***.
 
-"First drafts went to my mother for typing and correction of small errors and inconsistencies. Her first typewriters were manual, of course—and it was a big day when she got her first electric machine, an IBM Selectric. She carried a small manual machine while traveling.
-Returned to my father, the typed manuscript was scrutinized, pulled apart, re-assembled, written over, expanded, compressed and distilled. He was uncompromising about clarity and economy of expression, confident with vocabulary but disinclined to use a fancy word where a simple word would do. He was un-attached to his work and excised blocks of it without sentiment if he felt the story was not optimally advanced."
+(***source: 2016*** John Vance: The Joy in the Complexity of Life – JACK VANCE, ALL-ROUND MAN AND SCIENCE-FICTION POET)
 
-"My mother (Norma) typed a second draft, typically which required less editing, though large changes were still possible and not uncommon, to the final stage."
+> "First drafts went to my mother for typing and correction of small errors and inconsistencies. Her first typewriters were manual, of course—and it was a big day when she got her first electric machine, an IBM Selectric. She carried a small manual machine while traveling.
+> Returned to my father, the typed manuscript was scrutinized, pulled apart, re-assembled, written over, expanded, compressed and distilled. He was uncompromising about clarity and economy of expression, confident with vocabulary but disinclined to use a fancy word where a simple word would do. He was un-attached to his work and excised blocks of it without sentiment if he felt the story was not optimally advanced.
+> My mother (Norma) typed a second draft, typically which required less editing, though large changes were still possible and not uncommon, to the final stage.
+> The third typing was reviewed and corrected one last time. Paragraphs and sections might still be struck or rewritten. This copy generally went to the publisher."
 
-"The third typing was reviewed and corrected one last time. Paragraphs and sections might still be struck or rewritten. This copy generally went to the publisher. 
 # Travel
+
+Jack's works take us on journeys to faraway lands, and Jack himself was a keen traveler. He and Norma worked as they went: they would "find some romantic spot, rent a house or apartment, and there work sometimes as long as two or three months turning out a novel or set of stories" (Autobio 5). By John's fourteenth year the family had lived "well over two years overseas" (John Vance, 2016). In order, as far as the sources allow:
+
+- **c.1951–52** — England by bicycle (Stonehenge, Oxford, London), Fulpmes in the Tyrol, Vienna, Venice, Positano on the Amalfi coast, Jersey, Paris (Autobio 5; Colton News, 2 Aug 1952, which says nine months).
+- **Between the early 1950s and 1961 (years not given)** — Lake Chapala, Mexico; Ibiza, Morocco and the Canary Islands; by train towards Timbuktu — a "dream-place we would never visit": he turned back at Bamako when the money ran short (Autobio 6).
+- **1965** — Tahiti (a house at Paea) and then Bondi Beach, Australia (Autobio 6–7).
+- **1969–70** — liner *France* to Southampton, Cornwall, Scotland and the Isle of Skye, then the Molloys' cottage on Lough Corrib in Ireland ("the winter of 1969", John Vance 2016), then Aachen, Torremolinos, Corfu, Athens, Istanbul, Bulgaria, Romania, a science-fiction gathering at Heidelberg, and Bogotá (Autobio 8).
+- **1974** — round the world "when John was thirteen": Ireland, Madeira, Cape Town and a camping trip through South Africa and Rhodesia, a ship from Durban to Karachi, **three months on the houseboat *Bluebird* on Lake Nagin in Kashmir**, Kerala, Sri Lanka (lunch with Arthur C. Clarke), Singapore, Java, Bali and Borneo (Autobio 9). The carved walnut ceiling of the Oakland dining room was ordered by mail from the Srinagar woodcarver Mr. Peer.
+- **Conventions** — guest-of-honour trips to Melbourne (with John, and Terry Dowling), Stockholm (alone, driving through Norway), Tours (where Paul Rhoads took the Vances to a disappointing cassoulet) and elsewhere (Autobio 10).
+
+The travelling stopped when his sight did: "Our travels became a thing of the past, apart from the occasional junket to a convention" (Autobio 12).
 
 # Houseboats
 
@@ -44,22 +78,25 @@ Partners departed and others joined. Frank could not continue due to medical pro
 
 "Jack Vance, Biographical Sketch & Other Facts" edited by A E Cunningham - 2000
 
+***A note on dates.*** The houseboat is the best-known episode in Vance's life and the worst dated. The photograph above is captioned "circa 1962" (*Cosmopolis* #40). Norma Vance (2003) says Jack drew the plans "when John was still a baby" (John was born in 1961). The memoir tells it *after* the 1965 Tahiti and Australia trip, in the order: pontoons built in the front yard, launched at Point Molate, Frank Herbert dropping out after the sinking, Al Hall taking his place, mooring on the Mokelumne, and the boat given to Ali Szantho "about 1968 or '69" when Poul Anderson fell ill and Al Hall moved away (Autobio 7). Cunningham's sketch (above) says the idea arose "late in the '60s". In 2012 Vance told *Locus* it was "40 years ago" (c.1972). The most likely reading is that the plans date from c.1962 and the boat from c.1966–68, but no source settles it. Ali Szantho later ran it into rocks and it was lost; John Vance recalls it sank "for a second time" (2016).
 
 # Music
 
-Jack Vance was an accomplished musician, particularly skilled in playing the cornet and the ukulele. His passion for music was evident throughout his life, and he often incorporated musical themes into his writing. In his later years, Vance continued to play music, delighting friends and family with his performances.
+Jack Vance was an accomplished musician, particularly skilled in playing the cornet and the ukulele — and the harmonica (which he learned in second grade at Iron House School, and later called his best instrument), the banjo and the kazoo. His passion for music was evident throughout his life, and he often incorporated musical themes into his writing. In his later years Vance continued to play music, delighting friends and family with his performances.
 
 ![image](./images/1960-jam-session-alley-view.jpg)
-"1960 jam session, Alley View, San Francisco. Jack Vance is on the far left, playing the cornet.
+"1960 jam session, Alley View, San Francisco. Jack Vance is on the far left, playing the cornet."
 
 ![image](./images/1977-itw-vance-banjo1977.jpg)
-"1977 interview with Jack Vance, playing the banjo. (source: extant #23 ??? DOUBLECHECK))
+"1977 interview with Jack Vance, playing the banjo. (Source not yet confirmed: the earlier attribution to *Extant* #23 could not be verified — that issue mentions the banjo only in travel and wind-up accounts. A 1977 interview in *SF Review* is a candidate.)"
 
 He was specifically into pre-World War II jazz, and he played the cornet and the ukulele. Vance was part of the Berkeley/San Francisco traditional-jazz scene, and he knew and played with musicians including Dick Oxtot, P.T. Stanton and Sam Charters.
 
-The strongest evidence is P.T. Stanton’s recollection: he specifically tells a story about Jack Vance playing alongside Stanton. Stanton was active with Bob Mielke’s and Dick Oxtot’s groups during the 1950s.
+The strongest evidence is P.T. Stanton’s recollection: he specifically tells a story about Jack Vance playing alongside Stanton. Stanton was active with Bob Mielke’s and Dick Oxtot’s groups during the 1950s. The autobiography confirms the circle: Vance first heard Lu Watters' Yerba Buena Jazz Band in the early 1940s at the Big Bear roadhouse in the Oakland hills, then at the Dawn Club and Hambone Kelly's; he met trombonist **Bob Mielke** at the Berkeley Ceramic Center; and he lists the Saturday-night house band at the Larks Club in West Oakland — the Bearcats: Bob Mielke (trombone), P. T. Stanton (cornet), Bill Erickson (piano), Dick Oxtot (banjo), Bill Napier (clarinet), Pete Allen (bass) and Don Marchant (drums) — with whom he played and jammed at home (Autobio 3, 5, 12).
 
-He even released a jazz album in xxxx, with the ***Go-For-Broke Jazz Band***, together with Kevin Boudeau. The album features a collection of classic jazz standards, showcasing Vance's talent and love for the genre. His musical endeavors were a testament to his multifaceted creativity and his ability to excel in both literary and musical arts.
+His own instruments, in order (Autobio 1, 3, 9; John Vance 2020): the harmonica from second grade at Iron House School in the 1920s; a pawn-shop cornet in 1942 (swapped with the postman for a B-flat cornet he kept for life); the ukulele, which he taught himself **in the 1970s**; and two banjos bought in Singapore in 1974 for $40 each. Blindness ended his pottery and his sailing, but not his music: "He would provide a vigorous, even boisterous performance for anyone interested, until the end of his days" (John Vance, 2020). He remembered the cornet differently in 2002: "when my eyes went out I kind of hung it up".
+
+**The Go For Broke Jazz Band.** Paul Rhoads introduced Vance to the fan Kevin Boudreau in 2007; "Tuesdays without fail Kevin would show up to work through tracks with dad, which he would take home and carefully stitch together" (John Vance, 2020). Vance plays harmonica, ukulele and jug, sings, and plays the kazoo; Boudreau plays string bass and washboard (*Locus*, Aug 2012). The album, ***The Go For Broke Jazz Band***, was released by Spatterlight Press in **2013** (download only; sample tracks "'Till We Meet Again" and "Ding Dong Daddy from Dumas") — the autobiography already thanks Boudreau for "assisting me in the production of my own jazz record".
 
 SFWA Grand Master Jack Vance, 96, plays ukelele.
 
@@ -77,46 +114,107 @@ SFWA Grand Master Jack Vance, 96, plays ukelele.
 | ***The Dragon Masters*** | Hugo Award | 1963 |
 | ***The Last Castle*** | Nebula Award | 1966 |
 | ***The Last Castle*** | Hugo Award | 1967 |
-| ***Lyonesse: Madouc*** | World Fantasy Award | 1990 |
-| ***This Is Me, Jack Vance!*** | Hugo Award, Best Related Work | 2010 |
+| ***The Seventeen Virgins*** | Jupiter Award | 1975 |
 | Career achievement | World Fantasy Award, Life Achievement | 1984 |
-| Career recognition | Jupiter Award | 1975 |
+| ***Lyonesse: Madouc*** | World Fantasy Award | 1990 |
 | Career recognition | SFWA Grand Master | 1997 |
+| Career recognition | Science Fiction Hall of Fame | 2001 |
+| ***This Is Me, Jack Vance!*** | Hugo Award, Best Related Work | 2010 |
+
+Other honours on record: Guest of Honor, MagiCon (the 1992 Worldcon, Orlando); Seiun Award 1977 (*The Dragon Masters*); Gilgamesh Award 1988; Prix Utopia 1998; Emperor Norton Award 2005 (per the research record, from sfadb and Wikipedia; see the bibliography pages).
 
 # VIE (Vance Integral Edition)
 
-In the late 1990s, the Vance Integral Edition (VIE) project was initiated to create a comprehensive and authoritative collection of Jack Vance's works. This project aimed to restore Vance's texts to their original form, correcting errors and inconsistencies that had appeared in previous editions. The VIE has become an essential resource for scholars and fans alike, ensuring that Vance's literary legacy is preserved with the utmost fidelity.
+In the late 1990s (1998 or 1999, depending on the source), the Vance Integral Edition (VIE) project was initiated to create a comprehensive and authoritative collection of Jack Vance's works. This project aimed to restore Vance's texts to their original form, correcting errors and inconsistencies that had appeared in previous editions. The VIE has become an essential resource for scholars and fans alike, ensuring that Vance's literary legacy is preserved with the utmost fidelity.
 
-Paul Rhoads was the driving force behind the Vance Integral Edition, overseeing the meticulous process of collating, editing, and restoring Jack Vance's works to their intended form. His dedication and expertise have been instrumental in ensuring the accuracy and completeness of this comprehensive collection.
+Paul Rhoads was the driving force behind the Vance Integral Edition, overseeing the meticulous process of collating, editing, and restoring Jack Vance's works to their intended form. His dedication and expertise have been instrumental in ensuring the accuracy and completeness of this comprehensive collection. Vance himself credits him in the memoir's acknowledgements: "Paul Rhoads, who conceived the VIE", along with "Bob Lacovara, also instrumental in the production of the VIE".
 
-# Later Years, Eyesight and writing setup
+- **Scale** — a few hundred volunteers worldwide; the plan was cut from 60 to **44 numbered volumes** (announced by Paul Rhoads in *Cosmopolis* #10, October 2000).
+- **At the Vances'** — the first VIE work party met at Jack and Norma's house in Oakland in January 2000 (recalled by Edward Winskill, Jack Vance Message Board).
+- **Delivery** — the volumes were delivered to subscribers in two waves, in 2003 and 2005. Vance had asked in 1999 that the Ellery Queen mysteries be left out of the set; when fragments of them turned up in July 2003 at Boston University's Mugar Library (found by Chuck King), they were issued separately as **Volume 14 bis** in 2006 (*Cosmopolis* #46; *Extant* #13, #15).
+- **The end** — in late 2007 the VIE corporation was wound up at a "final meeting of the board of directors" held at the Vances' dining table, where Greg Hansen reported that the corporation had "achieved its stated purpose" and was able to pay Vance a royalty (*Extant* #23, January 2008).
 
-Vance's eyesight was failing already in the eighties (getting really bad during the Lyonesse years), which made it increasingly difficult for him to read and write.
+# Eyesight and writing setup
 
-Jack Vance's writing setup in his later years was adapted to accommodate his declining eyesight. He relied on a combination of assistive technologies and support from his wife, Norma, to continue his prolific writing career. This included the use of a computer program named "BigEd", displaying very large text on the screen, which allowed him to write and edit his works despite his visual impairments. Additionally, he had software written by a fan (name) to read the text aloud, enabling him to proofread and make revisions effectively. With the help of these tools and Norma's assistance, Vance was able to maintain his creative output and continue producing new works.
+*A chronology, oldest first. Where the sources disagree both are given; a short note on the open questions closes the chapter.*
 
-he'd just completed Madouc and was about to begin Ecce and Old Earth. He was experimenting with voice-synthesis software to permit his computer to read his manuscripts back to him. Between that and touch-typing he hoped to maintain a steady output of work. (***source: Joe Bergeron a visit 1989)
+## Always short-sighted (childhood to the 1970s)
+
+- **Glasses as a boy.** At Green Lodge Ranch in the 1920s he was "a weedy young fellow, rather bookish, with short dark hair, glasses—my eyes even in those days were bad" (*This Is Me, Jack Vance!*, ch. 1). At eight or nine an ophthalmologist told him he must stop reading "otherwise you're going to be blind when you get older" — a prophecy he later dismissed, since glaucoma "certainly isn't brought on by reading" (interview in *SF Weekly*, 2002).
+- **1943.** "Due to my rotten eyesight, I was probably 4-F anyway": to pass the seaman's medical he memorised the eye chart ("E; F B; L P E D…"), and at sea he sometimes failed to report approaching ships from the lookout post (ch. 3–4).
+- **1950s to 1970s.** He wrote longhand on a clipboard with four or five fountain pens, each filled with a different colour of ink, doodling as he thought, and Norma typed; when travelling he used one pen and a portable typewriter (ch. "Final Word"; John Vance, 2016). In the house-building years his eyesight was "very, very bad", yet his friend David Alexander watched him run a radial saw and clamber along beams twenty feet up (*Cosmopolis* #28, 2002).
+
+## Glaucoma (c.1980 to the early 1980s)
+
+- **The diagnosis.** In the memoir: "I went to have my eyes examined and was diagnosed with glaucoma. A doctor hit me with some lasers, but instead of curing the disease, scabs formed over my optic nerves and my vision quickly deteriorated" (ch. 12). He later added that "every time he operated on me my eyes got worse. He finally just gave up" (*SF Weekly*, 2002).
+- **When?** The memoir gives no year; it places the diagnosis after "by the mid-1980s the house was finished" and the revival of his pottery. His family put it earlier. John Vance: the last extension of the house was built in the later 1970s, and "when his eyesight deteriorated early in the 80's he stepped aside, and I took over" (2020). Norma Vance: glaucoma "was stealing Jack's eyesight" just as the ketch *Hinano* was being rigged and John was about to enter UC Berkeley (2003) — about 1979–81 by John's age. The family's dating is the earlier and the more consistent.
+- **What it cost him.** The kiln he had built with John was sold and the studio taken down: "When my eyes went out on me, I had to close down the pottery" (2003). The sailing plans ended too, and the long journeys with them.
+
+## The first word processor (early 1980s)
+
+- With the encouragement of his friend David Alexander, Vance got his first word processor in the early 1980s; Norma soon had one too, and "the chatter of her typing was replaced by the buzz of a printer" (John Vance, 2016).
+- ***The Green Pearl* was the first story he wrote on it** (John Vance, 2020). *Locus* for November 1984 reported that the book "went more quickly on Vance's new word processor", and printed a photograph of him captioned "Face to computer"; in January 1985 he told Jack Rawlins that "the word processor has really increased my volume. I used to write longhand, my wife would type it out, I'd go through it again, and she'd type it out again."
+- He liked to say that he "may well be the only writer who bypassed the typewriter completely, going straight from longhand to computer" (ch. 12). *Suldrun's Garden*, the first Lyonesse volume, was therefore the last long book written on paper.
+
+## Large print and a custom keyboard (1980s to the mid-1990s)
+
+- **DOS, BigEd and "architecture".** "He was never able to use a mouse or GUI, so we ran DOS", with a word processor, macros (SmartKey) for long names — "strings like 'Schwatzendale' were so much easier to input by macro" — and **BigEd** large-font software "provided by our friend Kim Kokkonen". John glued foam, metal, balsa wood, plastic and sandpaper to the keyboards "to improve navigation by feel, which we called 'architecture'; without these odd and unimportant-looking bits… he was unable to work." Vance himself, at his worst, could "make out words on the monitor if they were big enough — enlarged to about ten words per screen" (ch. 12). In his acknowledgements he thanks "Kim Kokonnen [sic], who provided the software which allowed me to write my last few books on the computer, thus facilitating my career."
+- **Late 1980s.** Bruce Webster, then working for Borland in the Santa Cruz area, recalled that Kokkonen "apparently also developed software to help Vance do word processing by greatly enlarging the text on the screen", and took him along on a visit to the Vances "back in the late 80s" (*Extant* #13, 2006).
+- **15 April 1989.** Marty Halpern: "Due to Jack's limited eyesight, he uses a bold marker to sign books, his signature filling the page from margin to margin." (Vance was still making pottery at that time, and was struggling with a glaze-mixing program.)
+- **Autumn 1989.** Joe Bergeron's visit (a few weeks after the October 1989 earthquake):
+
+  > "Jack seemed discouraged. The near-total loss of his eyesight had worsened a native cynicism. He described how blindness affected his life and work. I could well imagine the pain of blindness to someone so visually oriented, a man whose name is synonymous with color and vivid imagery. But it was clear that Jack had suffered no other loss of his faculties. His mind and wit were unmistakably sharp. At the time he'd just completed Madouc and was about to begin Ecce and Old Earth. He was experimenting with voice-synthesis software to permit his computer to read his manuscripts back to him. Between that and touch-typing he hoped to maintain a steady output of work."
+  >
+  > — Joe Bergeron, "A Visit to Jack Vance" (written for a MagiCon progress report, 1990)
+
+- **The Cadwal years.** *Araminta Station* (1987), *Ecce and Old Earth* (1991) and *Throy* (1992) belong to this period:
 
 ![image](./images/vancesetup.jpg)
 
-Jack Vance’s work station (***source: extant #23***). The most notable feature is certainly the keyboard with it’s modified keys. When Vance could still see, he used an extra large screen and special software to project the words a few inches high. Cadwal, forexample, was written during that period. By the time Vance wrote Lurulu this had become useless, and he depended totally on a mechanical read-back. Note the book-on-tape reader, to the right of the keyboard.
+Jack Vance’s work station (***source: Extant #23, Greg Hansen***). The most notable feature is certainly the keyboard with its modified keys. When Vance could still see, he used an extra large screen and special software to project the words a few inches high. Cadwal, for example, was written during that period. By the time Vance wrote Lurulu this had become useless, and he depended totally on a mechanical read-back. Note the book-on-tape reader, to the right of the keyboard.
 
+## The talking computer (from about 1996)
 
+- **Accent.** "As his vision became worse, my father depended more and more upon a text-to-speech processor called *Accent*, whose synthesized voice will always be in my head. Accent was only an aid at first while larger and larger fonts were used on-screen — using BigEd… but gradually it became the primary reference. Finally the monitor became superfluous, though I kept a small CRT in the system for maintenance, file-undeletions and so on" (John Vance, 2016). Vance called it "a box, speech hardware, that reads the text to me" (2003).
+- **When the voice took over.** In a Dutch newspaper interview of 1998, at 82, he said: "I have a computer that can talk. But I had to learn to operate it by the age of eighty" — that is, about 1996. Two visitors of that time agree: the 1997 Sci-Fi Channel programme *Sci-Fi Buzz* describes him as "past 80, and legally blind", still writing "on a specially equipped computer" with a large screen; and Paul Rhoads (visit of c.1996–97, written up in *Extant* #15) found that "Jack is blind… Jack uses a computer with a program called 'Accent', which reads back to him what he has written."
 
-(***source: 2016*** John Vance: The Joy in the Complexity of Life – JACK VANCE, ALL-ROUND MAN AND SCIENCE-FICTION POET)"
+![image](./images/sfbuzz04.jpg)
 
-John Vance: "In the 1980’s, with the help and encouragement of our friend David Alexander, my father got his first word processor, and it wasn’t long before my mother was similarly equipped. The chatter of her typing was replaced by the buzz of a printer. The process was the same but the tools were different, and manuscripts covered in colorful doodles became a thing of the past."
+- **2000.** A fan who telephoned the house was told by Norma that "Jack is older and he's nearly blind."
 
-As his vision became worse, my father depended more and more upon a text-to-speech processor called Accent, whose synthesized voice will always be in my head. ***Accent*** was only an aid at first while larger and larger fonts were used on-screen—using ***BigEd*** software provided by our friend ***Kim Kokkonen***; but gradually it became the primary reference. Finally the monitor became superfluous, though I kept a small CRT in the system for maintenance, file-undeletions and so on.
-He was never able to use a mouse or GUI, so we ran DOS. He used SmartKey heavily for keyboard aliasing (strings like “Schwatzendale” were so much easier to input by macro!). Keeping definitions up-to-date was my responsibility.
+## Writing blind: *Ports of Call* and *Lurulu* (1998 to 2004)
 
-Enhancements for his work and living spaces included desks, shelves, and platforms for monitors with keyboard shelves hanging from joists above, with castered platforms for his chair to roll easily into place, all of which I built to his specification. I glued materials to his keyboards to improve navigation by feel, which we called “architecture”; without these odd and unimportant-looking bits of foam, metal, balsawood, plastic and sandpaper he was unable to work.
+- By 2002 he was working on *Lurulu*: "I'm so slow on it because I find it terribly hard writing blind on computers. The computer speaks to me, but it's just so slow, I'm so terribly slow using it. I don't like being slow." Asked whether blindness had affected his very visual writing: "It doesn't bother me a bit. I have a memory and I can see things in my head" (*SF Weekly*, 2002).
+- **August 2003**, to the VIE volunteers: "Before, I could read up and down the page, and get a sense of the flow of the material; now, with my eyes out, I have to listen. I have a box, speech hardware, that reads the text to me… It's very much slower. I have to go back and forth, make sure that it isn't just a jumble of disconnected phrases." John added: "Writing is murderously difficult for Dad these days, it's really an excruciating process."
+- **What lay behind the abrupt end of *Ports of Call*.** It was meant to be one book and "became too long", so he cut it in half. John Vance (2016) asks readers of the "unflattering commentary" on that ending to remember that "he was struggling at that time with undiagnosed diabetes, and had been almost completely blind for many years. My mother's ability to assist effectively had also declined significantly by then."
+- ***Lurulu* (2004)** was written with the read-back alone (the *Extant* #23 caption above). Vance likened finishing it to "going through triage", and called it his "swansong".
 
-After Lurulu the PC was used only to organize his index of jazz music, and keep the telephone numbers of his friends ( This Is Me was dictated, and transcribed by Jeremy Cavaterra). Finally the PC was turned on only rarely, the phone numbers of his friends stored in the memory-dialer of his telephones—which were also “architecturalized” heavily.
+## After *Lurulu* (2004 to 2013)
+
+- "After Lurulu the PC was used only to organize his index of jazz music, and keep the telephone numbers of his friends (This Is Me was dictated, and transcribed by Jeremy Cavaterra). Finally the PC was turned on only rarely, the phone numbers of his friends stored in the memory-dialer of his telephones — which were also 'architecturalized' heavily." (John Vance, 2016)
+- He spent most of his waking hours listening to audiobooks — the Library of Congress "provides a wonderful service for the blind", which he praised — and to audio editions of *Scientific American*, *Discover* and *Popular Science* (ch. 12).
+- Frederik Pohl heard that, before his blindness was total, Vance "was still managing to get some writing done by scribbling a word or two, in giant letters, on each sheet of paper" (blog, April 2010; undated).
+- A household dog was kept as an "alert dog" to bark at visitors when John was out and Jack was alone "without eyesight" (visitor's account, 2010–11).
+- Looking back, in the memoir: "After my eyes went, my life became much simplified."
+
+![image](./images/vance_computer.jpg)
+
+Jack Vance’s setup, from the 2016 article by John Vance (above):
+
+(***source: 2016*** John Vance: The Joy in the Complexity of Life – JACK VANCE, ALL-ROUND MAN AND SCIENCE-FICTION POET)
 
 <https://www.youtube.com/watch?v=TvuoIpTy4Ks&t=1348s>
 
-![image](./images/vance_computer.jpg)
-![image](./images/sfbuzz04.jpg)
+### Open questions on the eyesight chronology
+
+- **Onset.** Family accounts say c.1980–early 1980s; the memoir's order of narration suggests the mid-1980s; the memoir also says he had been "blind for the last couple of decades" when dictating in 2008–09, which would mean about 1989. These describe different degrees of loss (diagnosis, legal blindness, near-total blindness) and need not conflict.
+- **Which novels, which tools.** The memoir says everything after *Lyonesse* — "Cadwal, Night Lamp, Ports of Call and Lurulu" — was written with the computer, speech included. The photograph caption above, Vance's 1998 remark and the 1996–97 visits fit a looser picture: large print for *Cadwal* and into the *Night Lamp* years, the talking computer taking over from about 1996. No source dates the changeover exactly.
+- **Tools.** BigEd (Kim Kokkonen) enlarged the text; Accent spoke it. Neither maker nor model of the speech unit is named in any source consulted so far, and the idea that "a fan wrote software to read the text aloud" is not supported: the fan-supplied software was the *large-print* program.
 
 # LEGACY - John Vance & Spatterlight Press
+
+John Vance manages the literary estate; see the [Spatterlight Press](./SpatterlightPress.md) page for the editions.
+
+# Sources for this page
+
+*This Is Me, Jack Vance!* (Subterranean Press 2009; Gollancz ebook 2011, ISBN 978-0-575-10994-0) · Jean Luc Esteban (ed.), *Jack Vance: Interviews* (2022) and *About Jack Vance: Testimonies – Anecdotes – Visits* (2nd ed. 2023), which reprint: *Locus* (Nov 1984); Jack Rawlins (Jan 1985); Marty Halpern (15 Apr 1989); Joe Bergeron (1989); *De Telegraaf* (1998); *SF Weekly* (2002); the VIE volunteers' teleconference (*Cosmopolis* #42, Aug 2003); Norma Vance (*Cosmopolis* #41, Aug 2003); David Alexander (*Cosmopolis* #28, Jul 2002); Paul Rhoads (*Extant* #15, Sep 2006); Fred Pohl (2010); John Vance (2016 interview; 2020 Q&A) · *Sci-Fi Buzz* transcript (1997) · *Extant* #13 (Apr 2006), #15 (Sep 2006), #23 (Jan 2008) · *Locus*, Aug 2012 · jackvance.com (Spatterlight Press) · Colton News, 2 Aug 1952 · Encyclopedia.com; the *Encyclopedia of Science Fiction*; sfadb. Full citations and the reasoning behind each date are in the project's research record (`vance-research-log.md` and `references/vance-life-and-works.md` §1a).
