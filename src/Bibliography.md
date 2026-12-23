@@ -1,5 +1,5 @@
 # Full Bibliography: First Publications
-Every Vance novel, collection, and short story, with **first appearance only** (magazine, book, or omnibus) and, where a work first appeared serialized in a magazine and only later as a standalone book, both dates. Compiled from `references/vance-life-and-works.md` (itself sourced from ISFDB, the FictionMags Index, sfadb, and Foreverness — see that file's §10 for full citations) and cross-checked against ISFDB's summary bibliography.
+Every Vance novel, collection, and short story, with **first appearance only** (magazine, book, or omnibus) and, where a work first appeared serialized in a magazine and only later as a standalone book, both dates. Compiled from `references/vance-life-and-works.md` (itself sourced from ISFDB, the FictionMags Index, sfadb, and Foreverness — see that file's §10 for full citations) and cross-checked against ISFDB's summary bibliography. Books *about* Vance (the Spatterlight "Backstage with Jack Vance" outlines and the Jean-Luc Esteban compilations) have their own second master list at the bottom of this page: [Vance-Related Works](#vance-related-works).
 ## Full chronological list — fiction and non-fiction
 Every Vance novel, short story, collection, and his one non-fiction book (the autobiography), in a single sequence sorted by earliest identifiable first-publication date (magazine/anthology serialization where it preceded book publication, otherwise the book date). Compiled from `VIE.md` and `references/vance-life-and-works.md` (ISFDB/FictionMags Index/sfadb/Foreverness) plus the 2018 Spatterlight addendum. Collections and omnibuses are dated to their own first edition, not to the stories they reprint.
 | Year | Title | Type | Series/notes | 1st publication |
@@ -204,8 +204,6 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 <a id="lurulu"></a>
 # 2004 *Lurulu*
 
-> *Lurulu* completes the two-volume *Ports of Call* sequence; additional information about the writing of its companion volume *Ports of Call* can be found in the companion book "Backstage with Jack Vance" by Spatterlight Press — the outline of the novel, some background stories, and details that didn't make it into the final book. See also the note under [Ports of Call](#ports-of-call).
-
 ## Editions
 
 ![SPSS 60 — Lurulu (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS60-Lurulu-Bergeron.jpg)
@@ -233,10 +231,10 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 
 **Sources:** this project's VIE.md (Vol. 43), Underwood-Miller.md (Underwood Books section), Jack.md (1995–2003 chronology; writing-blind section), Composition-Contexts.md; `references/vance-life-and-works.md` (§0 timeline 2000–2004, §5); *This Is Me, Jack Vance!* ch. 12 and Final Word; SF Weekly 2002; *Cosmopolis* #6, #42; *Extant* #23 (Hansen caption); Spatterlight English publication list (archived jackvance.com page, see SpatterlightPress.md); SPSS 59/60 cover scans (Joe Bergeron, visually confirmed); local archive (`BIBL and BIOG/CERON/` Lurulu VIE text and lexicon; `VIE Graphics Volume/Only Sketches/43 PORTS OF CALL -LURULU.jpg`; `MAPS/Various/Ports Of Calls & Lurulu Map.png`).
 
+> **Backstage with Jack Vance:** *Lurulu* itself has no Backstage volume — its writing is covered indirectly in **"Backstage with Jack Vance, Vol. 2: Outlines for Three Novels"** (Spatterlight Press, cover Howard Kistler, 174 pp), which prints the Ports of Call outline together with the outlines of *Ecce and Old Earth* and the unfinished Cadwal III (*Throy*); nearly ten years elapse between that outline and the finished *Lurulu*. See [spatterlight.nl](https://spatterlight.nl/). See also the note under [Ports of Call](#ports-of-call).
+
 <a id="ports-of-call"></a>
 # 1998 *Ports of Call*
-
-> Additional information about the writing of Ports of Call can be found in the companion book "Backstage with Jack Vance" by Spatterlight Press. It contains a lot of information about the writing of Ports of Call, including the outline of the novel, some background stories, and details that didn't make it into the final book.
 
 ## Editions
 
@@ -262,14 +260,14 @@ VIE Vol. 43 = *Ports of Call* + *Lurulu* as one volume — the set treats the tw
 - **Tor hardcover date within 1998** is not pinned locally beyond "April".
 - **Who decided to split the book in two** (Vance, the editor, or necessity) is not documented.
 - **SPSS Vol. 59 release date** is undocumented locally (the archived list gives first-publication years only).
-- **No local copy of "Backstage with Jack Vance"** exists in the archive yet; the blockquote above reproduces the site's original note.
+- **No local copy of the Backstage volumes** exists in the archive yet; the note at the bottom of this article reproduces the spatterlight.nl catalog entry (checked 2026-12-23).
 
-**Sources:** this project's VIE.md (Vol. 43), Underwood-Miller.md, Jack.md; `references/vance-life-and-works.md` (§0, §1a); *This Is Me, Jack Vance!* ch. 12 and Final Word; *SF Weekly* 2002; *Aberrations* #36 (Apr 1996); ISFDB/Dutch review site/dealer records for the Underwood limited edition (logged 2026-08-21); Spatterlight English publication list (archived jackvance.com page); SPSS 59/60 cover scans (Joe Bergeron, visually confirmed); local Dutch epub (*Havens in de…*, VERVALLEN NL E-BOEKEN); local maps (MAPS/Various).
+**Sources:** this project's VIE.md (Vol. 43), Underwood-Miller.md, Jack.md; `references/vance-life-and-works.md` (§0, §1a); *This Is Me, Jack Vance!* ch. 12 and Final Word; *SF Weekly* 2002; *Aberrations* #36 (Apr 1996); ISFDB/Dutch review site/dealer records for the Underwood limited edition (logged 2026-08-21); Spatterlight English publication list (archived jackvance.com page); SPSS 59/60 cover scans (Joe Bergeron, visually confirmed); local Dutch epub (*Havens in de…*, VERVALLEN NL E-BOEKEN); local maps (MAPS/Various); spatterlight.nl catalog entry for the Backstage series (visually confirmed 2026-12-23).
+
+> **Backstage with Jack Vance:** additional information about the writing of *Ports of Call* is found in **"Backstage with Jack Vance, Vol. 2: Outlines for Three Novels"** (Spatterlight Press, cover Howard Kistler, 174 pp) — the outline of the novel, some background stories, and details that didn't make it into the final book. (Vol. 2 also carries the outlines of *Ecce and Old Earth* and the unfinished Cadwal III, *Throy*.) See [spatterlight.nl](https://spatterlight.nl/). See also the note under [Lurulu](#lurulu).
 
 <a id="night-lamp"></a>
 # 1996 *Night Lamp*
-
-> ***Spatterlight Press*** has released a companion book called "Backstage with Jack Vance" which contains a lot of information about the writing of *Night Lamp*. It's the outline of Night Lamp, it gives an insight into the writing of the novel, some background stories, names of characters have been changed - some details from the outline didn't make it into the novel, it is a very interesting read for anyone who is interested in the writing process of Jack Vance.
 
 ## Editions
 
@@ -293,11 +291,14 @@ VIE Vol. 42 = *Night Lamp* alone. The signing at Sunnyvale on 9 November 1996 (t
 ## Open questions
 - **Series placement:** the master table calls *Night Lamp* non-series; it is often shelved with/adjacent to the Gaean Reach books (Wran district) — no local Vance statement settles it.
 - **SPSS Vol. 58 release date** is undocumented locally (the archived list gives first-publication years only).
-- **No local copy of "Backstage with Jack Vance"** exists in the archive yet; the blockquote above reproduces the site's original note.
+- **No local copy of the Backstage volumes** exists in the archive yet; the note and cover image at the bottom of this article are taken from the spatterlight.nl catalog (checked 2026-12-23).
 
-**Sources:** this project's VIE.md (Vol. 42), Underwood-Miller.md (Underwood Books section), Jack.md; `references/vance-life-and-works.md` (§0 1995–96, §1a eyesight chronology); *This Is Me, Jack Vance!* ch. 12 and Final Word; Sci-Fi Buzz 1997; *Extant* #15 (Rhoads); ISFDB/Wikipedia/SFE/L.W. Currey records for the Underwood limited edition (logged 2026-08-21); Spatterlight English publication list (archived jackvance.com page); SPSS 58 cover scan (Joe Bergeron, visually confirmed); local Dutch epub (*Nachtlamp*, VERVALLEN NL E-BOEKEN).
+**Sources:** this project's VIE.md (Vol. 42), Underwood-Miller.md (Underwood Books section), Jack.md; `references/vance-life-and-works.md` (§0 1995–96, §1a eyesight chronology); *This Is Me, Jack Vance!* ch. 12 and Final Word; Sci-Fi Buzz 1997; *Extant* #15 (Rhoads); ISFDB/Wikipedia/SFE/L.W. Currey records for the Underwood limited edition (logged 2026-08-21); Spatterlight English publication list (archived jackvance.com page); SPSS 58 cover scan (Joe Bergeron, visually confirmed); local Dutch epub (*Nachtlamp*, VERVALLEN NL E-BOEKEN); spatterlight.nl catalog entry for the Backstage series (visually confirmed 2026-12-23).
 
-> ***Spatterlight Press*** has released a companion book called "Backstage with Jack Vance" which contains a lot of information about the writing of *Night Lamp*. It's the outline of Night Lamp, it gives an insight into the writing of the novel, some background stories, names of characters have been changed - some details from the outline didn't make it into the novel, it is a very interesting read for anyone who is interested in the writing process of Jack Vance.
+> **Backstage with Jack Vance:** ***Spatterlight Press*** has released a companion book called **"Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline"** (cover Howard Kistler, 186 pp) which contains a lot of information about the writing of *Night Lamp*: it's the outline of the novel, it gives an insight into the writing process, some background stories, and names of characters have been changed — some details from the outline didn't make it into the novel. It is a very interesting read for anyone who is interested in the writing process of Jack Vance.
+
+![Backstage with Jack Vance, Vol. 1 — Nightlamp: an Outline (Spatterlight Press, cover by Howard Kistler)](./images/BackstageVol1-NightlampOutline-Kistler.jpg)
+*Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline — Spatterlight Press, cover by Howard Kistler, 186 pp. The first volume of the Backstage series; it presents Vance's draft outline of Night Lamp, "one revision short of being a finished work". Source: spatterlight.nl catalog, fetched 2026-12-23.*
 
 <a id="cadwal-1"></a>
 # 1987 *Cadwal I : Araminta Station*
@@ -522,3 +523,43 @@ The Spatterlight Press line did not reprint the 1950 collection whole: under the
 
 **Sources:** Jerry Hewett & Daryl F. Mallett bibliography, entries A1 (with sub-entries b–o), B17–B22 and the H&M foreword (archived extract, `research-notes/2026-12-23/hm_bib-extract.txt`); this project's VIE.md (Vol. 1), Underwood-Miller.md, Jack.md (biography); `references/vance-life-and-works.md` (§0 timeline, §4 textual history, §11 VanceMD fact-check); Spatterlight English publication list (archived jackvance.com page, see SpatterlightPress.md); SPSS cover scans (Konstantin Korobov, visually confirmed); *This Is Me, Jack Vance!* Ch. 3–5; Interviews p. 82 (rights auction); Lin Carter, *Imaginary Worlds* (quoted in H&M); disc notes (`research-notes/2026-12-22/disc_notes_bibliography.md`, corrected 2026-12-23).
 
+
+<a id="vance-related-works"></a>
+
+# Vance-Related Works: Books About Jack Vance
+
+This is a second master list, parallel to the fiction bibliography above: works **about** Jack Vance (his life, his process, his world) that were published alongside or after his career, chiefly by small-press and fan publishers. Two families dominate: the **Spatterlight Press "Backstage with Jack Vance" outlines** (Vance's own draft material) and **Jean-Luc Esteban's compilation books** (self-published on lulu.com).
+
+## The "Backstage with Jack Vance" series (Spatterlight Press)
+
+| Vol. | Title | Contents | Pages | Cover |
+| --- | --- | --- | --- | --- |
+| 1 | *Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline* | Vance's draft outline of *Night Lamp* (1996) — "one revision short of being a finished work"; shows what Vance himself cut and altered | 186 | Howard Kistler |
+| 2 | *Backstage with Jack Vance, Vol. 2: Outlines for Three Novels* | Completes the publication of Vance's outlines for his last four novels: *Ecce and Old Earth*; the unfinished Cadwal III (*Throy*); and *Ports of Call* (whose outline predates *Lurulu* by nearly ten years) | 174 | Howard Kistler |
+
+| | |
+| --- | --- |
+| ![Backstage with Jack Vance, Vol. 1](./images/BackstageVol1-NightlampOutline-Kistler.jpg) | ![Backstage with Jack Vance, Vol. 2](./images/BackstageVol2-OutlinesThreeNovels-Kistler.jpg) |
+| *Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline* (cover by Howard Kistler) | *Backstage with Jack Vance, Vol. 2: Outlines for Three Novels* (cover by Howard Kistler) |
+
+Both volumes carry the same cover device (Kistler) and were offered as paperback via Amazon's national stores; the VIE used Vance's final manuscripts extensively, and these Backstage books expose the earlier draft layer beneath them — for *Night Lamp* (Vol. 1) and for the late tetralogy (*Ecce and Old Earth*, the Cadwal books, *Ports of Call* → *Lurulu*) in Vol. 2. Note that *Lurulu* itself has **no** Backstage volume of its own; it is covered indirectly through the Ports of Call outline in Vol. 2.
+
+## The Jean-Luc Esteban books (lulu.com)
+
+French compiler Jean-Luc Esteban assembles Vance materials — interviews, fan contributions, cover checklists — and self-publishes them on lulu.com:
+
+| Title | What it is | Cover image |
+| --- | --- | --- |
+| *About Jack Vance* (236 pp) | A selection of 34 texts from authors, friends and fans about Vance | ![About Jack Vance](./images/EstebanAboutJackVance.jpg) |
+| *Vance's Interviews* (370 pp, 3rd ed. 2024) | A collection of 28 interviews with Vance (USA, Nederland, France, Germany) | ![Vance's Interviews](./images/EstebanVancesInterviews.jpg) |
+| *Interviews et textes de Jack Vance* (FR) | French-language companion: oral/written statements by Vance | ![Interviews et textes de Jack Vance (FR)](./images/EstebanInterviewsTextesFR.jpg) |
+| *Vance Bestiary* (hardcover) | Vance's creatures catalogued | ![Vance Bestiary](./images/EstebanVanceBestiary.jpg) |
+| *Jack Vance in Pulps* (hardcover) | Shows 97 first editions of Vance's short fiction in the pulps | ![Jack Vance in Pulps](./images/EstebanJackVanceInPulps.jpg) |
+| *Covers of Jack Vance's Sci-Fi and Fantasy Novels* | All Vance novel covers published worldwide, 1950–2026 | ![Covers of Jack Vance's sci-fi and fantasy novels](./images/EstebanCoversOfJackVance.jpg) |
+
+| | | |
+| --- | --- | --- |
+| ![About Jack Vance](./images/EstebanAboutJackVance.jpg) | ![Vance's Interviews](./images/EstebanVancesInterviews.jpg) | ![Vance Bestiary](./images/EstebanVanceBestiary.jpg) |
+| ![Jack Vance in Pulps](./images/EstebanJackVanceInPulps.jpg) | ![Covers of Jack Vance's sci-fi and fantasy novels](./images/EstebanCoversOfJackVance.jpg) | ![Interviews et textes de Jack Vance (FR)](./images/EstebanInterviewsTextesFR.jpg) |
+
+**Sources:** spatterlight.nl catalog (fetched 2026-12-23: Backstage Vol. 1 — 186 pp, cover Howard Kistler; Vol. 2 — 174 pp, "completes the publication of the author's outlines for his last four novels"); lulu.com shop pages for Jean-Luc Esteban (fetched 2026-12-23, cover thumbnails); the "Backstage with Jack Vance" blockquote notes originally placed on the jackvance.com stub pages (preserved above at the bottom of the *Night Lamp*, *Ports of Call* and *Lurulu* articles).
