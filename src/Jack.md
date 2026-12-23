@@ -214,6 +214,10 @@ Jack Vance at his "specially equipped computer", writing by touch-typing with th
 - A household dog was kept as an "alert dog" to bark at visitors when John was out and Jack was alone "without eyesight" (visitor's account, 2010–11).
 - Looking back, in the memoir: "After my eyes went, my life became much simplified."
 
+![image](./images/itw-vance-jack2009.jpg)
+
+Jack Vance in the redwood dining room of the family home, 2009 (*source: "In the Woods" video interview, 2009*). His right hand rests on a **pale-yellow box that appears to be the text-to-speech unit** — the machine described in the chapter as "a box, speech hardware, that reads the text to me" (Vance, 2003) and as the *Accent* processor (John Vance, 2016); no source names its maker or model, so the identification is UNVERIFIED. Books are displayed on the shelf behind him (including a copy of *The Flesh Mask*); the scene matches the audiobook years — most of his waking hours spent listening rather than reading (ch. 12).
+
 ![image](./images/vance_computer.jpg)
 
 Jack Vance’s setup, from the 2016 article by John Vance (above):
