@@ -3,3 +3,9 @@ authors = ["secret"]
 language = "en"
 src = "src"
 title = "Jack Vance Contextual Archive (updated 23-DEC-2026)"
+
+[output.html]
+# mdBook 0.5.0 added "sidebar heading navigation" (on by default), which dumps
+# every page H1/H2 into the sidebar. The VanceMD summary should only contain
+# SUMMARY.md entries, so disable it.
+sidebar-header-nav = false
