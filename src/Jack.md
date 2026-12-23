@@ -195,6 +195,8 @@ Jack Vance’s work station (***source: Extant #23, Greg Hansen***). The most no
 
 ![image](./images/sfbuzz04.jpg)
 
+Jack Vance at his "specially equipped computer", writing by touch-typing with the speech read-back running (*source: Sci-Fi Buzz*, Sci-Fi Channel, 1997 — the programme describes him as "past 80, and legally blind" at the word processor). Note the telephone beside the machine; the caption on the *Extant* #23 photo above (Greg Hansen) identifies the same era's kit — large screen, modified keyboard, book-on-tape reader.
+
 - **2000.** A fan who telephoned the house was told by Norma that "Jack is older and he's nearly blind."
 
 ## Writing blind: *Ports of Call* and *Lurulu* (1996 to 2003)
