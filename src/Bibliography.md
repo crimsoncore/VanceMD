@@ -310,7 +310,8 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 - **First book edition:** ***The Blue World***, **Ballantine U2169, May 1966**, 190 pp, $0.50, cover by **Vincent Di Fate** (H&M A23). Draft title: **"King Kragen"** — the name survives as the title of the giant octopus-deity, and H&M's novel list carries "King Kragen" among the titles.
 - **The 1964 issue:** Vance was the cover-listed lead. Also in the issue: "Descending" (Thomas M. Disch, folios 70–87), "The Boundary Beyond" (Florence Engel Randall, not cover-listed), "The Venus Charm" (cover-listed), plus Keith Laumer's "The Placement Test" article.
 - **VIE:** the novel is **Vol. 16** (Wave 2, 2005); the original magazine text is printed in **Vol. 44** (*Wild Thyme and Violets*, 2005). Both forms are in the set.
-- **Later standalone:** Subterranean Press, 2007, chapbook of the 1964 text (unverified — see Open questions).
+- **Later standalone:** Subterranean Press, 2007, chapbook of the 1964 text (cover art: floating lamp-towers at sunset; unverified — see Open questions).
+- **Spatterlight/VIE-as-paperback line:** the novel appeared as **SPSS Vol. 30 *The Blue World*** (cover by Marcel Laverdet; the archive holds the cover and a spine-moonlet photo dated 2020-12-29), and in Dutch as **VVW 30 *Blauwe Wereld*** (also Laverdet cover — Wil Ceron's cover map notes SPSS/VDE/VVW covers are frequently identical). The Dutch SPSS epubs have been received from Koen since 27 April 2017.
 - **Composition:** the magazine text was composed 1963–64 and expanded for the 1966 novel. No editor's correspondence on the expansion has been found.
 
 ## The 1964 → 1966 transformation
@@ -337,7 +338,7 @@ Vance kept his own machinery in both texts: the hoodwink lamp-code (Master Hoodw
 - **1984/1987** Presses Pocket 5193 (Siudmak); Grafton (UK), March, ISBN 0-583-12497-6.
 - **2005** VIE Vol. 16 (novel, Wave 2) and VIE Vol. 44 (magazine text, in *Wild Thyme and Violets*).
 - **2007** Subterranean Press chapbook of the magazine text (unverified).
-- **2013** Gollancz SF Gateway Omnibus, with *Big Planet* and *The Dragon Masters and Other Stories*. Digital: Dutch ebook *De Blauwe Were* (archive); VDE #32; SPSS #30 (cover by Marcel Laverdet).
+- **2013** Gollancz SF Gateway Omnibus, with *Big Planet* and *The Dragon Masters and Other Stories*. Digital: Dutch ebook *De Blauwe Were* (archive); VDE #32 (cover by C. Michael Taylor); SPSS #30 (cover by Marcel Laverdet); Dutch VVW #30 *Blauwe Wereld* (Laverdet cover). The SPSS line is the VIE text reissued as paperback; SPSS titles run parallel to the VIE volume numbers for this title.
 
 ## Open questions
 - **Subterranean 2007 *The Kragen*:** confirm it exists, its date, and whether it reproduces the Ziff-Davis text (fan-scholarly source only).
