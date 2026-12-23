@@ -184,7 +184,7 @@ Paul Rhoads was the driving force behind the Vance Integral Edition, overseeing 
 
 ![image](./images/vancesetup.jpg)
 
-Jack Vance’s work station (***source: Extant #23, Greg Hansen***). The most notable feature is certainly the keyboard with its modified keys. When Vance could still see, he used an extra large screen and special software to project the words a few inches high. Cadwal, for example, was written during that period. By the time Vance wrote Lurulu this had become useless, and he depended totally on a mechanical read-back. Note the book-on-tape reader, to the right of the keyboard.
+> Jack Vance’s work station (***source: Extant #23, Greg Hansen***). The most notable feature is certainly the keyboard with its modified keys. When Vance could still see, he used an extra large screen and special software to project the words a few inches high. Cadwal, for example, was written during that period. By the time Vance wrote Lurulu this had become useless, and he depended totally on a mechanical read-back. Note the book-on-tape reader, to the right of the keyboard.
 
 ## The talking computer (from about 1996)
 
@@ -195,7 +195,7 @@ Jack Vance’s work station (***source: Extant #23, Greg Hansen***). The most no
 
 ![image](./images/sfbuzz04.jpg)
 
-Jack Vance at his "specially equipped computer", writing by touch-typing with the speech read-back running (*source: Sci-Fi Buzz*, Sci-Fi Channel, 1997 — the programme describes him as "past 80, and legally blind" at the word processor). Note the telephone beside the machine; the caption on the *Extant* #23 photo above (Greg Hansen) identifies the same era's kit — large screen, modified keyboard, book-on-tape reader.
+> Jack Vance at his "specially equipped computer", writing by touch-typing with the speech read-back running (*source: Sci-Fi Buzz*, Sci-Fi Channel, 1997 — the programme describes him as "past 80, and legally blind" at the word processor). Note the telephone beside the machine; the caption on the *Extant* #23 photo above (Greg Hansen) identifies the same era's kit — large screen, modified keyboard, book-on-tape reader.
 
 - **2000.** A fan who telephoned the house was told by Norma that "Jack is older and he's nearly blind."
 
@@ -216,7 +216,7 @@ Jack Vance at his "specially equipped computer", writing by touch-typing with th
 
 ![image](./images/itw-vance-jack2009.jpg)
 
-Jack Vance in the redwood dining room of the family home, 2009 (*source: "In the Woods" video interview, 2009*). His right hand rests on a **pale-yellow box that appears to be the text-to-speech unit** — the machine described in the chapter as "a box, speech hardware, that reads the text to me" (Vance, 2003) and as the *Accent* processor (John Vance, 2016); no source names its maker or model, so the identification is UNVERIFIED. Books are displayed on the shelf behind him (including a copy of *The Flesh Mask*); the scene matches the audiobook years — most of his waking hours spent listening rather than reading (ch. 12).
+> Jack Vance in the redwood dining room of the family home, 2009 (*source: "In the Woods" video interview, 2009*). His right hand rests on a **pale-yellow box that appears to be the text-to-speech unit** — the machine described in the chapter as "a box, speech hardware, that reads the text to me" (Vance, 2003) and as the *Accent* processor (John Vance, 2016); no source names its maker or model, so the identification is UNVERIFIED. Books are displayed on the shelf behind him (including a copy of *The Flesh Mask*); the scene matches the audiobook years — most of his waking hours spent listening rather than reading (ch. 12).
 
 ![image](./images/vance_computer.jpg)
 
