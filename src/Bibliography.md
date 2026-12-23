@@ -15,7 +15,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1949 | The Howling Bounders | Short story | Magnus Ridolph | *Startling Stories*, Mar 1949 |
 | 1949 | The King of Thieves | Short story | Magnus Ridolph | *Startling Stories*, Nov 1949 |
 | 1950 | The Potters of Firsk | Short story | — | *Astounding*, May 1950 |
-| 1950 | *The Dying Earth* (collects the six stories below) | Novel/collection | Dying Earth | Hillman Periodicals, 1950 (book) |
+| 1950 | [*The Dying Earth*](#1950-the-dying-earth-1950) (collects the six stories below) | Novel/collection | Dying Earth | Hillman Periodicals, 1950 (book) |
 | 1950 | Turjan of Miir | Short story | Dying Earth | *The Dying Earth*, 1950 (book-original) |
 | 1950 | Mazirian the Magician | Short story | Dying Earth | *The Dying Earth*, 1950 (book-original) |
 | 1950 | T'sais | Short story | Dying Earth | *The Dying Earth*, 1950 (book-original) |
@@ -43,7 +43,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1952 | Cholwell's Chickens | Short story | Jean Parlier | *Thrilling Wonder Stories*, Aug 1952 |
 | 1952 | The Kokod Warriors | Short story | Magnus Ridolph | *Thrilling Wonder Stories*, Oct 1952 |
 | 1952 | Seven Exits from Bocz | Short story | — | *The Rhodomagnetic Digest*, v4#2, 1952 |
-| 1952 | *Gold and Iron* (also *Slaves of the Klau*) | Novel | Non-series | *Space Stories*, Dec 1952 (abridged, as "Planet of the Damned"); Ace, 1958 (book) |
+| 1952 | [*Gold and Iron*](#1952-gold-and-iron-1952) (also *Slaves of the Klau*) | Novel | Non-series | *Space Stories*, Dec 1952, as "Planet of the Damned"; Ace Double D-295, 1958, as *Slaves of the Klau*; full magazine text first in book form: Underwood-Miller, June 1982, as *Gold and Iron* |
 | 1953 | Three-Legged Joe | Short story | — | *Startling Stories*, Jan 1953 |
 | 1953 | The Mitr | Short story | — | *Vortex Science Fiction*, v1#1, 1953 |
 | 1953 | The World Between (also "Ecological Onslaught") | Short story | — | *Future Science Fiction*, May 1953 |
@@ -201,11 +201,9 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 | --- | --- |
 | ![image](./images/AboutVance.jpg) | ![image](./images/VanceInterviews.jpg) |
 
-
 <a id="lurulu"></a>
 
 # 2004 *Lurulu*
-
 
 <a id="ports-of-call"></a>
 
@@ -230,6 +228,25 @@ Spatterlight press hardcover has a foreword that talks about the eyesight issues
 <a id="big-planet"></a>
 
 # 1952 *Big Planet* (1952)
+
+## Editions
+
+![SPSS 04 — Big Planet (Spatterlight Press, cover by David Russell)](./images/SPSS04-BigPlanet-Russell.jpg)
+*SPSS Vol. 04 Big Planet — Spatterlight Press, cover by David Russell (the Dutch VVW and VDE covers frequently coincide; see Wil Ceron's cover map). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
+- **1952** *Startling Stories*, September.
+- **1957** Avalon Books, May, hardcover, 223 pp. Cut text.
+- **1958** Ace Double D-295, with *Slaves of the Klau*, 158 pp. Reprints the Avalon text "by arrangement with Avalon Books".
+- **1967** Ace G-661, 158 pp, "offset from the Ace Books D-295 plates" (Hewett & Mallett; the Wetzels bibliography misdates it 1957).
+- **1977** Coronet, April (Jim Burns cover), 158 pp, "offset from the Ace Books G-661 plates" (Hewett & Mallett); reprinted September 1982 with the same pagination. So the 1958 Ace, 1967 Ace and 1977/1982 Coronet editions are one cut text.
+- **May 1978** Ace paperback, 217 pp (cover by Vincent Di Fate; marked "Second Ace Books printing"). *Black Gate* and Wikipedia say this one restored the original text; Hewett & Mallett's notes do not, and its copyright page still reads "1957 … by arrangement with Avalon Books". Unresolved.
+- **June 1978** Underwood-Miller, 236 pp. The first documented restoration (Hewett & Mallett; *Fantasms*; Dusoulier points readers to it). The Avalon hardcover already existed, so this was not the first hardcover, only the first with the complete text.
+- **1989** VGSF/Gollancz, June (218 pp), and Tor, July (210 pp). Tor's copyright page uses the same "This edition copyright © 1978" formula as Underwood-Miller. The Gollancz page says "An abridged version of this novel was published in 1957 by Avalon Books and subsequently reprinted. This is the first unabridged version in book form", a claim that does not square with the 1978 edition (perhaps meant for Britain).
+- **2000/2002** Gollancz (SF Collectors' Editions).
+- **VIE Vol. 4** (Wave 1; delivered to subscribers in 2003 per this site's VIE page; some bibliographies date it 2002).
+- **2013** Gollancz SF Gateway Omnibus, with *The Blue World* and *The Dragon Masters and Other Stories*.
+- **2017** Spatterlight Press Signature Series vol. 4 (foreword by Michael Moorcock, cover by David Russell).
+- **French:** Opta, 1972, *La planète géante*, translated by Arlette Rosenblum. She later told an interviewer she "discovered with horror" that she had translated the redacted text after Norma sent her documents showing the cut. ISFDB lists the 2003 omnibus as "revised and completed" by Pierre-Paul Durastanti, which may mean restoration, though it does not say so.
 
 ***Big Planet*** is the clearest case in Vance's bibliography of a book whose text depends on which edition you read. For about twenty-five years the only book versions were cut and sanitised by a publisher's editor; the fuller magazine text only reached book form in 1978, and the Vance Integral Edition (VIE) is built on it.
 
@@ -270,21 +287,6 @@ Dusoulier's verdict is that the book editor worked carefully and often cleverly,
 
 This answers the question John O'Neill left open in his 2014 *Black Gate* column on the book ("WHY Avalon Books cut the original version, and WHAT they cut"). The "what" has been documented since 2002. The "why" is Dusoulier's inference (length plus house taste) and Norma's report about the name; no publisher's document has been found.
 
-## Editions
-- **1952** *Startling Stories*, September.
-- **1957** Avalon Books, May, hardcover, 223 pp. Cut text.
-- **1958** Ace Double D-295, with *Slaves of the Klau*, 158 pp. Reprints the Avalon text "by arrangement with Avalon Books".
-- **1967** Ace G-661, 158 pp, "offset from the Ace Books D-295 plates" (Hewett & Mallett; the Wetzels bibliography misdates it 1957).
-- **1977** Coronet, April (Jim Burns cover), 158 pp, "offset from the Ace Books G-661 plates" (Hewett & Mallett); reprinted September 1982 with the same pagination. So the 1958 Ace, 1967 Ace and 1977/1982 Coronet editions are one cut text.
-- **May 1978** Ace paperback, 217 pp (cover by Vincent Di Fate; marked "Second Ace Books printing"). *Black Gate* and Wikipedia say this one restored the original text; Hewett & Mallett's notes do not, and its copyright page still reads "1957 … by arrangement with Avalon Books". Unresolved.
-- **June 1978** Underwood-Miller, 236 pp. The first documented restoration (Hewett & Mallett; *Fantasms*; Dusoulier points readers to it). The Avalon hardcover already existed, so this was not the first hardcover, only the first with the complete text.
-- **1989** VGSF/Gollancz, June (218 pp), and Tor, July (210 pp). Tor's copyright page uses the same "This edition copyright © 1978" formula as Underwood-Miller. The Gollancz page says "An abridged version of this novel was published in 1957 by Avalon Books and subsequently reprinted. This is the first unabridged version in book form", a claim that does not square with the 1978 edition (perhaps meant for Britain).
-- **2000/2002** Gollancz (SF Collectors' Editions).
-- **VIE Vol. 4** (Wave 1; delivered to subscribers in 2003 per this site's VIE page; some bibliographies date it 2002).
-- **2013** Gollancz SF Gateway Omnibus, with *The Blue World* and *The Dragon Masters and Other Stories*.
-- **2017** Spatterlight Press Signature Series vol. 4 (foreword by Michael Moorcock, cover by David Russell).
-- **French:** Opta, 1972, *La planète géante*, translated by Arlette Rosenblum. She later told an interviewer she "discovered with horror" that she had translated the redacted text after Norma sent her documents showing the cut. ISFDB lists the 2003 omnibus as "revised and completed" by Pierre-Paul Durastanti, which may mean restoration, though it does not say so.
-
 ## The VIE connection
 - VIE Vol. 4 combines *The Rapparee*, *Big Planet* and *Vandals of the Void*. In October 2000 the plan was 145 pages, with estimated sizes of about 38K, 52K and 53K words (*Cosmopolis* #10).
 - It belonged to Wave 1. *Cosmopolis* #25 lists the people who prepared each volume: Dusoulier prepared *The Rapparee* and *Big Planet*, and Kurt Harriman *Vandals of the Void*. *Cosmopolis* #27 (June 2002) credits *Big Planet* among the completed texts.
@@ -301,6 +303,26 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 **Sources:** *Startling Stories*, Sept 1952 (scan); Patrick Dusoulier, "Big Planet, Big Scissors…", *Cosmopolis* #25 (Apr 2002), pp. 8–18; *Cosmopolis* #10 (Oct 2000), #25, #27 (June 2002); Foreverness title list; Jack Vance interview in *Science Fiction Review* #23 (Nov 1977), as reprinted in Esteban's *Jack Vance: Interviews*; Arlette Rosenblum interview (*Graal* HS 4, c.1991); ISFDB (title 1228, Series 622); Jerry Hewett & Daryl F. Mallett, *The Work of Jack Vance* (1994), entries A5 and B39, as held in the project archive; Levack & Underwood, *Fantasms*; pagesofpages checklist; Wetzels bibliography (1994); John O'Neill, "Vintage Treasures: Big Planet", *Black Gate*, 24 Aug 2014; Wikipedia, "Big Planet".
 
 # 1964 *The Kragen* → *The Blue World* (1964)
+
+## Editions
+
+![SPSS 30 — The Blue World (Spatterlight Press, cover by Marcel Laverdet)](./images/SPSS30-BlueWorld-Laverdet.jpg)
+*SPSS Vol. 30 The Blue World — Spatterlight Press, cover by Marcel Laverdet (the Dutch VVW 30 Blauwe Wereld cover is identical; SPSS/VDE/VVW covers frequently coincide). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
+- **1964** *Fantastic* 13:7, July, pp. 7–69 (Ziff-Davis; EMSH spot illustration; teaser page folio 6). (H&M B74)
+- **1966** Ballantine U2169, May, 190 pp, $0.50, Di Fate cover — "First edition: May, 1966." The root text of the paperback line below. (H&M A23)
+- **1967** German: *König der Wasserwelt*, trans. Brigit Bohusch, Munich: Moewig, Terra 508, DM 0.80, cover Karl Stephan. Pocket 50496.
+- **1970** Dutch: *Blauwe Wereld*, trans. Alex Jagtenberg, Amsterdam: Born SF22. French: *Un monde d'azur*, trans. Jacqueline Remillet, Paris: Laffont, March.
+- **1976** British: Mayflower 12497-6, 60p, Gino D'Achille cover (reprinted Feb 1977). Italian: *Pianeta d'acqua*, trans. M. Gavioli, Rome: Fanucci, 3000L, intro. de Turris/Fusco.
+- **1977** Ballantine/Del Rey 25784-7, $1.50 — text offset from the U2169 plates.
+- **1978** Le Livre de Poche 7018, 7f (Presses Pocket reissued it Dec 1984 with Siudmak cover); Dutch Meulenhoff SF132 combined volume with *De machines van Maz*, Paul Lehr cover.
+- **1979** Underwood-Miller, August, cloth, DJ Cathy Hill — 111 signed/numbered ($25), 589 trade ($15), 5 NFS; text offset from the Ballantine plates.
+- **1981** German: *Der Azurne Planet*, trans. Ronald M. Hahn, Moewig, 223 pp.
+- **1983** DAW UE1817, April, $2.25, Mattingly cover.
+- **1984/1987** Presses Pocket 5193 (Siudmak); Grafton (UK), March, ISBN 0-583-12497-6.
+- **2005** VIE Vol. 16 (novel, Wave 2) and VIE Vol. 44 (magazine text, in *Wild Thyme and Violets*).
+- **2007** Subterranean Press chapbook of the magazine text (unverified).
+- **2013** Gollancz SF Gateway Omnibus, with *Big Planet* and *The Dragon Masters and Other Stories*. Digital: Dutch ebook *De Blauwe Were* (archive); VDE #32 (cover by C. Michael Taylor); SPSS #30 (cover by Marcel Laverdet); Dutch VVW #30 *Blauwe Wereld* (Laverdet cover). The SPSS line is the VIE text reissued as paperback; for this title the SPSS volume number runs parallel to the VIE volume number (VIE Vol. 16 = SPSS Vol. 30).
 
 *The Kragen* is Vance's most condensed example of his "magazine text → novel" expansion: a complete novelette that became, nearly verbatim at its core, a 190-page novel two years later. The relationship runs opposite to [*Big Planet*](#big-planet): there, the publisher's editor cut the text down; here, Vance grew his own text up, and the later version is the authoritative one. The VIE prints both forms — the novel in Vol. 16 and the original magazine text in Vol. 44 — so the set contains the whole transformation.
 
@@ -324,25 +346,6 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 
 Vance kept his own machinery in both texts: the hoodwink lamp-code (Master Hoodwink Chaezy Zander of Tranque Float, eight thousand configurations), the author's invented orthography footnote with its dot-cluster table (folio 9), and the "Ship of Space… four Hoodwinks among the Eighty-Three" backstory gag.
 
-## Editions
-![SPSS 30 — The Blue World (Spatterlight Press, cover by Marcel Laverdet)](./images/SPSS30-BlueWorld-Laverdet.jpg)
-*SPSS Vol. 30 The Blue World — Spatterlight Press, cover by Marcel Laverdet (the Dutch VVW 30 Blauwe Wereld cover is identical; SPSS/VDE/VVW covers frequently coincide). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
-
-- **1964** *Fantastic* 13:7, July, pp. 7–69 (Ziff-Davis; EMSH spot illustration; teaser page folio 6). (H&M B74)
-- **1966** Ballantine U2169, May, 190 pp, $0.50, Di Fate cover — "First edition: May, 1966." The root text of the paperback line below. (H&M A23)
-- **1967** German: *König der Wasserwelt*, trans. Brigit Bohusch, Munich: Moewig, Terra 508, DM 0.80, cover Karl Stephan. Pocket 50496.
-- **1970** Dutch: *Blauwe Wereld*, trans. Alex Jagtenberg, Amsterdam: Born SF22. French: *Un monde d'azur*, trans. Jacqueline Remillet, Paris: Laffont, March.
-- **1976** British: Mayflower 12497-6, 60p, Gino D'Achille cover (reprinted Feb 1977). Italian: *Pianeta d'acqua*, trans. M. Gavioli, Rome: Fanucci, 3000L, intro. de Turris/Fusco.
-- **1977** Ballantine/Del Rey 25784-7, $1.50 — text offset from the U2169 plates.
-- **1978** Le Livre de Poche 7018, 7f (Presses Pocket reissued it Dec 1984 with Siudmak cover); Dutch Meulenhoff SF132 combined volume with *De machines van Maz*, Paul Lehr cover.
-- **1979** Underwood-Miller, August, cloth, DJ Cathy Hill — 111 signed/numbered ($25), 589 trade ($15), 5 NFS; text offset from the Ballantine plates.
-- **1981** German: *Der Azurne Planet*, trans. Ronald M. Hahn, Moewig, 223 pp.
-- **1983** DAW UE1817, April, $2.25, Mattingly cover.
-- **1984/1987** Presses Pocket 5193 (Siudmak); Grafton (UK), March, ISBN 0-583-12497-6.
-- **2005** VIE Vol. 16 (novel, Wave 2) and VIE Vol. 44 (magazine text, in *Wild Thyme and Violets*).
-- **2007** Subterranean Press chapbook of the magazine text (unverified).
-- **2013** Gollancz SF Gateway Omnibus, with *Big Planet* and *The Dragon Masters and Other Stories*. Digital: Dutch ebook *De Blauwe Were* (archive); VDE #32 (cover by C. Michael Taylor); SPSS #30 (cover by Marcel Laverdet); Dutch VVW #30 *Blauwe Wereld* (Laverdet cover). The SPSS line is the VIE text reissued as paperback; for this title the SPSS volume number runs parallel to the VIE volume number (VIE Vol. 16 = SPSS Vol. 30).
-
 ## Open questions
 - **Subterranean 2007 *The Kragen*:** confirm it exists, its date, and whether it reproduces the Ziff-Davis text (fan-scholarly source only).
 - **The exact expansion delta:** no Dusoulier-style line-by-line of 1964-vs-1966 has been published. Both texts are in the VIE set; a diff would settle character and name changes precisely.
@@ -351,25 +354,100 @@ Vance kept his own machinery in both texts: the hoodwink lamp-code (Master Hoodw
 - **H&M "King Kragen":** the H&M novel list includes "King Kragen" as a title — consistent with the draft-title account, but worth an ISFDB cross-check.
 
 **Sources:** *Fantastic* 13:7, July 1964 (local scan, `PULPS/Complete Pulps (JLE)/1964-07 The Kragen/`, read visually 2026-12-23); Jerry Hewett & Mallett bibliography, entries A23 and B74 (as held in `Bio EPUBS/`); Wikipedia, "The Blue World"; this project's VIE.md (Vols. 16, 44) and SubterraneanPress.md pages.
+# 1952 *Gold and Iron* (1952)
 
-# 1952 Gold and Iron (1952)
-Gold and Iron was originally published in "Space Stories" magazine, December 1952, under the title "Planet of the Damned". The story was later published in book form by Ace Books in 1958, under the title "Gold and Iron". The VIE edition is missing a few paragraphs that were present in the original magazine version and the Underwood-Miller edition. The Spatterlight edition has the complete text.
+## Editions
+![SPSS 09 — Gold and Iron (Spatterlight Press, cover by Peter White)](./images/SPSS09-GoldAndIron-White.jpg)
+*SPSS Vol. 09 Gold and Iron — Spatterlight Press, cover by Peter White (visually confirmed 2026-12-23: Spatterlight logo, exploding-nebula scene, rooftop figure). The Dutch line carries it as VVW 09 Slaven van de Klau (also Peter White); the VDE edition is numbered 09 with a Ronald Marc cover. Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
-# 1950 The Dying Earth
+- **1952** *Space Stories*, Vol. 1 No. 2, December, pp. 11–88, as **"Planet of the Damned"** (25¢; cover artist unsigned in the scan — Earle K. Bergey illustrated interior work; the local scan of the issue is image-only, 80 pp). (H&M B41)
+- **1958** Ace Double **D-295**, as ***Slaves of the Klau***, 125 pp, $0.35, cover by Ed Emshwiller — bound back-to-back with *Big Planet* (the same double as that novel; H&M A9: "Bound with Big Planet (A5b)"). NOTE: the Ace book is titled *Slaves of the Klau*, not *Gold and Iron*; this page previously said otherwise (corrected 2026-12-23).
+- **1960** German: *Magarak, Planet der Hölle*, trans. Walter Ernsting, Berlin: Widukind-Verlag, 270 pp, DM 6.80. (H&M A9b)
+- **1978** Italian: *Gli Schiavi del Klau*, Solaris, I Libri di Solaris No. 2, 1500L. (H&M A9c)
+- **1980** British: Coronet 24874-2, March, 122 pp, 85p; reissued March 1982, 128 pp, £1.10. (H&M A9d/db) Dutch: Meulenhoff, *Slaven van de Klau* — the archive holds the Dutch Meulenhoff ebook (1980) of ~48,500 words, bound in a multi-title Meulenhoff epub.
+- **1982** ***Gold and Iron***, Underwood-Miller, June, cloth, green boards, DJ Ned Dameron — the restoration: "This First Cloth Edition is the complete text of the first magazine publication, which contained the author's original text. It restores the author's chosen title for the book, *Gold and Iron*." Print run: 200 signed/numbered ($25, gold cloth, limitation page), 544 trade ($15), 20 NFS/presentation, 11 lettered ($160, quarterbound calfskin with marbled boards). (H&M A9e)
+- **1984** French: *La planète maudite*, trans. Isabelle Delord, Presses de la Cité, 190 pp. (H&M A9f)
+- **2003** VIE Vol. 7 (Wave 1), combined with *Clarges* and *The Languages of Pao*.
+- **2015** Subterranean Press, *Grand Crusades: The Early Jack Vance*, Vol. 5 (ed. Dowling & Strahan), 1,000 copies — carries *Gold and Iron*.
+- **SPSS Vol. 09** *Gold and Iron* (Spatterlight Press; Peter White cover; first-publication year 1958 on the archived jackvance.com list; SPSS release year undocumented locally) — per this page's note the Spatterlight edition has the complete text.
 
-decided to enroll as a freshman at the University of California, Berkeley. He initially studied physics but quickly switched to English and joined the staff of the university newspaper, the Daily Californian, an activity he was passionate about, writing articles on jazz.
-Finally, after a few years of a tedious university life, he decided to enlist in the Navy as an "electrician" and went to work at the Honolulu Naval Shipyard. The attempt fails and he returns to San Francisco (one week before the attack on Pearl Harbor!).
-With war declared, he found work as a rigger at the Richmond shipyard.
-Around this time, he bought a cornet and practiced music diligently.
+***Gold and Iron*** is the most heavily retitled novel in Vance's early output: one text that reached readers under three different titles in three languages within three decades — "Planet of the Damned" (magazine), *Slaves of the Klau* (Ace), *Gold and Iron* (Underwood-Miller 1982, which restored both Vance's chosen title and, per H&M, his original text). It is also a favourite: John Vance named it among his father's favorites, and Vance himself treated its Turk Murphy–at-Hambone-Kelly's passage as autobiographical (Autobio pp. 170–171, 179).
 
-In 1943, to avoid conscription, which now extended to those with deferments, he enlisted as a seaman in the merchant navy (he cheated on the medical examination by memorizing the vision test) and embarked on his first voyage to Australia.
-He spent the entire war on ships sailing in the Pacific. Having a lot of free time, he took advantage of it to write his first short stories: six stories that would become the collection *The Dying Earth*, published in 1950, as well as two detective novels (*The Flesh Mask* and *Isle of Peril*).
-He finally disembarked and moved in temporarily with his mother. He managed to find work as a carpenter, a trade he learned and enjoyed. He wrote his first published short story: *The World Thinker*.
-He met Norma Ingold, whom he married soon after.
-The newlyweds were both interested in pottery and decided to open a shop (the "Ceramic Center") on College Avenue in Berkeley. However, the business wasn't profitable, and they had to sell. Norma encouraged him to write, but he still had to work in carpentry to support the couple.
-They moved to Berkeley with their two cats. He was determined to write "a million words a year" and quickly wrote several short stories, which caught the attention of 20th Century Fox, who offered him a screenwriting contract. They moved to Hollywood. The experience didn't last, but it earned them enough money to organize a trip to Europe. He also published the first stories in the Magnus Ridolphus series.
-First trip: They sailed to Southampton for a tour of England and then Austria, where they stayed for several months, writing some short stories. They then traveled to Venice, then Naples, and finally Positano, where they settled to finish the novel "The Vandals of the Void."
-Back in the US, Vance was contacted by his agent, Scott Meredith, who offered him a well-paid scriptwriting job for the TV series Captain Video and His Video Rangers. Vance and Norma moved to New York but returned to Kenwood, California, after a few months. Vance's overly ironic style had ultimately alienated the producer, and their collaboration ended.
-In 1950, he published *The Dying Earth*, based on short stories he had written while serving in the Merchant Marine. Vance also wrote *Big Planet*, which was published in 1952 in *Startling Stories* and then in an abridged and expurgated book version in 1957 (see [*Big Planet*](#big-planet)), along with about ten other short stories.
+## At a glance
+- **First publication:** *Space Stories*, Vol. 1 No. 2, **December 1952**, pp. 11–88, as **"Planet of the Damned"** (cover verified against the local scan: "Featuring Planet of the Damned by Jack Vance", 25¢, "A Thrilling Publication"). (H&M B41)
+- **First book edition:** **Ace Double D-295**, 1958, as ***Slaves of the Klau***, 125 pp, $0.35, Emshwiller cover, bound with *Big Planet* — the same double that carried *Big Planet*.
+- **Length:** ~48,500 words (word count of the Dutch Meulenhoff text, *Slaven van de Klau*, counted locally 2026-12-23; the Ace/UM English texts were not counted here).
+- **Full text first in book form:** **Underwood-Miller**, June **1982**, as *Gold and Iron* — 200 signed/numbered copies with limitation page; "the complete text of the first magazine publication, which contained the author's original text" (H&M A9e).
+- **VIE:** Vol. 7 (Wave 1, 2003), with *Clarges* and *The Languages of Pao*.
+- **Title trail:** "Planet of the Damned" (SS 1952) → *Slaves of the Klau* (Ace 1958) → *Gold and Iron* (UM 1982; SPSS 09; VDE 09) / *Magarak, Planet der Hölle* (German 1960) / *Gli Schiavi del Klau* (Italian 1978) / *La planète maudite* (French 1984) / *Slaven van de Klau* (Dutch).
+- **John Vance's list of his father's favourites** includes *Gold and Iron* (a.k.a. *Slaves of the Klau* / *Planet of the Damned*) — John Vance interview 2016.
 
-SOURCE : 
+## Three titles, one book
+The title changes are not random publisher tampering; each marks a change of authority:
+
+1. **"Planet of the Damned"** — the magazine title Vance sold *Space Stories* in 1952 (his own title for the piece; he later chose *Gold and Iron* as the book title, per the UM 1982 copyright page).
+2. ***Slaves of the Klau*** — the Ace Double's 1958 title. Ace's D-295 double paired it with *Big Planet*; the pairing means the two novels have shared a single physical format since 1958 (and were re-bound together in later printings of the double).
+3. ***Gold and Iron*** — "the author's chosen title for the book" (H&M A9e collation), restored by Underwood-Miller in 1982 together with the complete magazine text. Spatterlight continues the title in SPSS Vol. 09.
+
+The pattern echoes *Big Planet* ("A Complete Novel" billed as such in *Startling Stories*, then bowdlerised by Avalon in 1957) — but here the restoration came thirty years later and under Vance's own imprint-adjacent auspices (Tim Underwood's house), and unlike *Big Planet* no organized bowdlerisation is documented for the Ace text: H&M's A9 collation does not flag a cut, and the claim that the VIE edition "is missing a few paragraphs that were present in the magazine and the UM edition" (the original note on this page) remains the only cut claim on record and has not been line-verified.
+
+## The VIE connection
+- VIE Vol. 7 (Wave 1) combines *Gold and Iron*, *Clarges* and *The Languages of Pao*; the VIE graphics volume carries the volume's sketch page ("07 GOLD AND IRON - CLARGES - THE LANGUAGES OF PAO", local archive).
+- The VIE text's relation to the magazine text follows the project's standing rule: restored to the best available published text. Whether the VIE *Gold and Iron* descends from the UM 1982 restoration or was reset from the magazine text has not been documented locally — see Open questions.
+- The Spatterlight edition derives from the VIE (per this site's standing note), and per the original note on this page carries the complete text.
+
+## Open questions
+- **Does the VIE edition really miss paragraphs?** The original note on this page asserted the VIE text lacks paragraphs present in the magazine and UM editions. No line-by-line comparison has been done; the local archive holds the Dutch Meulenhoff text and the image-only magazine scan, which would allow one.
+- **Ace D-295 text:** H&M's A9 collation notes no cut, but no full collation of the Ace text against the magazine exists locally.
+- **SPSS Vol. 09 release year** is undocumented locally (only the SPSS list's first-publication year 1958 and undated cover files).
+- **Magazine illustrator:** the scan's interior art is attributed to Earle K. Bergey in the archive's filenames; the issue masthead was not checked for a credit line (scan is image-only).
+
+**Sources:** *Space Stories* Vol. 1 No. 2, December 1952 (local scan: `PULPS/All as PDF (ONLY Vance)/Planet of the Damned - Space Stories-1952-12.pdf`; cover scan: `PULPS/Front Covers (Pulps)/`), read visually 2026-12-23; Jerry Hewett & Daryl F. Mallett bibliography, entries A9 (with sub-entries b–f) and B41; local Dutch Meulenhoff epub (*Slaven van de Klau*, 1980); John Vance interview 2016 (favourites); *This Is Me, Jack Vance!* / Autobio pp. 170–171, 179 (Turk Murphy passage); SPSS cover scan (Peter White, visually confirmed); SPSS Vol. 01–62 list (archived jackvance.com page, see `SpatterlightPress.md`); VIE.md Vol. 7; SubterraneanPress.md (Grand Crusades 2015 contents).
+
+# 1950 *The Dying Earth* (1950)
+
+## Editions
+
+![SPSS 26 — Mazirian the Magician (Spatterlight Press, cover by Konstantin Korobov)](./images/SPSS26-Mazirian-Magician-Korobov.jpg)
+*SPSS Vol. 26 Mazirian the Magician — Spatterlight Press, cover by Konstantin Korobov, subtitled "Tales of the Dying Earth, Book 1" (covers for Vols. 26–29 carry "Book 1–4" in the filename series "The Dying Earth 01–04"). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
+- **1950** Hillman Periodicals No. 41, paper, 176 pp, $0.25, cover by Nolan (H&M A1). The first book publication of all six stories — none had appeared in a magazine; the only pre-book appearance was a preview snippet in *Worlds Beyond*. Hillman folded almost at once (Lin Carter, *Imaginary Worlds*: the firm "earned our undying gratitude by publishing them in book form"; the H&M foreword recalls the publisher being "gone out of business almost at once and only a few copies… distributed").
+- **1962** Lancer 74-807 (Emshwiller cover, $0.75) — the first printing with chapters 2 and 3 in the correct order ("Ulan Dhor Ends a Dream" retitled "Ulan Dhor"); the Hillman printed those chapters out of order and misspelled "Guyal of Spere" (H&M A1b).
+- **1963** Italian: *Crepuscolo della Terra* (Ponzoni, Romanzi del Cosmo 127; H&M A1c). **1969/1972** Lancer reprints 74-547 and 75373, "text offset from the Lancer 74-807 plates" (A1bb/A1bc).
+- **1971** Brazilian: *A Agonia da Terra*, trans. Francisco Bittencourt (Bruguera; A1d). **1972** British Mayflower 12091-1, 25p (A1e, reprinted Nov 1972 at 30p; Panther reprints 1981/1985).
+- **1974** Italian Fanucci *Crepuscolo di un mondo* (bound with *The Eyes of the Overworld*; A1f); Dutch Meulenhoff SF74 *De Stervende Aarde*, trans. Warner Flamen, Bruynel cover (A1g; cloth 1981, third printing 1987 with Kay Nielsen cover).
+- **1975** Japanese: *Shumatsuki No Akai Chikyu*, trans. Hanatsu Hibiki, Kubo Shoten, DJ Takebe Motoichiro (A1h).
+- **September 1976** Underwood-Miller, first hardcover (A1i): 111 signed/numbered copies ($25) + 11 signed/lettered "for those individuals who contributed to this edition" + 1000 trade ($15); DJ and interior illustrations by George Barr; map concept: Tim Underwood; hand-printed covers, silk screening by Marion Grant. The founding title of Underwood-Miller (see [Underwood-Miller.md](Underwood-Miller.md)).
+- **1977** Pocket 81092 (Hildebrandt cover); **1979** Pocket 83152-6 (Patrick Woodroffe cover); **1982** Timescape 44184-1 (A1j/jb/jc). French: *Un monde magique*, trans. France-Marie Watkins, J'ai Lu 836, May 1978, Druillet cover (A1k). Swedish (Delta 1983), German Heyne *Die Sterbende Erde* 1983 (Karel Thole cover).
+- **April 1986** Baen 65564-7 (Victoria Poyser cover, $2.95) (A1n). **1987** Spanish: *Tierra Moribunda*, trans. M. Ferrán (Ultramar; A1o).
+- **2001–2003** Vance Integral Edition **Vol. 1**, *Mazirian the Magician* (Wave 1, spring 2003 delivery) — the first main-set volume; Vance's preferred title for the cycle.
+- **2016ff** Spatterlight Press split the cycle into four volumes: **Vol. 26** *Mazirian the Magician* (1950), **Vol. 27** *Cugel the Clever* (1966), **Vol. 28** *Cugel: The Skybreak Spatterlight* (1983), **Vol. 29** *Rhialto the Marvellous* (1984) — all with covers by Konstantin Korobov. The 1950 collection is therefore SPSS Vol. 26, not a single SPSS volume.
+
+## At a glance
+- **First publication:** *The Dying Earth*, Hillman Periodicals No. 41, 1950 (paperback original #41), 176 pp, $0.25. All six stories book-original (VIE.md; H&M B17–B22): "Guyal of Sfere," "Liane the Wayfarer" (also as "The Loom of Darkness," *Worlds Beyond*, Dec 1950), "Mazirian the Magician," "T'sais," "Turjan of Miir," "Ulan Dhor Ends a Dream" (retitled "Ulan Dhor" from Lancer 1962).
+- **Composition:** drafted aboard in the Merchant Marine, 1943–46 (Autobio Ch. 4; Rotella: "on a clipboard on a freighter deck in the South Pacific"). The Foreverness chronology dates the Dying Earth material to 1944 — a conflict noted in the KB (see Open questions). The first novel was *To Live Forever*, published under another title; Vance told a 1997 GM audience his first novel was *To Live Forever* "published under something else entirely" (see Open questions).
+- **Economics:** the first book's rights sold at auction for $5,000 — "10x my original fee" (Interviews p. 82).
+- **Preferred title:** *Mazirian the Magician* (VIE Vol. 1; SPSS Vol. 26 uses it).
+- **VIE:** Vol. 1, *Mazirian the Magician* (the edition's first main-set volume). A revised "Guyal of Sfere" appears separately in Vol. 44 (*Wild Thyme and Violets*, 2005).
+- **Legacy:** Gary Gygax's *Dungeons & Dragons* "Vancian magic" borrowed heavily from these stories; fan correspondence in Vance's files included letters from the young Ursula K. Le Guin, Paul Allen, and Gygax (KB §1, per Rotella 2009). C. S. Smith was "the only influence on The Dying Earth," Vance said (disc notes).
+
+## The 1950 Hillman book
+The Hillman original is the root of the paperback line: the 1962 Lancer printing "fixed" only the Hillman's chapter order and title; the Lancer 1969/1972 reprints are plate-offsets of 1962. Underwood-Miller's 1976 cloth was the first hardcover; H&M records no textual change for it ("Original paperbound edition copyright 1950"), so the cycle's text was never cut for book form — unlike *Big Planet*, whose Avalon 1957 book was a publisher's cut. The Hillman's defects are typographical: chapters 2 ("Turjan of Miir") and 3 ("T'sais") printed out of order, and the chapter-6 heading misspelled "Guyal of Spere" (H&M A1).
+
+The Hillman book's scarcity is part of Vance's fan history: the H&M foreword recalls spending months looking for it in 1950–51 ("I read it again… as powerful as it had been at first acquaintance in January of 1951"), and Lin Carter's *Imaginary Worlds* essay remembers Sam Merwin's early rejection of Vance's "pseudo-Cabellian fantasies" — the same editor who bought "The World-Thinker" — before Hillman printed the fantasies in 1950.
+
+## Translations and the Spatterlight split
+Translations proliferated from the 1960s: Italian 1963 and 1974, Brazilian 1971, Dutch 1974/1981/1987, Japanese 1975, French 1978 (Druillet cover), Swedish and German 1983, Spanish 1987 (H&M A1 family). The Spatterlight Press line did not reprint the 1950 collection whole: under the cycle's VIE-era titles it split the Dying Earth into **Vols. 26–29** (Mazirian the Magician; Cugel the Clever; Cugel: The Skybreak Spatterlight; Rhialto the Marvellous), all covered by Konstantin Korobov (2021 file dates). Vols. 27–29 correspond to the later novels *The Eyes of the Overworld* (1966), *Cugel's Saga* (1983) and *Rhialto the Marvellous* (1984); only Vol. 26 carries the 1950 book.
+
+## The VIE connection
+*The Dying Earth* is the cycle's foundation: VIE Vol. 1, *Mazirian the Magician*, opens the main set (Wave 1, delivered spring 2003). The VIE text follows the project's standing rule — restored to the best available published text; for the 1950 collection that is the Hillman book with its chapter order corrected. The revised "Guyal of Sfere" text in Vol. 44 is the cycle's only Vance-revised story from the 1950 set.
+
+## Open questions
+- **Composition dating:** Autobio Ch. 4 says the Dying Earth stories were written at sea during the war (1943–46); the Foreverness chronology says 1944. The KB flags the gap; per-story dating is not documented.
+- **The "first novel" claim:** Vance's 1997 GM statement that his first novel was *To Live Forever* "published under something else entirely" is unresolved — *To Live Forever* is itself a 1950 Vance title (H&M A7?), and the claim may refer to it or to another work. Not checked against H&M's 1950 entries.
+- **Which title Hillman used for *To Live Forever*:** if Vance's statement is literal, the "something else entirely" title should be identifiable among the 1950 Hillman list.
+- **UM last book:** Underwood-Miller's closing title was a second hardcover *Dying Earth* reprint (date to be pinned; see Underwood-Miller.md).
+- **SPSS Vol. 26 release date** is undocumented locally (the SPSS list gives first-publication years only).
+
+**Sources:** Jerry Hewett & Daryl F. Mallett bibliography, entries A1 (with sub-entries b–o), B17–B22 and the H&M foreword (archived extract, `research-notes/2026-12-23/hm_bib-extract.txt`); this project's VIE.md (Vol. 1), Underwood-Miller.md, Jack.md (biography); `references/vance-life-and-works.md` (§0 timeline, §4 textual history, §11 VanceMD fact-check); Spatterlight English publication list (archived jackvance.com page, see SpatterlightPress.md); SPSS cover scans (Konstantin Korobov, visually confirmed); *This Is Me, Jack Vance!* Ch. 3–5; Interviews p. 82 (rights auction); Lin Carter, *Imaginary Worlds* (quoted in H&M); disc notes (`research-notes/2026-12-22/disc_notes_bibliography.md`, corrected 2026-12-23).
+
