@@ -15,7 +15,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1949 | The Howling Bounders | Short story | Magnus Ridolph | *Startling Stories*, Mar 1949 |
 | 1949 | The King of Thieves | Short story | Magnus Ridolph | *Startling Stories*, Nov 1949 |
 | 1950 | The Potters of Firsk | Short story | — | *Astounding*, May 1950 |
-| 1950 | [*The Dying Earth*](#the-dying-earth) (collects the six stories below) | Novel/collection | Dying Earth | Hillman Periodicals, 1950 (book) |
+| 1950 | [*The Dying Earth*](#the-dying-earth) (collects the six stories below) | Collection / linked-story cycle | Dying Earth | Hillman Periodicals, 1950 (book) |
 | 1950 | Turjan of Miir | Short story | Dying Earth | *The Dying Earth*, 1950 (book-original) |
 | 1950 | Mazirian the Magician | Short story | Dying Earth | *The Dying Earth*, 1950 (book-original) |
 | 1950 | T'sais | Short story | Dying Earth | *The Dying Earth*, 1950 (book-original) |
@@ -25,7 +25,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1950 | The Spa of the Stars | Short story | Magnus Ridolph | *Startling Stories*, Jul 1950 |
 | 1950 | Dead Ahead (also "Ultimate Quest," pseud. John Holbrook) | Short story | — | *Super Science Stories*, Sep 1950 |
 | 1950 | To B or Not to C or to D (also "Cosmic Hotfoot") | Short story | Magnus Ridolph | *Startling Stories*, Sep 1950 |
-| 1950 | *The Rapparee* (also *The Five Gold Bands* / *The Space Pirate*) | Novel | Non-series | *Startling Stories*, Nov 1950 (magazine); Toby Press, 1953 (book) |
+| 1950 | *The Rapparee* | Novel | Non-series | as *The Five Gold Bands*, *Startling Stories*, Nov 1950 (magazine); Toby Press, 1953, as *The Space Pirate*; reprinted as *The Five Gold Bands*, Ace Double, 1963; restored under the author-preferred title *The Rapparee* |
 | 1951 | The New Prime (also "Brain of the Galaxy") | Short story | — | *Worlds Beyond*, Feb 1951 |
 | 1951 | The Ten Books (also "Men of the Ten Books") | Short story | — | *Startling Stories*, Mar 1951 |
 | 1951 | Golden Girl | Short story | — | *Marvel Science Stories*, May 1951 |
@@ -52,14 +52,14 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1953 | *Vandals of the Void* | Novel | Non-series | John C. Winston Co., 1953 (juvenile SF, book-original) |
 | 1953 | Shape-Up | Short story | — | *Cosmos SF and Fantasy*, Nov 1953 |
 | 1954 | The Enchanted Princess (later "The Dreamer") | Short story | — | *Orbit*, v1#5, 1954 |
-| 1954 | The Houses of Iszm | Short story | Nopalgarth | *Startling Stories*, Spring 1954 |
+| 1954 | The Houses of Iszm | Novella | Nopalgarth | *Startling Stories*, Spring 1954 |
 | 1954 | When the Five Moons Rise | Short story | — | *Cosmos SF and Fantasy*, Mar 1954 |
 | 1954 | The Absent-Minded Professor (also "First Star I See Tonight," pseud. John Van See; later "Murder Observed") | Short story | — | *Malcolm's Mystery Magazine*, Mar 1954 |
 | 1955 | The Devil on Salvation Bluff | Short story | — | *Star SF Stories No. 3*, ed. Frederik Pohl, Ballantine, Jan 1955 |
 | 1955 | Meet Miss Universe | Short story | — | *Fantastic Universe*, Mar 1955 |
 | 1955 | The Gift of Gab | Short story | — | *Astounding*, Sep 1955 |
 | 1956 | The Phantom Milkman | Short story | — | *Other Worlds Science Stories* #15, Feb 1956 |
-| 1956 | *Clarges* (also *To Live Forever*) | Novel | Non-series | Ballantine, 1956 (book-original) |
+| 1956 | *To Live Forever* (VIE/author-preferred title: *Clarges*) | Novel | Non-series | Ballantine, 1956, as *To Live Forever* (book-original) |
 | 1956 | Where Hesperus Falls | Short story | — | *Fantastic Universe*, Oct 1956 |
 | 1957 | The Men Return | Short story | — | *Infinity Science Fiction*, Jul 1957 |
 | 1957 | *Take My Face* | Novel | Mystery [Peter Held] | Mystery House, 1957 (book-original) |
@@ -75,7 +75,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1960 | *The Man in the Cage* | Novel | Mystery | Random House, 1960 (Edgar Award, 1961) |
 | 1961 | **The Moon Moth** | Short story | — | *Galaxy*, Aug 1961 |
 | 1961 | The Augmented Agent (also "I-C-a-BeM") | Short story | — | *Amazing Stories*, Oct 1961 |
-| 1962 | **The Dragon Masters** (Hugo, 1963) | Short story | — | *Galaxy*, Aug 1962 |
+| 1962 | **The Dragon Masters** (Hugo, 1963) | Novella | — | *Galaxy*, Aug 1962 |
 | 1962 | Sail 25 (also "Gateway to Strangeness"; later "Dust of Far Suns") | Short story | — | *Amazing Stories*, Aug 1962 |
 | 1963 | Green Magic | Short story | — | *F&SF*, Jun 1963 |
 | 1963 | *The Star King* | Novel | Demon Princes | *Galaxy*, Dec 1963–Feb 1964 (serial); Berkley, 1964 (book) |
@@ -94,7 +94,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1966 | **The Last Castle** (Nebula 1966; Hugo 1967) | Short story | — | *Galaxy*, Apr 1966 |
 | 1966 | The Sorcerer Pharesm | Short story | Cugel | *F&SF*, Apr 1966 |
 | 1966 | The Pilgrims | Short story | Cugel | *F&SF*, Jun 1966 |
-| 1966 | The Cave in the Forest / The Manse of Iucounu | Short story | Cugel; both first published together | *F&SF*, as "The Manse of Iucounu," Jul 1966 |
+| 1966 | The Cave in the Forest / The Manse of Iucounu | Short story | Cugel; one story published in two parts, not two independent stories; both first appeared together | *F&SF*, as "The Manse of Iucounu," Jul 1966 |
 | 1966 | Cil | Short story | Cugel; book-original | *The Eyes of the Overworld*, Ace Books, 1966 |
 | 1966 | [*The Blue World*](#kragen-blue-world) (expanded from "The Kragen," 1964) | Novel | Non-series | Ballantine, 1966 (book-original) |
 | 1966 | *The Fox Valley Murders* | Novel | Mystery | Bobbs-Merrill, 1966 (book-original) |
@@ -116,17 +116,17 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1972 | *The Brave Free Men* | Novel | Durdane | *F&SF*, Jul–Aug 1972 (serial); Dell, 1973 (book) |
 | 1973 | Rumfuddle | Short story | — | *Three Trips in Time and Space*, ed. Robert Silverberg, Hawthorn Books, Jan 1973 |
 | 1973 | Morreion | Short story | Dying Earth; revised for the VIE text | *Flashing Swords!* #1, ed. Lin Carter, SFBC, Apr 1973 |
-| 1973 | *Trullion: Alastor 2262* | Novel | Alastor | *Amazing*, Mar/Jun 1973 (serial); Ballantine, 1973 (book) |
+| 1973 | *Trullion: Alastor 2262* | Novel | Alastor series; standalone within it | *Amazing*, Mar/Jun 1973 (serial); Ballantine, 1973 (book) |
 | 1973 | *The Asutra* | Novel | Durdane | *F&SF*, May–Jun 1973 (serial); Dell, 1974 (book) |
 | 1973 | *Bad Ronald* | Novel | Mystery | Ballantine, 1973 (book-original) |
 | 1973 | *The Worlds of Jack Vance* | Collection | — | 1973 (book) |
 | 1974 | The Insufferable Red-Headed Daughter of Commander Tynnott, O.T.E. (also "Assault on a City"; Hugo/Locus/Jupiter finalist) | Short story | — | *Universe 4*, ed. Terry Carr, Random House, 1974 |
 | 1974 | The Seventeen Virgins (Jupiter Award, 1975) | Short story | Cugel | *F&SF*, Oct 1974 |
-| 1974 | *The Gray Prince* (also *The Domains of Koryphon*) | Novel | Non-series | *Amazing*, Aug/Oct 1974 (magazine); Bobbs-Merrill, 1974 (book) |
+| 1974 | *The Gray Prince* (also *The Domains of Koryphon*) | Novel | Standalone; Gaean Reach setting | *Amazing*, Aug/Oct 1974 (magazine); Bobbs-Merrill, 1974 (book) |
 | 1975 | The Dogtown Tourist Agency | Short story | Miro Hetzel | *Epoch*, ed. Elwood & Silverberg, Berkley/Putnam, 1975 |
 | 1975 | *Showboat World* | Novel | Big Planet | Pyramid, 1975 (retroactive sequel, book-original) |
-| 1975 | *Marune: Alastor 933* | Novel | Alastor | *Amazing*, Jul/Sep 1975 (serial); Ballantine, 1976 (book) |
-| 1976 | *Maske: Thaery* | Novel | Non-series | Berkley, 1976 (book-original) |
+| 1975 | *Marune: Alastor 933* | Novel | Alastor series; standalone within it | *Amazing*, Jul/Sep 1975 (serial); Ballantine, 1976 (book) |
+| 1976 | *Maske: Thaery* | Novel | Standalone; Gaean Reach setting | Berkley, 1976 (book-original) |
 | 1976 | *The Best of Jack Vance* (intro. Barry Malzberg) | Collection | — | 1976 (book) |
 | 1977 | Freitzke's Turn | Short story | Miro Hetzel | *Triax*, ed. Silverberg, Pinnacle Books, 1977 |
 | 1977 | The Bagful of Dreams | Short story | Cugel | *Flashing Swords! #4: Barbarians and Black Magicians*, ed. Lin Carter, Dell, 1977 |
@@ -159,10 +159,10 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1992 | *Throy* | Novel | Cadwal | Underwood-Miller, 1992 (book-original) |
 | 1992 | *When the Five Moons Rise* | Collection | — | 1992 (book) |
 | 1994 | The Genesee Slough Murders | Fragment/outline (unwritten 3rd Sheriff Joe Bain novel) | not in the original 2005 VIE Vol. 44 | *The Work of Jack Vance*, Hewett & Mallett, Underwood-Miller, 1994 |
-| 1996 | [*Night Lamp*](#night-lamp) | Novel | Non-series | Underwood Books, Apr 1996 (limited/signed, 600 copies, cover by Stephen Hickman); Tor, Nov 1996 (trade hardcover) |
-| 1998 | [*Ports of Call*](#ports-of-call) | Novel | Ports of Call | Underwood Books, Jan 1998 (limited/signed, cover by Rick Berry); Tor, Apr 1998 (trade hardcover) |
+| 1996 | [*Night Lamp*](#night-lamp) | Novel | Standalone; Gaean Reach setting (per the 1997 Gollancz subtitle "A Novel of the Gaean Reach" — see the article's open question) | Underwood Books, Apr 1996 (limited/signed, 600 copies, cover by Stephen Hickman); Tor, Nov 1996 (trade hardcover) |
+| 1998 | [*Ports of Call*](#ports-of-call) | Novel | Ports of Call sequence; Gaean Reach setting | Underwood Books, Jan 1998 (limited/signed, cover by Rick Berry); Tor, Apr 1998 (trade hardcover) |
 | 1999 | *Tales of the Dying Earth* (omnibus) | Collection | Dying Earth | 1999 (book) |
-| 2004 | [*Lurulu*](#lurulu) (completes the multi-part novel begun with *Ports of Call*) | Novel | Ports of Call | Tor, 2004 (book-original) |
+| 2004 | [*Lurulu*](#lurulu) (completes the multi-part novel begun with *Ports of Call*) | Novel | Ports of Call sequence; Gaean Reach setting | Tor, 2004 (book-original) |
 | 2005 | The Stark: The Voyage and the People | Fragment (unfinished-novel outline) | — | VIE Vol. 44, 2005 |
 | 2005 | The Telephone Was Ringing in the Dark | Fragment (unfinished suspense-novel ms.) | — | VIE Vol. 44, 2005 |
 | 2005 | The Magnificent Red-Hot Jazzing Seven | Fragment (unproduced screenplay concept/synopsis) | — | VIE Vol. 44, 2005 |
@@ -187,13 +187,13 @@ The Genesee Slough Murders was added to the 2018 Spatterlight *Wild Thyme and Vi
 
 # 2009 *This Is Me, Jack Vance!* (2009) 
 
-***This Is Me, Jack Vance!*** is the only non-fiction work by Vance, and it won the ***2010 Hugo Award*** for Best Related Book.
+***This Is Me, Jack Vance!*** is the only book-length work of non-fiction authored by Vance, and it won the ***2010 Hugo Award*** for Best Related Book.
 
 | | | |
 | --- | --- | --- |
 | ![image](./images/thisi_2.jpg) | ![image](./images/thisis_um.jpg) | ![image](./images/thisis_square.jpg) |
 
-Jack's autobiography provides an intimate and fascinating glimpse into his rich and eventful life, offering readers a unique perspective on the man behind the celebrated works. It's also his last published work, he no longer used his computer setup but dictated his memoirs. Jeremy Cavaterra (Jack's caretaker), transcribed the dictated memoirs into the final published form (Norma sadly passed away before the book was completed).
+Jack's autobiography provides an intimate and fascinating glimpse into his rich and eventful life, offering readers a unique perspective on the man behind the celebrated works. It was Vance's final book-length autobiographical work, published during his lifetime in 2009 (reissues and reprint collections of his fiction continued after, e.g. the Early Jack Vance series, 2010–2015); he no longer used his computer setup but dictated his memoirs. Jeremy Cavaterra (Jack's caretaker), transcribed the dictated memoirs into the final published form (Norma sadly passed away before the book was completed).
 
 > There are two additional noteworhthy books released that give more insight into Jack's life and works: *About Jack Vance* and *Jack Vance Interviews* both by ***Jean Luc Esteban***, available on lulu.com
 
@@ -209,7 +209,7 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 ![SPSS 60 — Lurulu (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS60-Lurulu-Bergeron.jpg)
 *SPSS Vol. 60 Lurulu — Spatterlight Press, cover by Joe Bergeron, subtitled "Ports of Call, Book II" (visually confirmed 2026-12-23: Spatterlight logo, xylophone, cat-with-guitar bass drum, night window onto a lit city). The companion Ports of Call is SPSS Vol. 59 (also Bergeron). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
-- **2004** Tor Books, hardcover (trade) — book original; no prior serialization; no separate Underwood Books limited edition has been found, so the Underwood-first pattern of *Night Lamp* (1996) and *Ports of Call* (1998) did not continue past 1998. Completes the single multi-part novel begun with *Ports of Call*.
+- **2004** Tor Books, hardcover (trade) — book original; no prior serialization; no separate Underwood Books limited edition has been found, so the Underwood-first pattern of *Night Lamp* (1996) and *Ports of Call* (1998) did not continue past 1998. Completes the multi-part work begun with *Ports of Call* (Vance's family describes the two books as one novel cut in half — John Vance 2016; the page's open questions keep the division's authorship undocumented).
 - **VIE Vol. 43** (*Ports of Call*, Wave 3) combines *Ports of Call* and *Lurulu*; the VIE graphics volume carries the sketch page ("43 PORTS OF CALL -LURULU", local archive).
 - **Spatterlight Press Vol. 60** *Lurulu* (Joe Bergeron cover), paired with Vol. 59 *Ports of Call*; the Spatterlight English list archived from jackvance.com dates it 2004 (first-publication year, not SPSS release year).
 
@@ -217,7 +217,7 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 - **First publication:** Tor Books, 2004 (book-original; no magazine appearance).
 - **Composition:** written **2000–03**, not 2004 — title in use by May 2000 (Till Noever's visit, *Cosmopolis* #6: "some critical piece of *Lurulu*"); twelve chapters "ready, i.e. sent to the editor" by 29 December 2000 (Dusoulier: "I've found my momentum on this book"); "just about ready" for Tor by May 2003 (Marcon 38); "I've finished that story" at the VIE teleconference of 2–3 August 2003.
 - **The swansong:** Vance called *Lurulu* his "swansong" — "after Lurulu I retired from writing fiction" (*This Is Me, Jack Vance!*, ch. 12); he likened finishing it to "going through triage".
-- **Written blind:** *Lurulu* was the first Vance novel composed with speech synthesis alone ("By the time Vance wrote Lurulu this [the large-screen setup] had become useless, and he depended totally on a mechanical read-back" — Greg Hansen caption, *Extant* #23); Vance SF Weekly 2002: "I find it terribly hard writing blind on computers… I don't like being slow." Undiagnosed diabetes was affecting him at the time (John Vance 2016/2020).
+- **Written blind:** *Lurulu* was the first Vance novel composed without visual reading of the text, relying on keyboard input and synthetic-speech read-back ("By the time Vance wrote Lurulu this [the large-screen setup] had become useless, and he depended totally on a mechanical read-back" — Greg Hansen caption, *Extant* #23); Vance SF Weekly 2002: "I find it terribly hard writing blind on computers… I don't like being slow." Undiagnosed diabetes was affecting him at the time (John Vance 2016/2020).
 - **The split:** *Ports of Call* was meant to be one book and was "cut in half" (John Vance 2016) — whether the division was Vance's own or a response to his failing eyesight and stamina is not documented.
 - **Favourite:** Vance listed *Lurulu* among his own favourites (Autobio, Final Word).
 
@@ -254,7 +254,7 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 - **Maps:** the local archive holds three Ports of Call maps plus a combined "Ports Of Calls & Lurulu Map" (MAPS/Various).
 
 ## The VIE connection
-VIE Vol. 43 = *Ports of Call* + *Lurulu* as one volume — the set treats the two books as the single multi-part novel they were meant to be.
+VIE Vol. 43 = *Ports of Call* + *Lurulu* as one volume — the set treats the two books as one multi-part work; whether they were originally conceived as a single novel "cut in half" rests on Vance's family testimony (John Vance 2016), not on a Vance statement of record.
 
 ## Open questions
 - **Tor hardcover date within 1998** is not pinned locally beyond "April".
@@ -403,7 +403,7 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 
 ## At a glance
 - **First publication:** *"the Kragen"*, *Fantastic, Stories of Imagination*, Vol. 13 No. 7, **July 1964**, pp. 7–69 (Ziff-Davis Publishing Company, Chicago; 50¢; monthly; illustrator **EMSH**, credited in the byline block). Checked against the local scan (`PULPS/Complete Pulps (JLE)/1964-07 The Kragen/`); the scan is image-only, so all page data was read visually (PDF folio = printed folio, 1:1). H&M entry B74 collates it as "pulp, p. 7-69".
-- **Length:** 63 folios ≈ **65,000–75,000 words** (estimate from the scan; short-novel length, though often called a novella).
+- **Length:** 63 folios; a 65,000–75,000-word estimate circulates on the web but is UNVERIFIED (no reproducible count) — Subterranean Press describes the original text as a novella.
 - **First book edition:** ***The Blue World***, **Ballantine U2169, May 1966**, 190 pp, $0.50, cover by **Vincent Di Fate** (H&M A23). Draft title: **"King Kragen"** — the name survives as the title of the giant octopus-deity, and H&M's novel list carries "King Kragen" among the titles.
 - **The 1964 issue:** Vance was the cover-listed lead. Also in the issue: "Descending" (Thomas M. Disch, folios 70–87), "The Boundary Beyond" (Florence Engel Randall, not cover-listed), "The Venus Charm" (cover-listed), plus Keith Laumer's "The Placement Test" article.
 - **VIE:** the novel is **Vol. 16** (Wave 2, 2005); the original magazine text is printed in **Vol. 44** (*Wild Thyme and Violets*, 2005). Both forms are in the set.
@@ -539,7 +539,7 @@ This is a second master list, parallel to the fiction bibliography above: works 
 
 | | |
 | --- | --- |
-| ![Backstage with Jack Vance, Vol. 1](./images/BackstageVol1-NightlampOutline-Kistler.jpg) | ![Backstage with Jack Vance, Vol. 2](./images/BackstageVol2-OutlinesThreeNovels-Kistler.jpg) |
+| <img src="./images/BackstageVol1-NightlampOutline-Kistler.jpg" alt="Backstage with Jack Vance, Vol. 1" width="250"> | <img src="./images/BackstageVol2-OutlinesThreeNovels-Kistler.jpg" alt="Backstage with Jack Vance, Vol. 2" width="250"> |
 | *Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline* (cover by Howard Kistler) | *Backstage with Jack Vance, Vol. 2: Outlines for Three Novels* (cover by Howard Kistler) |
 
 Both volumes carry the same cover device (Kistler) and were offered as paperback via Amazon's national stores; the VIE used Vance's final manuscripts extensively, and these Backstage books expose the earlier draft layer beneath them — for *Night Lamp* (Vol. 1) and for the late tetralogy (*Ecce and Old Earth*, the Cadwal books, *Ports of Call* → *Lurulu*) in Vol. 2. Note that *Lurulu* itself has **no** Backstage volume of its own; it is covered indirectly through the Ports of Call outline in Vol. 2.
