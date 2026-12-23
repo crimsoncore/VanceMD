@@ -79,7 +79,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1962 | Sail 25 (also "Gateway to Strangeness"; later "Dust of Far Suns") | Short story | — | *Amazing Stories*, Aug 1962 |
 | 1963 | Green Magic | Short story | — | *F&SF*, Jun 1963 |
 | 1963 | *The Star King* | Novel | Demon Princes | *Galaxy*, Dec 1963–Feb 1964 (serial); Berkley, 1964 (book) |
-| 1964 | The Kragen | Short story | expanded into *The Blue World*, 1966 | *Fantastic Stories of Imagination*, Jul 1964 |
+| 1964 | The Kragen | Short story | expanded into *The Blue World*, 1966 | *Fantastic Stories of Imagination*, Jul 1964 (see [*The Kragen*](#1964-the-kragen--the-blue-world-1964)) |
 | 1964 | *The Killing Machine* | Novel | Demon Princes | Berkley, 1964 (book-original) |
 | 1964 | *The Four Johns* (also *Strange She Hasn't Written*) | Novel | Mystery [Ellery Queen] | Pocket Books, 1964 (book-original) |
 | 1964 | *Future Tense* | Collection | — | 1964 (book) |
@@ -96,7 +96,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1966 | The Pilgrims | Short story | Cugel | *F&SF*, Jun 1966 |
 | 1966 | The Cave in the Forest / The Manse of Iucounu | Short story | Cugel; both first published together | *F&SF*, as "The Manse of Iucounu," Jul 1966 |
 | 1966 | Cil | Short story | Cugel; book-original | *The Eyes of the Overworld*, Ace Books, 1966 |
-| 1966 | *The Blue World* (expanded from "The Kragen," 1964) | Novel | Non-series | Ballantine, 1966 (book-original) |
+| 1966 | [*The Blue World*](#1964-the-kragen--the-blue-world-1964) (expanded from "The Kragen," 1964) | Novel | Non-series | Ballantine, 1966 (book-original) |
 | 1966 | *The Fox Valley Murders* | Novel | Mystery | Bobbs-Merrill, 1966 (book-original) |
 | 1966 | *The Madman Theory* (also *The Man Who Walks Behind*) | Novel | Mystery [Ellery Queen] | Pocket Books, 1966 (book-original) |
 | 1966 | *The Many Worlds of Magnus Ridolph* (expanded 1980 as *The Complete Magnus Ridolph*, 1984) | Collection | Magnus Ridolph | 1966 (book) |
@@ -299,6 +299,54 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 - **Dates and counts** in this section come from the sources named below. An unsourced web page gives exact word counts for each version and a different limitation for the 1978 edition; neither is repeated here.
 
 **Sources:** *Startling Stories*, Sept 1952 (scan); Patrick Dusoulier, "Big Planet, Big Scissors…", *Cosmopolis* #25 (Apr 2002), pp. 8–18; *Cosmopolis* #10 (Oct 2000), #25, #27 (June 2002); Foreverness title list; Jack Vance interview in *Science Fiction Review* #23 (Nov 1977), as reprinted in Esteban's *Jack Vance: Interviews*; Arlette Rosenblum interview (*Graal* HS 4, c.1991); ISFDB (title 1228, Series 622); Jerry Hewett & Daryl F. Mallett, *The Work of Jack Vance* (1994), entries A5 and B39, as held in the project archive; Levack & Underwood, *Fantasms*; pagesofpages checklist; Wetzels bibliography (1994); John O'Neill, "Vintage Treasures: Big Planet", *Black Gate*, 24 Aug 2014; Wikipedia, "Big Planet".
+
+# 1964 *The Kragen* → *The Blue World* (1964)
+
+*The Kragen* is Vance's most condensed example of his "magazine text → novel" expansion: a complete novelette that became, nearly verbatim at its core, a 190-page novel two years later. The relationship runs opposite to [*Big Planet*](#big-planet): there, the publisher's editor cut the text down; here, Vance grew his own text up, and the later version is the authoritative one. The VIE prints both forms — the novel in Vol. 16 and the original magazine text in Vol. 44 — so the set contains the whole transformation.
+
+## At a glance
+- **First publication:** *"the Kragen"*, *Fantastic, Stories of Imagination*, Vol. 13 No. 7, **July 1964**, pp. 7–69 (Ziff-Davis Publishing Company, Chicago; 50¢; monthly; illustrator **EMSH**, credited in the byline block). Checked against the local scan (`PULPS/Complete Pulps (JLE)/1964-07 The Kragen/`); the scan is image-only, so all page data was read visually (PDF folio = printed folio, 1:1). H&M entry B74 collates it as "pulp, p. 7-69".
+- **Length:** 63 folios ≈ **65,000–75,000 words** (estimate from the scan; short-novel length, though often called a novella).
+- **First book edition:** ***The Blue World***, **Ballantine U2169, May 1966**, 190 pp, $0.50, cover by **Vincent Di Fate** (H&M A23). Draft title: **"King Kragen"** — the name survives as the title of the giant octopus-deity, and H&M's novel list carries "King Kragen" among the titles.
+- **The 1964 issue:** Vance was the cover-listed lead. Also in the issue: "Descending" (Thomas M. Disch, folios 70–87), "The Boundary Beyond" (Florence Engel Randall, not cover-listed), "The Venus Charm" (cover-listed), plus Keith Laumer's "The Placement Test" article.
+- **VIE:** the novel is **Vol. 16** (Wave 2, 2005); the original magazine text is printed in **Vol. 44** (*Wild Thyme and Violets*, 2005). Both forms are in the set.
+- **Later standalone:** Subterranean Press, 2007, chapbook of the 1964 text (unverified — see Open questions).
+- **Composition:** the magazine text was composed 1963–64 and expanded for the 1966 novel. No editor's correspondence on the expansion has been found.
+
+## The 1964 → 1966 transformation
+*The Kragen* is not an outline of *The Blue World* — it is a complete, self-resolving novelette that Vance expanded. Confirmed against the local magazine scan: the 1964 text contains no Voidenvo, no underworld/cathedral material, and none of the expanded depth-society of Sciona/Thrasneck. What the 1966 expansion adds:
+
+- **The Voidenvo/underworld arc** — the quasi-religious priesthood machinery and the reveal structure around it. Absent from the magazine text, which opens directly with the Floats' caste system.
+- **The caste-naming irony** — in the magazine the castes (Hoodwinks, Swindlers, Blackguards, Larcerens, Bezzlers, Incendiaries, Advertisermen) are presented as neutral trades; the novel's frame reveals they are named after criminal classes, descendants of a crashed prison ship whose passengers believed themselves victims of oppressors. That reveal is the novel's central irony and is absent from 1964.
+- **Sklar Hast's motivation** — in the magazine he is "an almost brutally direct man, without affability, knowing nothing of malice, guile, tact or patience"; the novel gives him the examination/backstory-prosperity frame.
+- **The ending re-aimed:** the magazine ends with King Kragen killed by harpoon and 200 voltaic cells, Blasdel torn apart by the mob, and an open promise of "floats still unknown"; the novel carries that emigration forward into book-length structure.
+
+Vance kept his own machinery in both texts: the hoodwink lamp-code (Master Hoodwink Chaezy Zander of Tranque Float, eight thousand configurations), the author's invented orthography footnote with its dot-cluster table (folio 9), and the "Ship of Space… four Hoodwinks among the Eighty-Three" backstory gag.
+
+## Editions
+- **1964** *Fantastic* 13:7, July, pp. 7–69 (Ziff-Davis; EMSH spot illustration; teaser page folio 6). (H&M B74)
+- **1966** Ballantine U2169, May, 190 pp, $0.50, Di Fate cover — "First edition: May, 1966." The root text of the paperback line below. (H&M A23)
+- **1967** German: *König der Wasserwelt*, trans. Brigit Bohusch, Munich: Moewig, Terra 508, DM 0.80, cover Karl Stephan. Pocket 50496.
+- **1970** Dutch: *Blauwe Wereld*, trans. Alex Jagtenberg, Amsterdam: Born SF22. French: *Un monde d'azur*, trans. Jacqueline Remillet, Paris: Laffont, March.
+- **1976** British: Mayflower 12497-6, 60p, Gino D'Achille cover (reprinted Feb 1977). Italian: *Pianeta d'acqua*, trans. M. Gavioli, Rome: Fanucci, 3000L, intro. de Turris/Fusco.
+- **1977** Ballantine/Del Rey 25784-7, $1.50 — text offset from the U2169 plates.
+- **1978** Le Livre de Poche 7018, 7f (Presses Pocket reissued it Dec 1984 with Siudmak cover); Dutch Meulenhoff SF132 combined volume with *De machines van Maz*, Paul Lehr cover.
+- **1979** Underwood-Miller, August, cloth, DJ Cathy Hill — 111 signed/numbered ($25), 589 trade ($15), 5 NFS; text offset from the Ballantine plates.
+- **1981** German: *Der Azurne Planet*, trans. Ronald M. Hahn, Moewig, 223 pp.
+- **1983** DAW UE1817, April, $2.25, Mattingly cover.
+- **1984/1987** Presses Pocket 5193 (Siudmak); Grafton (UK), March, ISBN 0-583-12497-6.
+- **2005** VIE Vol. 16 (novel, Wave 2) and VIE Vol. 44 (magazine text, in *Wild Thyme and Violets*).
+- **2007** Subterranean Press chapbook of the magazine text (unverified).
+- **2013** Gollancz SF Gateway Omnibus, with *Big Planet* and *The Dragon Masters and Other Stories*. Digital: Dutch ebook *De Blauwe Were* (archive); VDE #32; SPSS #30 (cover by Marcel Laverdet).
+
+## Open questions
+- **Subterranean 2007 *The Kragen*:** confirm it exists, its date, and whether it reproduces the Ziff-Davis text (fan-scholarly source only).
+- **The exact expansion delta:** no Dusoulier-style line-by-line of 1964-vs-1966 has been published. Both texts are in the VIE set; a diff would settle character and name changes precisely.
+- **Word count of the magazine text:** the 65–75k figure is a visual estimate; an official VIE count would be better.
+- **Editor credit:** the local scan's editorial is signed only "NL" (Solomon Kutner was editing *Fantastic* in 1964 per SF reference works; not confirmed on the scan itself).
+- **H&M "King Kragen":** the H&M novel list includes "King Kragen" as a title — consistent with the draft-title account, but worth an ISFDB cross-check.
+
+**Sources:** *Fantastic* 13:7, July 1964 (local scan, `PULPS/Complete Pulps (JLE)/1964-07 The Kragen/`, read visually 2026-12-23); Jerry Hewett & Mallett bibliography, entries A23 and B74 (as held in `Bio EPUBS/`); Wikipedia, "The Blue World"; this project's VIE.md (Vols. 16, 44) and SubterraneanPress.md pages.
 
 # 1952 Gold and Iron (1952)
 Gold and Iron was originally published in "Space Stories" magazine, December 1952, under the title "Planet of the Damned". The story was later published in book form by Ace Books in 1958, under the title "Gold and Iron". The VIE edition is missing a few paragraphs that were present in the original magazine version and the Underwood-Miller edition. The Spatterlight edition has the complete text.
