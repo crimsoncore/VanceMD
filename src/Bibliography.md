@@ -202,22 +202,102 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 | ![image](./images/AboutVance.jpg) | ![image](./images/VanceInterviews.jpg) |
 
 <a id="lurulu"></a>
+# 2004 *Lurulu* (2004)
 
-# 2004 *Lurulu*
+> *Lurulu* completes the two-volume *Ports of Call* sequence; additional information about the writing of its companion volume *Ports of Call* can be found in the companion book "Backstage with Jack Vance" by Spatterlight Press — the outline of the novel, some background stories, and details that didn't make it into the final book. See also the note under [Ports of Call](#ports-of-call).
+
+## Editions
+
+![SPSS 60 — Lurulu (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS60-Lurulu-Bergeron.jpg)
+*SPSS Vol. 60 Lurulu — Spatterlight Press, cover by Joe Bergeron, subtitled "Ports of Call, Book II" (visually confirmed 2026-12-23: Spatterlight logo, xylophone, cat-with-guitar bass drum, night window onto a lit city). The companion Ports of Call is SPSS Vol. 59 (also Bergeron). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
+- **2004** Tor Books, hardcover (trade) — book original; no prior serialization; no separate Underwood Books limited edition has been found, so the Underwood-first pattern of *Night Lamp* (1996) and *Ports of Call* (1998) did not continue past 1998. Completes the single multi-part novel begun with *Ports of Call*.
+- **VIE Vol. 43** (*Ports of Call*, Wave 3) combines *Ports of Call* and *Lurulu*; the VIE graphics volume carries the sketch page ("43 PORTS OF CALL -LURULU", local archive).
+- **Spatterlight Press Vol. 60** *Lurulu* (Joe Bergeron cover), paired with Vol. 59 *Ports of Call*; the Spatterlight English list archived from jackvance.com dates it 2004 (first-publication year, not SPSS release year).
+
+## At a glance
+- **First publication:** Tor Books, 2004 (book-original; no magazine appearance).
+- **Composition:** written **2000–03**, not 2004 — title in use by May 2000 (Till Noever's visit, *Cosmopolis* #6: "some critical piece of *Lurulu*"); twelve chapters "ready, i.e. sent to the editor" by 29 December 2000 (Dusoulier: "I've found my momentum on this book"); "just about ready" for Tor by May 2003 (Marcon 38); "I've finished that story" at the VIE teleconference of 2–3 August 2003.
+- **The swansong:** Vance called *Lurulu* his "swansong" — "after Lurulu I retired from writing fiction" (*This Is Me, Jack Vance!*, ch. 12); he likened finishing it to "going through triage".
+- **Written blind:** *Lurulu* was the first Vance novel composed with speech synthesis alone ("By the time Vance wrote Lurulu this [the large-screen setup] had become useless, and he depended totally on a mechanical read-back" — Greg Hansen caption, *Extant* #23); Vance SF Weekly 2002: "I find it terribly hard writing blind on computers… I don't like being slow." Undiagnosed diabetes was affecting him at the time (John Vance 2016/2020).
+- **The split:** *Ports of Call* was meant to be one book and was "cut in half" (John Vance 2016) — whether the division was Vance's own or a response to his failing eyesight and stamina is not documented.
+- **Favourite:** Vance listed *Lurulu* among his own favourites (Autobio, Final Word).
+
+## The VIE connection
+*Lurulu* is part of VIE Vol. 43 with *Ports of Call* (the Ports of Call volume of the main set). The local archive holds the VIE text of *Lurulu* as a Cerón-family Word/PDF copy ("Lurulu (Copy VIE-Text)" 2013/2014), a Lurulu lexicon compiled by W.-J. Cerón (2015/2018), route maps ("Lurulu routes.jpg", "Ports Of Calls & Lurulu Map.png") and the VIE graphics sketch page for Vol. 43.
+
+## Open questions
+- **Tor hardcover date within 2004** is not pinned locally (month/day unconfirmed).
+- **Who decided to split *Ports of Call* in two**, and whether the second half was planned from the outline or grew from leftover material (Vance said in Aug 2003 he was already writing another, unnamed book from the material — never published as fiction).
+- **SPSS Vol. 60 release date** is undocumented locally (the archived list gives first-publication years only).
+
+**Sources:** this project's VIE.md (Vol. 43), Underwood-Miller.md (Underwood Books section), Jack.md (1995–2003 chronology; writing-blind section), Composition-Contexts.md; `references/vance-life-and-works.md` (§0 timeline 2000–2004, §5); *This Is Me, Jack Vance!* ch. 12 and Final Word; SF Weekly 2002; *Cosmopolis* #6, #42; *Extant* #23 (Hansen caption); Spatterlight English publication list (archived jackvance.com page, see SpatterlightPress.md); SPSS 59/60 cover scans (Joe Bergeron, visually confirmed); local archive (`BIBL and BIOG/CERON/` Lurulu VIE text and lexicon; `VIE Graphics Volume/Only Sketches/43 PORTS OF CALL -LURULU.jpg`; `MAPS/Various/Ports Of Calls & Lurulu Map.png`).
 
 <a id="ports-of-call"></a>
-
-# 1998 *Ports of Call*
-
-Ports of call was intended as a 2-volume series, ***Lurulu*** was released as the second volume in 2004. This was also the last (fiction) novel by Vance to be published during his lifetime, and the last to get the luxury Underwood Books treatment.
+# 1998 *Ports of Call* (1998)
 
 > Additional information about the writing of Ports of Call can be found in the companion book "Backstage with Jack Vance" by Spatterlight Press. It contains a lot of information about the writing of Ports of Call, including the outline of the novel, some background stories, and details that didn't make it into the final book.
 
+## Editions
+
+![SPSS 59 — Ports of Call (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS59-PortsOfCall-Bergeron.jpg)
+*SPSS Vol. 59 Ports of Call — Spatterlight Press, cover by Joe Bergeron, subtitled "Ports of Call, Book I" (visually confirmed 2026-12-23: Spatterlight logo, the Glad Song Tavern sign, three figures under a hovering ship). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
+- **January 1998** Underwood Books, limited/signed first edition, cover by Rick Berry, ISBN 1-887424-39-3 — confirmed via ISFDB, a Dutch review site and dealer records (logged 2026-08-21).
+- **April 1998** Tor Books, trade hardcover. Book original; no prior serialization.
+- **Dutch Meulenhoff** edition *Havens in de…* (local epub, VERVALLEN NL E-BOEKEN; also the Dutch Spatterlight line, "Myron 01 Ports of Call").
+- **VIE Vol. 43** combines *Ports of Call* and its continuation *Lurulu* (2004); the VIE graphics volume carries the sketch page ("43 PORTS OF CALL -LURULU", local archive).
+- **SPSS Vol. 59** *Ports of Call* (Joe Bergeron cover), paired with Vol. 60 *Lurulu*; the Spatterlight English list archived from jackvance.com dates it 1998 (first-publication year, not SPSS release year).
+
+## At a glance
+- **First publication:** Underwood Books, January 1998 (limited/signed); Tor trade hardcover, April 1998.
+- **The two-in-one:** *Ports of Call* was intended as a 2-volume series — the material was "cut in half" (John Vance 2016) to yield *Lurulu* (2004); Vance said in 2002 he had "far too much material" (*SF Weekly*). ***Lurulu*** is the last fiction novel Vance published during his lifetime and the last to get the luxury Underwood Books treatment — the Underwood-first pattern did not continue past this book.
+- **Composition:** "halfway" by early 1996 (*Aberrations* #36, Apr 1996); written on the computer as sight failed — the same late period as *Night Lamp* and *Lurulu* (Autobio Ch. 12; KB §1a dates speech-dominant writing to *Ports of Call*/*Lurulu*).
+- **Favourite:** Vance listed *Ports of Call* among his own favourites (Autobio, Final Word).
+- **Maps:** the local archive holds three Ports of Call maps plus a combined "Ports Of Calls & Lurulu Map" (MAPS/Various).
+
+## The VIE connection
+VIE Vol. 43 = *Ports of Call* + *Lurulu* as one volume — the set treats the two books as the single multi-part novel they were meant to be.
+
+## Open questions
+- **Tor hardcover date within 1998** is not pinned locally beyond "April".
+- **Who decided to split the book in two** (Vance, the editor, or necessity) is not documented.
+- **SPSS Vol. 59 release date** is undocumented locally (the archived list gives first-publication years only).
+- **No local copy of "Backstage with Jack Vance"** exists in the archive yet; the blockquote above reproduces the site's original note.
+
+**Sources:** this project's VIE.md (Vol. 43), Underwood-Miller.md, Jack.md; `references/vance-life-and-works.md` (§0, §1a); *This Is Me, Jack Vance!* ch. 12 and Final Word; *SF Weekly* 2002; *Aberrations* #36 (Apr 1996); ISFDB/Dutch review site/dealer records for the Underwood limited edition (logged 2026-08-21); Spatterlight English publication list (archived jackvance.com page); SPSS 59/60 cover scans (Joe Bergeron, visually confirmed); local Dutch epub (*Havens in de…*, VERVALLEN NL E-BOEKEN); local maps (MAPS/Various).
+
 <a id="night-lamp"></a>
+# 1996 *Night Lamp* (1996)
 
-# 1996 *Night Lamp*
+> ***Spatterlight Press*** has released a companion book called "Backstage with Jack Vance" which contains a lot of information about the writing of *Night Lamp*. It's the outline of Night Lamp, it gives an insight into the writing of the novel, some background stories, names of characters have been changed - some details from the outline didn't make it into the novel, it is a very interesting read for anyone who is interested in the writing process of Jack Vance.
 
-***Night Lamp*** is the first novel by Vance to be published in hardcover by a major trade publisher (Tor), and the first to be published in hardcover since 1979's *The Face*. It was originally published in a limited edition of 600 signed copies by Underwood Books, with cover art by Stephen Hickman.
+## Editions
+
+![SPSS 58 — Night Lamp (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS58-NightLamp-Bergeron.jpg)
+*SPSS Vol. 58 Night Lamp — Spatterlight Press, cover by Joe Bergeron (visually confirmed 2026-12-23: Spatterlight logo, a man in a dark coat and hat lit by candlelight in a window frame). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
+- **April 1996** Underwood Books, limited/signed first edition, 600 numbered copies, $60, cover by Stephen Hickman, ISBN 1-887424-18-0 — confirmed via ISFDB, Wikipedia's infobox, the SFE picture gallery and an L.W. Currey dealer listing.
+- **November 1996** Tor Books, trade hardcover, $23.95 (Tor had forecast October 1996). Book original; no prior serialization. ***Night Lamp*** is the first novel by Vance to be published in hardcover by a major trade publisher, and the first of his books in hardcover since 1979's *The Face*.
+- **Dutch Meulenhoff** issued the translation *Nachtlamp* (local epub); the Dutch line habitually precedes the English.
+- **VIE Vol. 42** (the Gaean Reach-adjacent slot between *Maske: Thaery* and *Ports of Call*); the VIE graphics volume carries the sketch page ("42 NIGHT LAMP", local archive).
+- **SPSS Vol. 58** *Night Lamp* (Joe Bergeron cover); the Spatterlight English list archived from jackvance.com dates it 1996 (first-publication year, not SPSS release year).
+
+## At a glance
+- **First publication:** Underwood Books, April 1996 (600 signed copies); Tor trade hardcover, November 1996.
+- **Composition:** one of the late novels written on the computer as sight failed — the memoir says *Night Lamp* among "Cadwal, Night Lamp, Ports of Call and Lurulu" was written that way (Autobio Ch. 12), but the staged record places large print still dominant at this point: Rhoads (written up as "1995", internally 1996–97) describes Vance using "a computer with a program called 'Accent', which reads back to him what he has written", handing Norma "a terrible mess… a result of Jack's blindness. It is Norma's job to make order" — she went over *Night Lamp* six times. Sci-Fi Buzz (1997) still shows the large-screen computer. See KB §1a.
+- **Norma's proofreading:** six passes over *Night Lamp* (Rhoads) — the pattern of her intervention documented for this novel specifically.
+- **Favourite:** Vance listed *Night Lamp* among his own favourites (Autobio, Final Word).
+
+## The VIE connection
+VIE Vol. 42 = *Night Lamp* alone. The signing at Sunnyvale on 9 November 1996 (trade-publication month) is the local record's anchor for the Tor edition's timing.
+
+## Open questions
+- **Series placement:** the master table calls *Night Lamp* non-series; it is often shelved with/adjacent to the Gaean Reach books (Wran district) — no local Vance statement settles it.
+- **SPSS Vol. 58 release date** is undocumented locally (the archived list gives first-publication years only).
+- **No local copy of "Backstage with Jack Vance"** exists in the archive yet; the blockquote above reproduces the site's original note.
+
+**Sources:** this project's VIE.md (Vol. 42), Underwood-Miller.md (Underwood Books section), Jack.md; `references/vance-life-and-works.md` (§0 1995–96, §1a eyesight chronology); *This Is Me, Jack Vance!* ch. 12 and Final Word; Sci-Fi Buzz 1997; *Extant* #15 (Rhoads); ISFDB/Wikipedia/SFE/L.W. Currey records for the Underwood limited edition (logged 2026-08-21); Spatterlight English publication list (archived jackvance.com page); SPSS 58 cover scan (Joe Bergeron, visually confirmed); local Dutch epub (*Nachtlamp*, VERVALLEN NL E-BOEKEN).
 
 > ***Spatterlight Press*** has released a companion book called "Backstage with Jack Vance" which contains a lot of information about the writing of *Night Lamp*. It's the outline of Night Lamp, it gives an insight into the writing of the novel, some background stories, names of characters have been changed - some details from the outline didn't make it into the novel, it is a very interesting read for anyone who is interested in the writing process of Jack Vance.
 
