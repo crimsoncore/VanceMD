@@ -311,7 +311,7 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 - **The 1964 issue:** Vance was the cover-listed lead. Also in the issue: "Descending" (Thomas M. Disch, folios 70–87), "The Boundary Beyond" (Florence Engel Randall, not cover-listed), "The Venus Charm" (cover-listed), plus Keith Laumer's "The Placement Test" article.
 - **VIE:** the novel is **Vol. 16** (Wave 2, 2005); the original magazine text is printed in **Vol. 44** (*Wild Thyme and Violets*, 2005). Both forms are in the set.
 - **Later standalone:** Subterranean Press, 2007, chapbook of the 1964 text (cover art: floating lamp-towers at sunset; unverified — see Open questions).
-- **Spatterlight/VIE-as-paperback line:** the novel appeared as **SPSS Vol. 30 *The Blue World*** (cover by Marcel Laverdet; the archive holds the cover and a spine-moonlet photo dated 2020-12-29), and in Dutch as **VVW 30 *Blauwe Wereld*** (also Laverdet cover — Wil Ceron's cover map notes SPSS/VDE/VVW covers are frequently identical). The Dutch SPSS epubs have been received from Koen since 27 April 2017.
+- **Spatterlight/VIE-as-paperback line (SPSS):** the novel appeared as **SPSS Vol. 30 *The Blue World*** — dated **1966** on the Spatterlight English publication list archived from jackvance.com (the date there is the novel's first-publication year, not the SPSS release year; the SPSS line began in 2012, and the archive's spine-moonlet photo of Vol. 30 is dated 2020-12-29). Cover by Marcel Laverdet. The parallel Dutch line carries it as **VVW 30 *Blauwe Wereld*** (also Laverdet cover — Wil Ceron's cover map notes SPSS/VDE/VVW covers are frequently identical). The Dutch SPSS epubs have been received from Koen since 27 April 2017. The full SPSS Vol. 01–62 list is in [SpatterlightPress.md](SpatterlightPress.md).
 - **Composition:** the magazine text was composed 1963–64 and expanded for the 1966 novel. No editor's correspondence on the expansion has been found.
 
 ## The 1964 → 1966 transformation
@@ -325,6 +325,9 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 Vance kept his own machinery in both texts: the hoodwink lamp-code (Master Hoodwink Chaezy Zander of Tranque Float, eight thousand configurations), the author's invented orthography footnote with its dot-cluster table (folio 9), and the "Ship of Space… four Hoodwinks among the Eighty-Three" backstory gag.
 
 ## Editions
+![SPSS 30 — The Blue World (Spatterlight Press, cover by Marcel Laverdet)](./images/SPSS30-BlueWorld-Laverdet.jpg)
+*SPSS Vol. 30 The Blue World — Spatterlight Press, cover by Marcel Laverdet (the Dutch VVW 30 Blauwe Wereld cover is identical; SPSS/VDE/VVW covers frequently coincide). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
 - **1964** *Fantastic* 13:7, July, pp. 7–69 (Ziff-Davis; EMSH spot illustration; teaser page folio 6). (H&M B74)
 - **1966** Ballantine U2169, May, 190 pp, $0.50, Di Fate cover — "First edition: May, 1966." The root text of the paperback line below. (H&M A23)
 - **1967** German: *König der Wasserwelt*, trans. Brigit Bohusch, Munich: Moewig, Terra 508, DM 0.80, cover Karl Stephan. Pocket 50496.
@@ -338,7 +341,7 @@ Vance kept his own machinery in both texts: the hoodwink lamp-code (Master Hoodw
 - **1984/1987** Presses Pocket 5193 (Siudmak); Grafton (UK), March, ISBN 0-583-12497-6.
 - **2005** VIE Vol. 16 (novel, Wave 2) and VIE Vol. 44 (magazine text, in *Wild Thyme and Violets*).
 - **2007** Subterranean Press chapbook of the magazine text (unverified).
-- **2013** Gollancz SF Gateway Omnibus, with *Big Planet* and *The Dragon Masters and Other Stories*. Digital: Dutch ebook *De Blauwe Were* (archive); VDE #32 (cover by C. Michael Taylor); SPSS #30 (cover by Marcel Laverdet); Dutch VVW #30 *Blauwe Wereld* (Laverdet cover). The SPSS line is the VIE text reissued as paperback; SPSS titles run parallel to the VIE volume numbers for this title.
+- **2013** Gollancz SF Gateway Omnibus, with *Big Planet* and *The Dragon Masters and Other Stories*. Digital: Dutch ebook *De Blauwe Were* (archive); VDE #32 (cover by C. Michael Taylor); SPSS #30 (cover by Marcel Laverdet); Dutch VVW #30 *Blauwe Wereld* (Laverdet cover). The SPSS line is the VIE text reissued as paperback; for this title the SPSS volume number runs parallel to the VIE volume number (VIE Vol. 16 = SPSS Vol. 30).
 
 ## Open questions
 - **Subterranean 2007 *The Kragen*:** confirm it exists, its date, and whether it reproduces the Ziff-Davis text (fan-scholarly source only).
