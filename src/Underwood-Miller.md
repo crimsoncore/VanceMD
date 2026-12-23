@@ -7,7 +7,7 @@ The press's debut title.
 - *Fantasy and Science Fiction by Jack Vance* (Tim Underwood & Chuck Miller) — bibliography chapbook
 ## 1978
 - *The Eyes of the Overworld* — 1st hardcover ed. (Cugel the Clever/Dying Earth #2)
-- *Big Planet* — 1st hardcover ed.
+- *Big Planet* — hardcover ed., June 1978, 236 pp, cover by Stephen Hickman (928 trade, 111 signed/numbered, 11 signed/lettered copies); the first book edition documented as restoring the full magazine text. The cut Avalon edition of 1957 was already a hardcover, so this is not the first hardcover.
 - *Fantasms: A Bibliography of the Literature of Jack Vance* (Daniel J. H. Levack & Tim Underwood) — bibliography; placed 5th, Best Reference Book, 1979 Locus Awards
 - *The View from Chickweed's Window* — 1st book ed. of this mystery, as "John Holbrook Vance"
 ## 1979

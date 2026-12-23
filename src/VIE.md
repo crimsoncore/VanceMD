@@ -71,11 +71,11 @@ The remaining volumes of the set, completing delivery to subscribers.
 - **Vol. 43** — *Ports of Call*
 - **Vol. 44** — *Wild Thyme and Violets, Other Unpublished Works and Addenda*
 ## 2006 — Supplementary volume
-Issued after the main set. The original Vol. 14 grouping had included the three Ellery Queen house-name mysteries; rights complications over the Queen pseudonym required withdrawing that content, so a replacement volume was produced from Vance's own manuscripts under his intended, non-Queen titles.
-- **Vol. 14 bis** — *Strange She Hasn't Written / Death of a Solitary Chess Player / The Man Who Walks Behind* (authorial texts replacing the withdrawn Ellery Queen versions of *The Four Johns*, *A Room to Die In*, and *The Madman Theory*)
+Issued after the main set as a supplement. The Ellery Queen house-name mysteries were never part of any VIE volume — Vance disowned the Queen books and did not want them reprinted in the set — so Vol. 14 bis was created as an *addition* after Chuck King discovered 78 pages of Vance typescript reverses (in his possession) in July 2003.
+- **Vol. 14 bis** — *Strange She Hasn't Written / Death of a Solitary Chess Player / The Man Who Walks Behind* (authorial texts produced from Vance's typescript reverses; they are NOT replacements for any Ellery Queen titles)
 ## Notes
-- The VIE set is 44 numbered volumes; volumes i and ii are earlier promotional/sample publications outside that numbering, reissuing material later folded into or duplicated by the numbered set. Vol. 14 bis is likewise outside the 1–44 numbering, issued to complete Vol. 14 after the Ellery Queen withdrawal.
-- Release dates for individual volumes within Wave 1 and Wave 2 are not independently documented; volumes are listed by ascending volume number within each wave. See `references/local-archive.md` and `references/vance-life-and-works.md` in the `vance-doctorate-analysis` skill for sourced detail on VIE textual history, and Foreverness (integralarchive.org) for the primary project record.
+- The VIE set is 44 numbered volumes; volumes i and ii are earlier promotional/sample publications outside that numbering, reissuing material later folded into or duplicated by the numbered set. Vol. 14 bis is likewise outside the 1–44 numbering, issued as a supplementary volume after Chuck King's July 2003 discovery of Vance typescript reverses.
+- Release dates for individual volumes within Wave 1 and Wave 2 are not independently documented; volumes are listed by ascending volume number within each wave. See `references/local-archive.md` and `references/vance-life-and-works.md` in the `vance-research` skill for sourced detail on VIE textual history, and Foreverness (integralarchive.org) for the primary project record.
 
 # Volume Contents: First Publication and Alternate Titles
 Every VIE volume is a facsimile of the *authorial* text under Vance's own preferred title. Many of these titles differ from the title under which the piece first reached print — magazines and book editors routinely renamed Vance's work. The lists below give, for every story, novella, and novel inside each volume: the VIE/authorial title; any other title(s) it was published or is commonly known under; and its first publication (magazine/anthology/book and date, with publisher for book-original work). Where a title had no prior periodical appearance and was original to a book, that book is given as the first publication. Uncredited apparatus (indexes, credits lists, essays) in Vol. 44 is noted but not tabulated as fiction.
@@ -137,7 +137,7 @@ All six stories were written for and first published together in *The Dying Eart
 
 ## Vol. 4 — The Rapparee / Big Planet / Vandals of the Void
 - **The Rapparee** (published as "The Five Gold Bands"; also as "The Space Pirate") — *Startling Stories*, November 1950.
-- **Big Planet** — *Startling Stories*, September 1952 (magazine text cut nearly in half at the editor's request; the excised material is lost). First full-length book publication: Avalon Books, 1957.
+- **Big Planet** — *Startling Stories*, September 1952 (the VIE text is the magazine text, the fullest surviving version; earlier cuts made before the magazine sale are lost). First book edition: Avalon Books, 1957, in a cut and expurgated text; the full text first appeared in book form in 1978. See [*Big Planet*](./Bibliography.md#big-planet).
 - **Vandals of the Void** — first published as a book (juvenile SF, no prior serialization): The John C. Winston Company, 1953.
 
 ## Vol. 5 — Son of the Tree and Other Stories
@@ -183,7 +183,7 @@ All six stories were written for and first published together in *The Dying Eart
 
 ## Vol. 11 — The House on Lily Street / The View from Chickweed's Window
 - **The House on Lily Street** — Underwood-Miller, 1979.
-- **The View from Chickweed's Window** — Underwood-Miller, 1978.
+- **The View from Chickweed's Window** — Underwood-Miller, February 1979 (450 copies; the © 1978 copyright line is not the publication date).
 
 ## Vol. 12 — Bad Ronald / The Dark Ocean
 - **Bad Ronald** (draft title "Something Awful"; published as by John Holbrook Vance; filmed for ABC television 1974 and as *Méchant garçon*, France, 1992) — Ballantine Books, 1973.
@@ -197,7 +197,7 @@ All six stories were written for and first published together in *The Dying Eart
 ## Vol. 14 — The Man in the Cage / The Deadly Isles
 - **The Man in the Cage** (Edgar Award, Best First Novel, 1961; published as by John Holbrook Vance) — Random House, 1960. (Draft Title: "No-one knows where he went".)
 - **The Deadly Isles** (published as by John Holbrook Vance) — Bobbs-Merrill, 1969.
-- **The Genesee Slough Murders** (Outline for a novel, never completed; published as by John Holbrook Vance) — *The Magazine of Fantasy and Science Fiction*, October 1960. (FACT CHECK?)
+- **The Genesee Slough Murders** (Outline for a novel, never completed; published as by John Holbrook Vance) — outline only; never magazine-published. First published in *The Work of Jack Vance* (Hewett & Mallett, Underwood-Miller, 1994).
 
 ## Vol. 14 bis — Strange She Hasn't Written / Death of a Solitary Chess Player / The Man Who Walks Behind
 These are Vance's own authorial texts of the three Ellery Queen house-name mysteries, restored decades later from manuscript fragments found on the reverse of other typescripts; the editorially "tarted up" Ellery Queen versions remain separately in print under their own titles.
@@ -316,10 +316,10 @@ Author's title for the editorially named *Cugel's Saga*; a fix-up of two previou
 - **Throy** — Underwood-Miller, 1992 (book original; no prior serialization).
 
 ## Vol. 42 — Night Lamp
-- **Night Lamp** — Tor Books, 1996 (book original; no prior serialization).
+- **Night Lamp** — first edition Underwood Books, April 1996 (limited to 600 copies, cover by Hickman); trade hardcover Tor, November 1996 (book original; no prior serialization).
 
 ## Vol. 43 — Ports of Call
-- **Ports of Call** — Tor Books, 1998 (book original; no prior serialization).
+- **Ports of Call** — first edition Underwood Books, January 1998; trade edition Tor, 1998 (book original; no prior serialization).
 - **Lurulu** — Tor Books, 2004 (book original; no prior serialization; completes the single multi-part novel begun with *Ports of Call*).
 
 ## Vol. 44 — Wild Thyme and Violets, Other Unpublished Works and Addenda
@@ -332,6 +332,6 @@ Author's title for the editorially named *Cugel's Saga*; a fix-up of two previou
 - **The Magnificent Red-Hot Jazzing Seven** (concept and synopsis for an unproduced screenplay) — first published in this VIE volume, 2005.
 - **Wild Thyme and Violets** (outline for an unwritten gothic novel) — first published in this VIE volume, 2005.
 - **Clang** (concept and synopsis for an unfinished screenplay, 1981) — first published in this VIE volume, 2005.
-- Also included: "Chronological List of VIE Titles," Vance's own introductions/forewords/afterwords, essays by Tim Stretton and Alan Hughes on the VIE's history and textual methods, volunteer and text credits, and the "Catalogue of Titles" — reference apparatus rather than fiction, not tabulated here.
+- Also included: "Chronological List of VIE Titles," Vance's own introductions/forewords/afterwords, essays by Tim Stretton and Alun Hughes on the VIE's history and textual methods, volunteer and text credits, and the "Catalogue of Titles" — reference apparatus rather than fiction, not tabulated here.
 
 *Note on a later, non-VIE edition*: Spatterlight Press's 2018 trade paperback *Wild Thyme and Violets and Other Unpublished Works* revises this collection, dropping the VIE-specific apparatus and adding "The Genesee Slough Murders" (an outline for the unwritten third Sheriff Joe Bain novel, first published in *The Work of Jack Vance* by Jerry Hewett & Daryl F. Mallett, Underwood-Miller, 1994) — that story is not part of the original 2005 VIE Vol. 44.

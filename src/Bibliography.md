@@ -38,7 +38,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1952 | Telek | Short story | — | *Astounding*, Jan 1952 |
 | 1952 | Abercrombie Station | Short story | Jean Parlier | *Thrilling Wonder Stories*, Feb 1952 |
 | 1952 | Sabotage on Sulfur Planet | Short story | — | *Startling Stories*, Jun 1952 |
-| 1952 | *Big Planet* | Novel | Big Planet | *Startling Stories*, Sep 1952 (cut ~half by editor; excised text lost); Avalon Books, 1957 (book, restored 1978) |
+| 1952 | [*Big Planet*](#big-planet) | Novel | Big Planet | *Startling Stories*, Sep 1952 (magazine; fuller text, restored in the VIE); Avalon Books, 1957 (first book edition, cut and expurgated); full text first in book form June 1978 (Underwood-Miller) |
 | 1952 | Noise | Short story | — | *Startling Stories*, Aug 1952 |
 | 1952 | Cholwell's Chickens | Short story | Jean Parlier | *Thrilling Wonder Stories*, Aug 1952 |
 | 1952 | The Kokod Warriors | Short story | Magnus Ridolph | *Thrilling Wonder Stories*, Oct 1952 |
@@ -131,7 +131,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1977 | Freitzke's Turn | Short story | Miro Hetzel | *Triax*, ed. Silverberg, Pinnacle Books, 1977 |
 | 1977 | The Bagful of Dreams | Short story | Cugel | *Flashing Swords! #4: Barbarians and Black Magicians*, ed. Lin Carter, Dell, 1977 |
 | 1978 | *Wyst: Alastor 1716* | Novel | Alastor | DAW, 1978 (book-original) |
-| 1978 | *The View from Chickweed's Window* | Novel | Mystery | Underwood-Miller, 1978 (book-original) |
+| 1979 | *The View from Chickweed's Window* | Novel | Mystery | Underwood-Miller, February 1979 (450 copies; book-original) |
 | 1979 | *The House on Lily Street* | Novel | Mystery | Underwood-Miller, 1979 (book-original) |
 | 1979 | *The Face* | Novel | Demon Princes | DAW, 1979 (book-original) |
 | 1979 | *Green Magic: The Fantasy Realms of Jack Vance* | Collection | — | 1979 (book) |
@@ -152,7 +152,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1985 | *Light from a Lone Star* (NESFA) | Collection | — | 1985 (book) |
 | 1986 | *The Augmented Agent and Other Stories* | Collection | — | 1986 (book) |
 | 1986 | *The Dark Side of the Moon* | Collection | — | 1986 (book) |
-| 1987 | *Araminta Station* | Novel | Cadwal | Underwood-Miller, 1987; Tor pb, 1988 |
+| 1987 | [*Araminta Station*](#cadwal-1) | Novel | Cadwal | Underwood-Miller, 1987; Tor pb, 1988 |
 | 1989 | *Madouc* | Novel | Lyonesse | Underwood-Miller, 1989 (World Fantasy Award, 1990) |
 | 1990 | *Chateau D'If and Other Stories* | Collection | — | 1990 (book) |
 | 1991 | *Ecce and Old Earth* | Novel | Cadwal | Underwood-Miller, 1991 (book-original) |
@@ -223,11 +223,82 @@ Ports of call was intended as a 2-volume series, ***Lurulu*** was released as th
 
 > ***Spatterlight Press*** has released a companion book called "Backstage with Jack Vance" which contains a lot of information about the writing of *Night Lamp*. It's the outline of Night Lamp, it gives an insight into the writing of the novel, some background stories, names of characters have been changed - some details from the outline didn't make it into the novel, it is a very interesting read for anyone who is interested in the writing process of Jack Vance.
 
-# xxxx Big Planet (1952)
+<a id="cadwal-1"></a>
+# 1987 *Cadwal I : Araminta Station*
+Spatterlight press hardcover has a foreword that talks about the eyesight issues that Jack Vance was having at the time of writing this novel. 
 
-Cosmopolis 25 has a very interesting article about the history of the publication of Big Planet, and the differences between the original magazine version and the later book version. The article is called "Big Planet, Big Scissors…" by Patrick Dusoulier
+<a id="big-planet"></a>
 
-Most of you, dear Readers, are under the impression that you have read Big Planet, a novel written by Jack Vance, as published by ACE (Ace was notoriously bad when it came to editing) in 1957.
+# 1952 *Big Planet* (1952)
+
+***Big Planet*** is the clearest case in Vance's bibliography of a book whose text depends on which edition you read. For about twenty-five years the only book versions were cut and sanitised by a publisher's editor; the fuller magazine text only reached book form in 1978, and the Vance Integral Edition (VIE) is built on it.
+
+![image](./images/Startling-Stories-September-1952.jpg)
+
+## At a glance
+- **First publication:** *Startling Stories*, Vol. 27 No. 2, **September 1952**, billed as "A Complete Novel", pp. 10–101 (Better Publications, "A Thrilling Publication"; editor Samuel Mines; cover by Walter Popp; 25 cents). Checked against a scan of the issue and ISFDB.
+- **First book edition:** **Avalon Books**, New York, **May 1957**, red cloth, 223 pp, $2.75, jacket by Ed Emshwiller, published simultaneously in Canada by Ryerson. This is the cut and expurgated text.
+- **First paperback:** **Ace Double D-295**, 1958, 158 pp, back-to-back with *Slaves of the Klau* (cover by Ed Emshwiller); its copyright page reads "An Ace Book, by arrangement with Avalon Books".
+- **Full text first in book form:** **Underwood-Miller**, San Francisco, **June 1978**, cloth, 236 pp, cover and illustrations by Stephen Hickman (928 trade copies, 111 signed and numbered, 11 signed and lettered). Hewett & Mallett: "This printing restores the full magazine text." (The status of the Ace paperback of May 1978 is unresolved; see below.)
+- **VIE:** Vol. 4, together with *The Rapparee* and *Vandals of the Void*. Text work by Patrick Dusoulier.
+- **Sequel:** *Showboat World* (Pyramid, 1975), authorial title *The Magnificent Showboats of the Lower Vissel River, Lune XXIII South, Big Planet* (VIE Vol. 19).
+- **Composition:** 1948 per Foreverness, which flags many of its dates as speculative. Vance's own statement is only that he wrote it as a longer story than the magazine printed.
+
+## Three layers of cutting
+The older claim that *Big Planet* was "cut nearly in half, and the excised material is lost" blends three different events. They are best kept apart.
+
+1. **Before the magazine sale (author's cut; lost).** Norma Vance told Dusoulier that the original manuscript was very long. Anthony Boucher read it and advised that it was too long to sell; Vance cut "possibly 200,000 words", used the discarded pages for first drafts that were destroyed after transcription, and the manuscript sat with his agent Scott Meredith for two or three years before *Startling Stories* bought it. This is the part that really is lost. Dusoulier calls it the would-be "Gigantic Planet". Foreverness records the same: "original ms cut, almost in half, by author, at editor's request. Unpublished sections lost."
+2. **The magazine text (1952).** Vance said in 1977 that he wrote it as a longer story, that the editor wanted it shorter, and that he "cut out some of the episodes" without, in his view, hurting it much. The interviewer quoted a fan's figure of 120,000 words with three sequences cut by Sam Mines. The magazine text is about 52,000 words: the VIE estimated this in October 2000, and the Underwood-Miller bibliography *Fantasms* independently lists "Big Planet (52000 words)". See "Open questions" below for who made which cut.
+3. **The book editions (1957).** Avalon's text was cut again and bowdlerised, "edited without my consent" in Vance's words, down to the character names. This cut is recoverable, because the magazine text survives, and it is the one Dusoulier catalogued.
+
+So the 1952 magazine is the fullest *surviving* version, not the original manuscript, and the VIE had no authorial manuscript to restore from. Foreverness: "Restored to best available published text: Startling, 1952."
+
+## What the book editor changed
+In [*Cosmopolis* #25](./cosmopolis/Cosmopolis25.pdf) (April 2002), Patrick Dusoulier published "Big Planet, Big Scissors…", a tongue-in-cheek catalogue he compiled while doing the text work for the VIE. He compares the magazine text (his "SSM") line by line with the book text (his "ACE"). His headings, with one example each:
+
+- **No sex.** A servant girl's scene in Kirstendale is replaced by a male attendant, and the plot consequences are lost (Glystra's jealous speculation about Nancy no longer makes sense).
+- **No nudity.** The original settlers were *nudists*; the book makes them *primitivists*. Other references to nakedness are removed too (the Magickers' G-strings, the captives in the pens).
+- **No kids.** Ten-year-old ambushers become "youths"; a scene of children hanging by their hair is cut; "a hundred thousand children" sold into space becomes "men, women, and children".
+- **No cannibals.** Gypsies who "roast us alive and eat us" are only slavers who "hitch us to their wagons", which in turn spoils the logic of a later exchange for Nancy.
+- **No gore.** Sword killings and the oracles' brain-boiling are trimmed or removed.
+- **No religion.** The nun becomes a "Sister of Succor", and priests become sages. (In the magazine scan the passage reads "the nun who sat statue-quiet".)
+- **No politics.** Communists vanish from the list of settler groups, and Politburos become "Politboros".
+- **No smells, no excrement.** Latrine reek, stench and one character's fear-induced loss of bowel control are all dropped.
+- **Names.** The gypsy leader **Heinzelman the Hellhorse** became **Atman the Scourge**. Norma's account is that an editor, fearing to offend people of Jewish heritage, made the change, which made Jack so angry it is the only thing he remembers. Other renamed characters in Dusoulier's examples are Corbus (Elton) and Clodleberg (Osrik).
+
+Dusoulier's verdict is that the book editor worked carefully and often cleverly, keeping continuity, but sometimes left traces. His own closing remark is that the book left him feeling "there was not enough of it", and that the restored text is "much more, and more frightening".
+
+This answers the question John O'Neill left open in his 2014 *Black Gate* column on the book ("WHY Avalon Books cut the original version, and WHAT they cut"). The "what" has been documented since 2002. The "why" is Dusoulier's inference (length plus house taste) and Norma's report about the name; no publisher's document has been found.
+
+## Editions
+- **1952** *Startling Stories*, September.
+- **1957** Avalon Books, May, hardcover, 223 pp. Cut text.
+- **1958** Ace Double D-295, with *Slaves of the Klau*, 158 pp. Reprints the Avalon text "by arrangement with Avalon Books".
+- **1967** Ace G-661, 158 pp, "offset from the Ace Books D-295 plates" (Hewett & Mallett; the Wetzels bibliography misdates it 1957).
+- **1977** Coronet, April (Jim Burns cover), 158 pp, "offset from the Ace Books G-661 plates" (Hewett & Mallett); reprinted September 1982 with the same pagination. So the 1958 Ace, 1967 Ace and 1977/1982 Coronet editions are one cut text.
+- **May 1978** Ace paperback, 217 pp (cover by Vincent Di Fate; marked "Second Ace Books printing"). *Black Gate* and Wikipedia say this one restored the original text; Hewett & Mallett's notes do not, and its copyright page still reads "1957 … by arrangement with Avalon Books". Unresolved.
+- **June 1978** Underwood-Miller, 236 pp. The first documented restoration (Hewett & Mallett; *Fantasms*; Dusoulier points readers to it). The Avalon hardcover already existed, so this was not the first hardcover, only the first with the complete text.
+- **1989** VGSF/Gollancz, June (218 pp), and Tor, July (210 pp). Tor's copyright page uses the same "This edition copyright © 1978" formula as Underwood-Miller. The Gollancz page says "An abridged version of this novel was published in 1957 by Avalon Books and subsequently reprinted. This is the first unabridged version in book form", a claim that does not square with the 1978 edition (perhaps meant for Britain).
+- **2000/2002** Gollancz (SF Collectors' Editions).
+- **VIE Vol. 4** (Wave 1; delivered to subscribers in 2003 per this site's VIE page; some bibliographies date it 2002).
+- **2013** Gollancz SF Gateway Omnibus, with *The Blue World* and *The Dragon Masters and Other Stories*.
+- **2017** Spatterlight Press Signature Series vol. 4 (foreword by Michael Moorcock, cover by David Russell).
+- **French:** Opta, 1972, *La planète géante*, translated by Arlette Rosenblum. She later told an interviewer she "discovered with horror" that she had translated the redacted text after Norma sent her documents showing the cut. ISFDB lists the 2003 omnibus as "revised and completed" by Pierre-Paul Durastanti, which may mean restoration, though it does not say so.
+
+## The VIE connection
+- VIE Vol. 4 combines *The Rapparee*, *Big Planet* and *Vandals of the Void*. In October 2000 the plan was 145 pages, with estimated sizes of about 38K, 52K and 53K words (*Cosmopolis* #10).
+- It belonged to Wave 1. *Cosmopolis* #25 lists the people who prepared each volume: Dusoulier prepared *The Rapparee* and *Big Planet*, and Kurt Harriman *Vandals of the Void*. *Cosmopolis* #27 (June 2002) credits *Big Planet* among the completed texts.
+- Dusoulier tracked the book editor's changes during his "TI work" (the VIE's Textual Integrity stage, which made the restoration decisions) and published them in *Cosmopolis* #25 ahead of the volume. He warns readers that he is spoiling their own discovery of the variants once they have the VIE book.
+- The VIE text is the magazine text, not the lost longer manuscript. Dusoulier's footnote: "we've lost what would have indeed been 'Gigantic Planet'." The Spatterlight edition derives from the VIE.
+
+## Open questions
+- **Who cut the magazine text?** Vance (1977) says he cut episodes at the editor's request; the fan figure quoted in the same interview says Sam Mines cut three sequences from 120,000 words; Norma says Vance cut perhaps 200,000 words after Boucher's advice. These accounts do not agree on size or hands, and no editor's correspondence has been found.
+- **Is the Ace paperback of May 1978 the restored text?** *Black Gate* and Wikipedia say yes; Hewett & Mallett and *Fantasms* name only Underwood-Miller as restoring the magazine text. The 217 pages (against 158 in 1958) are not decisive, since the type and format changed. A line-by-line comparison against the magazine would settle it.
+- **Did Ace D-295 cut further than Avalon?** One bibliography says "further cut"; the copyright page says it reprints Avalon, and nothing seen in the archive shows a second cut.
+- **Vance's own papers.** Hewett & Mallett's list of the Boston University Mugar Library holdings includes "Corrections for Big Planet", and Norma sent Rosenblum documents proving the cut. If those corrections are Vance's marked-up Avalon text, they would show what he objected to. Not yet seen.
+- **Dates and counts** in this section come from the sources named below. An unsourced web page gives exact word counts for each version and a different limitation for the 1978 edition; neither is repeated here.
+
+**Sources:** *Startling Stories*, Sept 1952 (scan); Patrick Dusoulier, "Big Planet, Big Scissors…", *Cosmopolis* #25 (Apr 2002), pp. 8–18; *Cosmopolis* #10 (Oct 2000), #25, #27 (June 2002); Foreverness title list; Jack Vance interview in *Science Fiction Review* #23 (Nov 1977), as reprinted in Esteban's *Jack Vance: Interviews*; Arlette Rosenblum interview (*Graal* HS 4, c.1991); ISFDB (title 1228, Series 622); Jerry Hewett & Daryl F. Mallett, *The Work of Jack Vance* (1994), entries A5 and B39, as held in the project archive; Levack & Underwood, *Fantasms*; pagesofpages checklist; Wetzels bibliography (1994); John O'Neill, "Vintage Treasures: Big Planet", *Black Gate*, 24 Aug 2014; Wikipedia, "Big Planet".
 
 # 1952 Gold and Iron (1952)
 Gold and Iron was originally published in "Space Stories" magazine, December 1952, under the title "Planet of the Damned". The story was later published in book form by Ace Books in 1958, under the title "Gold and Iron". The VIE edition is missing a few paragraphs that were present in the original magazine version and the Underwood-Miller edition. The Spatterlight edition has the complete text.
@@ -243,10 +314,10 @@ In 1943, to avoid conscription, which now extended to those with deferments, he 
 He spent the entire war on ships sailing in the Pacific. Having a lot of free time, he took advantage of it to write his first short stories: six stories that would become the collection *The Dying Earth*, published in 1950, as well as two detective novels (*The Flesh Mask* and *Isle of Peril*).
 He finally disembarked and moved in temporarily with his mother. He managed to find work as a carpenter, a trade he learned and enjoyed. He wrote his first published short story: *The World Thinker*.
 He met Norma Ingold, whom he married soon after.
-The newlyweds were both interested in pottery and decided to open a shop in San Francisco. However, the business wasn't profitable, and they had to sell. Norma encouraged him to write, but he still had to work in carpentry to support the couple.
-They moved to Berkeley with their two cats. He was determined to write "a million words a year" and quickly wrote several short stories, including "Bad Luck," which caught the attention of Century Fox, who offered him a screenwriting contract. They moved to Hollywood. The experience didn't last, but it earned them enough money to organize a trip to Europe. He also published the first stories in the Magnus Ridolphus series.
+The newlyweds were both interested in pottery and decided to open a shop (the "Ceramic Center") on College Avenue in Berkeley. However, the business wasn't profitable, and they had to sell. Norma encouraged him to write, but he still had to work in carpentry to support the couple.
+They moved to Berkeley with their two cats. He was determined to write "a million words a year" and quickly wrote several short stories, which caught the attention of 20th Century Fox, who offered him a screenwriting contract. They moved to Hollywood. The experience didn't last, but it earned them enough money to organize a trip to Europe. He also published the first stories in the Magnus Ridolphus series.
 First trip: They sailed to Southampton for a tour of England and then Austria, where they stayed for several months, writing some short stories. They then traveled to Venice, then Naples, and finally Positano, where they settled to finish the novel "The Vandals of the Void."
 Back in the US, Vance was contacted by his agent, Scott Meredith, who offered him a well-paid scriptwriting job for the TV series Captain Video and His Video Rangers. Vance and Norma moved to New York but returned to Kenwood, California, after a few months. Vance's overly ironic style had ultimately alienated the producer, and their collaboration ended.
-In 1950, he published *The Dying Earth*, based on short stories he had written while serving in the Merchant Marine. Vance also wrote *Big Planet*, which was published in an abridged and expurgated version in 1953, along with about ten other short stories.
+In 1950, he published *The Dying Earth*, based on short stories he had written while serving in the Merchant Marine. Vance also wrote *Big Planet*, which was published in 1952 in *Startling Stories* and then in an abridged and expurgated book version in 1957 (see [*Big Planet*](#big-planet)), along with about ten other short stories.
 
 SOURCE : 

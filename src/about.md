@@ -5,5 +5,5 @@ This project is a work in progress, and is intended to serve as a resource for f
 Special thanks to the following individuals and organizations for their contributions and support:
 
 - John Vance (Jack Vance's son) for his support and encouragement in preserving his father's legacy.
-- Koen Vijverman (spatterlightpress.com) for his work in publishing and preserving Jack Vance's works.
+- Koen Vyverman (spatterlightpress.com) for his work in publishing and preserving Jack Vance's works.
 - Wil Ceron - for verifying and providing information on Jack Vance's works and related materials on this site
