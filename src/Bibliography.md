@@ -132,7 +132,7 @@ Every Vance novel, short story, collection, and his one non-fiction book (the au
 | 1977 | The Bagful of Dreams | Short story | Cugel | *Flashing Swords! #4: Barbarians and Black Magicians*, ed. Lin Carter, Dell, 1977 |
 | 1978 | *Wyst: Alastor 1716* | Novel | Alastor | DAW, 1978 (book-original) |
 | 1979 | *The View from Chickweed's Window* | Novel | Mystery | Underwood-Miller, February 1979 (450 copies; book-original) |
-| 1979 | *The House on Lily Street* | Novel | Mystery | Underwood-Miller, 1979 (book-original) |
+| 1979 | [*The House on Lily Street*](#house-on-lily-street) | Novel | Mystery | Underwood-Miller, February 1979 (450 copies; book-original) |
 | 1979 | *The Face* | Novel | Demon Princes | DAW, 1979 (book-original) |
 | 1979 | *Green Magic: The Fantasy Realms of Jack Vance* | Collection | — | 1979 (book) |
 | 1980 | *Galactic Effectuator* | Collection | Miro Hetzel | 1980 (book) |
@@ -299,6 +299,44 @@ VIE Vol. 42 = *Night Lamp* alone. The signing at Sunnyvale on 9 November 1996 (t
 
 ![Backstage with Jack Vance, Vol. 1 — Nightlamp: an Outline (Spatterlight Press, cover by Howard Kistler)](./images/BackstageVol1-NightlampOutline-Kistler.jpg)
 *Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline — Spatterlight Press, cover by Howard Kistler, 186 pp. The first volume of the Backstage series; it presents Vance's draft outline of Night Lamp, "one revision short of being a finished work". Source: spatterlight.nl catalog, fetched 2026-12-23.*
+
+<a id="house-on-lily-street"></a>
+# 1979 *The House on Lily Street*
+
+## Editions
+
+![SPSS 17 — The House on Lily Street (Spatterlight Press, cover by Howard Kistler)](./images/SPSS17-HouseOnLilyStreet-Kistler.jpg)
+*SPSS Vol. 17 The House on Lily Street — Spatterlight Press, cover by Howard Kistler (visually confirmed 2026-12-23: Spatterlight logo, weathered blue "LILY STREET" street sign on a green post above a red-brick Victorian row — photographic cover, not painted). The VIE Digital equivalent is VDE 19; the archive holds VDE front covers for the volume both "By Koen Vyverman" and "By Howard Kistler", suggesting the Kistler art was reused across the print lines. The Dutch VVW line carries the VIE 11 contents as *The House on Lily Street / The View from Chickweed's Window* under one volume number, as does SPSS Vol. 17/18 split. Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+
+- **1979** Columbia, PA: Underwood-Miller, February 1979, cloth, 450 copies, $20.00 — first book edition of the novel, issued under the name **Jack Vance** on the dust jacket and title page (H&M A55), although the H&M timeline and Vance's own bibliography of the mysteries associate the book with his "John Holbrook Vance" mystery pen-name era. Brown cloth over boards, 24.25 × 16 cms, gold spine, white endpapers, all edges trimmed; **dust jacket art by Stephen E. Fabian**; text copyright © 1979 Jack Vance, dustjacket copyright © 1979 Stephen Fabian. Collation: p. 13 unnumbered + 137, text p. 9–195 (H&M A55). Reviewed by Don Herron in *Science Fiction Review* No. 31, May 1979, p. 48 — the same review that covered the twin mystery *The View from Chickweed's Window* (H&M A56, also February 1979, 450 copies).
+- **SPSS Vol. 17** (Spatterlight Press), cover by Howard Kistler — the VIE-as-paperback line; the archived Spatterlight English list dates it 1979 (first-publication year of the underlying text, not the SPSS release year). VDE Vol. 19 is the digital counterpart.
+- **1982** Paris: Editions Fleuve Noir, paper, 251 pp, as: *Lily Street*, translated by Jacqueline Lenclud (H&M A55b) — French translation, listed here only as a research cross-reference; not an English edition.
+
+## At a glance
+- **First publication:** Underwood-Miller, February 1979 (book-original; 450 copies; no prior magazine appearance).
+- **Setting:** 1950s Berkeley/Oakland, California — a minor welfare-fraud case unravels into homicide, and the dead man's past entangles everyone who knew him (Underwood-Miller synopsis via H&M; "House on Lily Street = Berkeley/Oakland 1950s" per the Esteban interview notes).
+- **Composition window:** the 1950s — Vance: "That was back in the days when the world was young, when I wrote that. Back in the days when beatniks were beatniks!" (*Cosmopolis* #42, interview excerpt). It was one of the four completed-but-unpublished mystery manuscripts (with *The View from Chickweed's Window*, *The Dark Ocean*, *Strange Notions*) that Underwood-Miller finally issued once the press had its own Vance list (H&M timeline, 1979).
+- **First (and only English) edition:** the 1979 Underwood-Miller hardcover — the book has never had a mainstream trade reprint in English.
+- **Fullest text:** the VIE (Vol. 11), text-worked by Paul Rhoads.
+- **VIE volume:** Vol. 11, paired with *The View from Chickweed's Window* (VIE Vol. 11: "The House on Lily Street, The View from Chickweed's Window").
+- **Companion mystery:** *The View from Chickweed's Window* (Underwood-Miller, February 1979, 450 copies) — same press, same month, same Fabian jacket treatment.
+
+## The manuscript that waited
+The novel belongs to the curious category of Vance's "delayed mysteries": book-length manuscripts completed years earlier that had no publisher until Underwood-Miller's founding-era Vance program. H&M records that when the press published its first Vance novel (*The Dying Earth*, 1976) there were five completed unpublished book manuscripts in the drawer — four mysteries (*The House on Lily Street*, *The View from Chickweed's Window*, later *The Dark Ocean* and *Strange Notions*) and one sf novel (*The Face*, which went instead to Meulenhoff in Dutch translation). *Lily Street* was published in February 1979 alongside its twin *Chickweed's Window*, in a 450-copy trade run at $20.00 — the first book edition of the story under the Jack Vance name on the jacket. (The mystery pen-names — "John Holbrook Vance" at Random House/Bobbs-Merrill — governed the earlier mystery publications; whether Underwood-Miller used any pen-name for this printing is not documented in the local sources beyond the H&M entry itself.)
+
+## Beatniks, welfare fraud, and a solipsistic villain
+The book is Vance's only 1950s Oakland mystery: late-night parties, hot jazz, beat poetry, petty crime — and murder, when a minor welfare-fraud case turns lethal and the dead man's past "unravels and entangles all who knew him" (Underwood-Miller synopsis, quoted in H&M). Vance singled out its villain, the megalomaniacal criminal-prophet Paul Gunther, in the *Cosmopolis* #42 interview as an example of his type — the solipsistic figure convinced he is "a singular being in the universe… destined to mold itself to his uses"; *Cosmopolis* #57 counts Gunther among Vance's great studies of "the solipsistic nature of evil." Vance dated the book to his beatnik years ("before the hippies — the beatniks were in power"), which anchors composition to the 1950s. Asked in a later interview whether he would write more Bad Ronald/Lily Street-style mysteries, he declined: "Too much work for not enough money!"
+
+## The VIE connection
+*The House on Lily Street* is VIE Vol. 11, paired with *The View from Chickweed's Window*. It was among the Wave 1 volumes: *Cosmopolis* #24 lists it among Wave 1 titles, *Cosmopolis* #25 (March 2002) records that all Wave 1 texts had completed Textual Integrity and entered Composition and Post-Proofing, credits **Paul Rhoads** as its text-worker, and *Cosmopolis* #45 reports (January 2004) that Patrick Dusoulier's team had **textported** the volume — Dusoulier's note, quoted there, records Chuck King calling *Lily Street* "The Last Hurrah… of the Textport Horde." *Cosmopolis* #15 lists the Vol. 11 text-crew (David Kennedy, Lee Lewis, Paul Rhoads, Hans van der Veeke, among others); *Cosmopolis* #22 notes the Vol. 11 volume in the Wave 1 post-proofing cohort; *Cosmopolis* #37 confirms "11. The House on Lily Street, etc." as a shipping VIE volume. The VIE graphics volume holds its sketch page ("11 THE HOUSE ON LILY STREET - THE VIEW FROM CHICKWEED'S WINDOW"). In the SPSS line the book is Vol. 17; in VDE it is Vol. 19 — Spatterlight's paperback numbering does not track VIE volume numbers. The Spatterlight NL line also produced an audiovisual edition (*House on Lily Street, The*.mp4, local archive).
+
+## Open questions
+- **Composition date** rests on Vance's "beatniks were in power" recollection (*Cosmopolis* #42) — i.e. the 1950s — but no typescript date, outline, or editor letter pins it more precisely in the local sources.
+- **Byline**: the H&M collation shows "Text copyright © 1979 by Jack Vance" on the jacket/title page; some Vance-mystery literature associates this title with the "John Holbrook Vance" name. The local archive has no scan of the 1979 Underwood-Miller book to confirm the author line as printed — UNVERIFIED.
+- **SPSS Vol. 17 release year** is undocumented locally (the archived Spatterlight list gives first-publication years only); the video edition's date is likewise unknown.
+- **ISFDB** cross-check was attempted 2026-12-23 but ISFDB's search blocks automated fetching (robots.txt disallows `cgi-bin/search*`); the H&M entry and Cosmopolis record stand as the controlling sources here.
+
+**Sources:** Hewett & Mallett bibliography (A55/A55b, timeline 1979, essays note on the five unpublished manuscripts); *Cosmopolis* #15, #22, #23, #24, #25 (Textual Integrity/TI, Rhoads credit, Rouch reformatting), #37, #42 (Vance on Gunther and the beatnik era), #45 (textport, Dusoulier "Last Hurrah" note), #50, #57; this project's VIE.md (Vol. 11), Underwood-Miller.md (1979), SpatterlightPress.md (Vol. 17); the archived Spatterlight English publication list (jackvance.com); Esteban interview notes (mysteries and travel; "Too much work for not enough money"); SPSS 17 cover scan (Howard Kistler, visually confirmed 2026-12-23); local VIE graphics sketch page for Vol. 11; Spatterlight NL video file.
 
 <a id="cadwal-1"></a>
 # 1987 *Cadwal I : Araminta Station*
