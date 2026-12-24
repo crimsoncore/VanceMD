@@ -96,10 +96,10 @@ Two other boats he did build himself:
 Jack Vance was an accomplished musician, particularly skilled in playing the cornet and the ukulele — and the harmonica (which he learned in second grade at Iron House School, and later called his best instrument), the banjo and the kazoo. His passion for music was evident throughout his life, and he often incorporated musical themes into his writing. In his later years Vance continued to play music, delighting friends and family with his performances.
 
 ![image](./images/1960-jam-session-alley-view.jpg)
-"1960 jam session, Alley View, San Francisco. Jack Vance is on the far left, playing the cornet."
+> "1960 jam session, Alley View, San Francisco. Jack Vance is on the far left, playing the cornet."
 
 ![image](./images/1977-itw-vance-banjo1977.jpg)
-"1977 interview with Jack Vance, playing the banjo. (Source not yet confirmed: the earlier attribution to *Extant* #23 could not be verified — that issue mentions the banjo only in travel and wind-up accounts. A 1977 interview in *SF Review* is a candidate.)"
+> "1977 interview with Jack Vance, playing the banjo. (Source not yet confirmed: the earlier attribution to *Extant* #23 could not be verified — that issue mentions the banjo only in travel and wind-up accounts. A 1977 interview in *SF Review* is a candidate.)"
 
 He was specifically into pre-World War II jazz, and he played the cornet and the ukulele. Vance was part of the Berkeley/San Francisco traditional-jazz scene, and he knew and played with musicians including Dick Oxtot, P.T. Stanton and Sam Charters.
 
@@ -117,7 +117,7 @@ SFWA Grand Master Jack Vance, 96, plays ukelele. (click the image below to play 
 
 ![image](./images/vance-hugo-2010-australia.jpg)
 
-"Jack Vance receiving the 2010 Hugo Award for Best Related Work for his memoir ***This is Me, Jack Vance!*** at Aussiecon 4, the 68th World Science Fiction Convention in Melbourne, Australia."
+> "Jack Vance receiving the 2010 Hugo Award for Best Related Work for his memoir ***This is Me, Jack Vance!*** at Aussiecon 4, the 68th World Science Fiction Convention in Melbourne, Australia."
 
 | Work | Award | Year |
 | --- | --- | --- |
@@ -220,9 +220,9 @@ Paul Rhoads was the driving force behind the Vance Integral Edition, overseeing 
 
 ![image](./images/vance_computer.jpg)
 
-Jack Vance’s setup, from the 2016 article by John Vance (above):
-
-(***source: 2016*** John Vance: The Joy in the Complexity of Life – JACK VANCE, ALL-ROUND MAN AND SCIENCE-FICTION POET)
+> Jack Vance’s setup, from the 2016 article by John Vance (above):
+>
+> (***source: 2016*** John Vance: The Joy in the Complexity of Life – JACK VANCE, ALL-ROUND MAN AND SCIENCE-FICTION POET)
 
 <https://www.youtube.com/watch?v=TvuoIpTy4Ks&t=1348s>
 

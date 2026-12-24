@@ -207,7 +207,7 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 ## Editions
 
 ![SPSS 60 — Lurulu (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS60-Lurulu-Bergeron.jpg)
-*SPSS Vol. 60 Lurulu — Spatterlight Press, cover by Joe Bergeron, subtitled "Ports of Call, Book II" (visually confirmed 2026-12-23: Spatterlight logo, xylophone, cat-with-guitar bass drum, night window onto a lit city). The companion Ports of Call is SPSS Vol. 59 (also Bergeron). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 60 Lurulu — Spatterlight Press, cover by Joe Bergeron, subtitled "Ports of Call, Book II" (visually confirmed 2026-12-23: Spatterlight logo, xylophone, cat-with-guitar bass drum, night window onto a lit city). The companion Ports of Call is SPSS Vol. 59 (also Bergeron). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **2004** Tor Books, hardcover (trade) — book original; no prior serialization; no separate Underwood Books limited edition has been found, so the Underwood-first pattern of *Night Lamp* (1996) and *Ports of Call* (1998) did not continue past 1998. Completes the multi-part work begun with *Ports of Call* (Vance's family describes the two books as one novel cut in half — John Vance 2016; the page's open questions keep the division's authorship undocumented).
 - **VIE Vol. 43** (*Ports of Call*, Wave 3) combines *Ports of Call* and *Lurulu*; the VIE graphics volume carries the sketch page ("43 PORTS OF CALL -LURULU", local archive).
@@ -239,7 +239,7 @@ Jack's autobiography provides an intimate and fascinating glimpse into his rich 
 ## Editions
 
 ![SPSS 59 — Ports of Call (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS59-PortsOfCall-Bergeron.jpg)
-*SPSS Vol. 59 Ports of Call — Spatterlight Press, cover by Joe Bergeron, subtitled "Ports of Call, Book I" (visually confirmed 2026-12-23: Spatterlight logo, the Glad Song Tavern sign, three figures under a hovering ship). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 59 Ports of Call — Spatterlight Press, cover by Joe Bergeron, subtitled "Ports of Call, Book I" (visually confirmed 2026-12-23: Spatterlight logo, the Glad Song Tavern sign, three figures under a hovering ship). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **January 1998** Underwood Books, limited/signed first edition, cover by Rick Berry, ISBN 1-887424-39-3 — confirmed via ISFDB, a Dutch review site and dealer records (logged 2026-08-21).
 - **April 1998** Tor Books, trade hardcover. Book original; no prior serialization.
@@ -272,7 +272,7 @@ VIE Vol. 43 = *Ports of Call* + *Lurulu* as one volume — the set treats the tw
 ## Editions
 
 ![SPSS 58 — Night Lamp (Spatterlight Press, cover by Joe Bergeron)](./images/SPSS58-NightLamp-Bergeron.jpg)
-*SPSS Vol. 58 Night Lamp — Spatterlight Press, cover by Joe Bergeron (visually confirmed 2026-12-23: Spatterlight logo, a man in a dark coat and hat lit by candlelight in a window frame). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 58 Night Lamp — Spatterlight Press, cover by Joe Bergeron (visually confirmed 2026-12-23: Spatterlight logo, a man in a dark coat and hat lit by candlelight in a window frame). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **April 1996** Underwood Books, limited/signed first edition, 600 numbered copies, $60, cover by Stephen Hickman, ISBN 1-887424-18-0 — confirmed via ISFDB, Wikipedia's infobox, the SFE picture gallery and an L.W. Currey dealer listing.
 - **November 1996** Tor Books, trade hardcover, $23.95 (Tor had forecast October 1996). Book original; no prior serialization. ***Night Lamp*** is the first novel by Vance to be published in hardcover by a major trade publisher, and the first of his books in hardcover since 1979's *The Face*.
@@ -298,7 +298,7 @@ VIE Vol. 42 = *Night Lamp* alone. The signing at Sunnyvale on 9 November 1996 (t
 > **Backstage with Jack Vance:** ***Spatterlight Press*** has released a companion book called **"Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline"** (cover Howard Kistler, 186 pp) which contains a lot of information about the writing of *Night Lamp*: it's the outline of the novel, it gives an insight into the writing process, some background stories, and names of characters have been changed — some details from the outline didn't make it into the novel. It is a very interesting read for anyone who is interested in the writing process of Jack Vance.
 
 ![Backstage with Jack Vance, Vol. 1 — Nightlamp: an Outline (Spatterlight Press, cover by Howard Kistler)](./images/BackstageVol1-NightlampOutline-Kistler.jpg)
-*Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline — Spatterlight Press, cover by Howard Kistler, 186 pp. The first volume of the Backstage series; it presents Vance's draft outline of Night Lamp, "one revision short of being a finished work". Source: spatterlight.nl catalog, fetched 2026-12-23.*
+> *Backstage with Jack Vance, Vol. 1: Nightlamp: an Outline — Spatterlight Press, cover by Howard Kistler, 186 pp. The first volume of the Backstage series; it presents Vance's draft outline of Night Lamp, "one revision short of being a finished work". Source: spatterlight.nl catalog, fetched 2026-12-23.*
 
 <a id="house-on-lily-street"></a>
 # 1979 *The House on Lily Street*
@@ -306,7 +306,7 @@ VIE Vol. 42 = *Night Lamp* alone. The signing at Sunnyvale on 9 November 1996 (t
 ## Editions
 
 ![SPSS 17 — The House on Lily Street (Spatterlight Press, cover by Howard Kistler)](./images/SPSS17-HouseOnLilyStreet-Kistler.jpg)
-*SPSS Vol. 17 The House on Lily Street — Spatterlight Press, cover by Howard Kistler (visually confirmed 2026-12-23: Spatterlight logo, weathered blue "LILY STREET" street sign on a green post above a red-brick Victorian row — photographic cover, not painted). The VIE Digital equivalent is VDE 19; the archive holds VDE front covers for the volume both "By Koen Vyverman" and "By Howard Kistler", suggesting the Kistler art was reused across the print lines. The Dutch VVW line carries the VIE 11 contents as *The House on Lily Street / The View from Chickweed's Window* under one volume number, as does SPSS Vol. 17/18 split. Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 17 The House on Lily Street — Spatterlight Press, cover by Howard Kistler (visually confirmed 2026-12-23: Spatterlight logo, weathered blue "LILY STREET" street sign on a green post above a red-brick Victorian row — photographic cover, not painted). The VIE Digital equivalent is VDE 19; the archive holds VDE front covers for the volume both "By Koen Vyverman" and "By Howard Kistler", suggesting the Kistler art was reused across the print lines. The Dutch VVW line carries the VIE 11 contents as *The House on Lily Street / The View from Chickweed's Window* under one volume number, as does SPSS Vol. 17/18 split. Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **1979** Columbia, PA: Underwood-Miller, February 1979, cloth, 450 copies, $20.00 — first book edition of the novel, issued under the name **Jack Vance** on the dust jacket and title page (H&M A55), although the H&M timeline and Vance's own bibliography of the mysteries associate the book with his "John Holbrook Vance" mystery pen-name era. Brown cloth over boards, 24.25 × 16 cms, gold spine, white endpapers, all edges trimmed; **dust jacket art by Stephen E. Fabian**; text copyright © 1979 Jack Vance, dustjacket copyright © 1979 Stephen Fabian. Collation: p. 13 unnumbered + 137, text p. 9–195 (H&M A55). Reviewed by Don Herron in *Science Fiction Review* No. 31, May 1979, p. 48 — the same review that covered the twin mystery *The View from Chickweed's Window* (H&M A56, also February 1979, 450 copies).
 - **SPSS Vol. 17** (Spatterlight Press), cover by Howard Kistler — the VIE-as-paperback line; the archived Spatterlight English list dates it 1979 (first-publication year of the underlying text, not the SPSS release year). VDE Vol. 19 is the digital counterpart.
@@ -349,7 +349,7 @@ Spatterlight press hardcover has a foreword that talks about the eyesight issues
 ## Editions
 
 ![SPSS 04 — Big Planet (Spatterlight Press, cover by David Russell)](./images/SPSS04-BigPlanet-Russell.jpg)
-*SPSS Vol. 04 Big Planet — Spatterlight Press, cover by David Russell (the Dutch VVW and VDE covers frequently coincide; see Wil Ceron's cover map). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 04 Big Planet — Spatterlight Press, cover by David Russell (the Dutch VVW and VDE covers frequently coincide; see Wil Ceron's cover map). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **1952** *Startling Stories*, September.
 - **1957** Avalon Books, May, hardcover, 223 pp. Cut text.
@@ -423,7 +423,7 @@ This answers the question John O'Neill left open in his 2014 *Black Gate* column
 ## Editions
 
 ![SPSS 30 — The Blue World (Spatterlight Press, cover by Marcel Laverdet)](./images/SPSS30-BlueWorld-Laverdet.jpg)
-*SPSS Vol. 30 The Blue World — Spatterlight Press, cover by Marcel Laverdet (the Dutch VVW 30 Blauwe Wereld cover is identical; SPSS/VDE/VVW covers frequently coincide). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 30 The Blue World — Spatterlight Press, cover by Marcel Laverdet (the Dutch VVW 30 Blauwe Wereld cover is identical; SPSS/VDE/VVW covers frequently coincide). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **1964** *Fantastic* 13:7, July, pp. 7–69 (Ziff-Davis; EMSH spot illustration; teaser page folio 6). (H&M B74)
 - **1966** Ballantine U2169, May, 190 pp, $0.50, Di Fate cover — "First edition: May, 1966." The root text of the paperback line below. (H&M A23)
@@ -472,7 +472,7 @@ Vance kept his own machinery in both texts: the hoodwink lamp-code (Master Hoodw
 
 ## Editions
 ![SPSS 09 — Gold and Iron (Spatterlight Press, cover by Peter White)](./images/SPSS09-GoldAndIron-White.jpg)
-*SPSS Vol. 09 Gold and Iron — Spatterlight Press, cover by Peter White (visually confirmed 2026-12-23: Spatterlight logo, exploding-nebula scene, rooftop figure). The Dutch line carries it as VVW 09 Slaven van de Klau (also Peter White); the VDE edition is numbered 09 with a Ronald Marc cover. Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 09 Gold and Iron — Spatterlight Press, cover by Peter White (visually confirmed 2026-12-23: Spatterlight logo, exploding-nebula scene, rooftop figure). The Dutch line carries it as VVW 09 Slaven van de Klau (also Peter White); the VDE edition is numbered 09 with a Ronald Marc cover. Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **1952** *Space Stories*, Vol. 1 No. 2, December, pp. 11–88, as **"Planet of the Damned"** (25¢; cover artist unsigned in the scan — Earle K. Bergey illustrated interior work; the local scan of the issue is image-only, 80 pp). (H&M B41)
 - **1958** Ace Double **D-295**, as ***Slaves of the Klau***, 125 pp, $0.35, cover by Ed Emshwiller — bound back-to-back with *Big Planet* (the same double as that novel; H&M A9: "Bound with Big Planet (A5b)"). NOTE: the Ace book is titled *Slaves of the Klau*, not *Gold and Iron*; this page previously said otherwise (corrected 2026-12-23).
@@ -521,7 +521,7 @@ The pattern echoes *Big Planet* ("A Complete Novel" billed as such in *Startling
 ## Editions
 
 ![SPSS 26 — Mazirian the Magician (Spatterlight Press, cover by Konstantin Korobov)](./images/SPSS26-Mazirian-Magician-Korobov.jpg)
-*SPSS Vol. 26 Mazirian the Magician — Spatterlight Press, cover by Konstantin Korobov, subtitled "Tales of the Dying Earth, Book 1" (covers for Vols. 26–29 carry "Book 1–4" in the filename series "The Dying Earth 01–04"). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
+> *SPSS Vol. 26 Mazirian the Magician — Spatterlight Press, cover by Konstantin Korobov, subtitled "Tales of the Dying Earth, Book 1" (covers for Vols. 26–29 carry "Book 1–4" in the filename series "The Dying Earth 01–04"). Source: local archive, "SPSS (VIE as Paperback)/Front Covers (SPSS)".*
 
 - **1950** Hillman Periodicals No. 41, paper, 176 pp, $0.25, cover by Nolan (H&M A1). The first book publication of all six stories — none had appeared in a magazine; the only pre-book appearance was a preview snippet in *Worlds Beyond*. Hillman folded almost at once (Lin Carter, *Imaginary Worlds*: the firm "earned our undying gratitude by publishing them in book form"; the H&M foreword recalls the publisher being "gone out of business almost at once and only a few copies… distributed").
 - **1962** Lancer 74-807 (Emshwiller cover, $0.75) — the first printing with chapters 2 and 3 in the correct order ("Ulan Dhor Ends a Dream" retitled "Ulan Dhor"); the Hillman printed those chapters out of order and misspelled "Guyal of Spere" (H&M A1b).
